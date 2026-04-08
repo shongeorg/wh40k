@@ -90,3 +90,33 @@ Everything is yet to be built.
 **Задача:** На `index.astro` зробити кожен примарх клікабельним посиланням на його `.md` сторінку
 
 **Підхід:** Замінити текст у списку на `<a href="/primarchs/...">` для кожного з 20 примархів
+
+### Issue #4: Генератор сторінок з JSON + data-файл примархів
+
+**Задача:** Створити систему генерації статичних `.md` сторінок з JSON-даних
+
+**Структура:**
+```
+src/data/
+└── imperium/
+    └── primarchs.json    ← дані 20 примархів
+
+gen.js                    ← генератор в корені
+
+src/pages/
+├── index.astro           ← головна (ручна, без генерації)
+└── primarchs/            ← генеровані .md (видалити старі 20)
+```
+
+**Підхід:**
+1. Кожен JSON файл в `src/data/` — масив об'єктів з обов'язковим полем `id` (числовий унікальний, як SQL primary key)
+2. `slug` — для URL генерації файлів (не змінюється)
+3. Приклади структури даних:
+   - `src/data/imperium/primarchs.json` — примархи (id 1-20)
+   - `src/data/imperium/astartes.json` — юніти Space Marines
+   - `src/data/xenos/eldar.json` — юніти Aeldari
+4. Створити `gen.js` в корені — читає `src/data/**/*.json`, генерує `src/pages/` з `.md`
+5. Видалити старі 20 `.md` файлів вручну
+6. Додати скрипт в `package.json`: `"generate": "node gen.js"`
+7. `dev` та `build` мають запускати `generate` перед Astro
+8. `index.astro` читає дані з `src/data/imperium/primarchs.json` замість захардкодженого масиву

@@ -6,8 +6,9 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "generate": "node gen.js",
+    "dev": "node gen.js && astro dev",
+    "build": "node gen.js && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "deploy": "vc deploy --prod"
