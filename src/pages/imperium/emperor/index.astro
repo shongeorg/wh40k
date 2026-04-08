@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import emperor from '../../../data/imperium/emperor.json';
+import highLords from '../../../data/imperium/high-lords.json';
+import heroImg from './hero.png';
+---
+
+<BaseLayout title="WH40K — The Emperor">
+	<h1>{emperor[0].title}</h1>
+	<img src={heroImg.src} alt="The Emperor of Mankind" class="cover" />
+
+	<p>{emperor[0].description}</p>
+
+	<h2>Regents & High Lords</h2>
+	<ul>
+		{highLords.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+	</ul>
+</BaseLayout>

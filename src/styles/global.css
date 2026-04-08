@@ -1,0 +1,136 @@
+@view-transition {
+  navigation: auto;
+}
+
+:root {
+  --space-51: 3.1875rem;
+  --space-52: 3.25rem;
+  --space-53: 3.3125rem;
+  --space-54: 3.375rem;
+  --space-55: 3.4375rem;
+  --space-56: 3.5rem;
+  --space-57: 3.5625rem;
+  --space-58: 3.625rem;
+  --space-59: 3.6875rem;
+  --space-60: 3.75rem;
+  --space-61: 3.8125rem;
+  --space-62: 3.875rem;
+  --space-63: 3.9375rem;
+  --space-64: 4rem;
+  --space-65: 4.0625rem;
+  --space-66: 4.125rem;
+  --space-67: 4.1875rem;
+  --space-68: 4.25rem;
+  --space-69: 4.3125rem;
+  --space-70: 4.375rem;
+  --space-71: 4.4375rem;
+  --space-72: 4.5rem;
+  --space-73: 4.5625rem;
+  --space-74: 4.625rem;
+  --space-75: 4.6875rem;
+  --space-76: 4.75rem;
+  --space-77: 4.8125rem;
+  --space-78: 4.875rem;
+  --space-79: 4.9375rem;
+  --space-80: 5rem;
+  --space-150: 9.375rem;
+  --space-120: 7.5rem;
+  --space-100: 6.25rem;
+  --container-width: 100rem;
+  --container-padding-x: var(--space-60);
+  --absolute-white: #fff;
+  --absolute-black: #000;
+  --yellow-55: #ffd11a;
+  --yellow-60: #ffd633;
+  --yellow-70: #ffe066;
+  --yellow-80: #ffeb99;
+  --yellow-90: #fff5cc;
+  --yellow-95: #fffae5;
+  --yellow-97: #fffcf0;
+  --yellow-99: #fffefa;
+  --dark-08: #141414;
+  --dark-10: #1a1a1a;
+  --dark-15: #262626;
+  --dark-20: #333;
+  --dark-25: #404040;
+  --dark-30: #4d4d4d;
+  --dark-35: #595959;
+  --dark-40: #666;
+  --grey-50: #7e7e81;
+  --grey-60: #98989a;
+  --grey-70: #b3b3b3;
+  --grey-80: #ccc;
+  --grey-90: #e4e4e7;
+  --grey-95: #f1f1f3;
+  --grey-97: #f7f7f8;
+  --grey-99: #fcfcfd;
+}
+
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Cinzel", serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  interpolate-size: allow-keywords;
+  background-color: var(--dark-08);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+  color: var(--yellow-60);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cinzel Decorative", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 120rem) {
+  :root {
+    --container-width: 100rem;
+  }
+}
+
+@media (max-width: 90rem) {
+  :root {
+    --container-width: 80rem;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  :root {
+    --container-width: 46.25rem;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  padding-left: var(--container-padding-x);
+  padding-right: var(--container-padding-x);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cover {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  background-color: var(--dark-10);
+}

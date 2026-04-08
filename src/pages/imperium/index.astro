@@ -28,7 +28,7 @@ const chaosIds = factions.filter(f => f.alignment === 'chaos').map(f => f.id);
 const loyalPrimarchs = primarchs.filter(p => imperiumIds.includes(p.factionsId));
 const traitorPrimarchs = primarchs.filter(p => chaosIds.includes(p.factionsId));
 const lostPrimarchs = primarchs.filter(p => p.factionsId === null);
-const deadPrimarchs = [9, 10, 8, 16]; // Sanguinius, Ferrus Manus, Curze, Horus
+const deadPrimarchs = [9, 10, 8, 16];
 const loyalAstartes = astartes.filter(a => imperiumIds.includes(a.factionsId));
 const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 ---
@@ -38,7 +38,7 @@ const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 
 		<h2>1. Supreme Authority</h2>
 		<ul>
-			{emperor.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{emperor.map(e => <li><a href="/imperium/emperor"><strong>{e.name}</strong></a> — {e.description}</li>)}
 			{highLords.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
 		</ul>
 

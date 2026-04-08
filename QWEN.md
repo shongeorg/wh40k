@@ -61,6 +61,8 @@ All commands are run from the project root:
 - **File-based Routing:** Pages in `src/pages/` map directly to routes
 - **Static Assets:** Place in `public/`
 - **Environment Variables:** `.env` and `.env.production` are gitignored
+- **СТИЛІ КОРИСТУВАЧА (src/styles/):** СВЯТА СВЯТИХ. НЕ ТОРКАТИ, НЕ МІНЯТИ, НЕ ДОПИСУВАТИ, НЕ ВИДАЛЯТИ. Ніхуя не чіпати.
+- **КОМЕНТАРІ:** НІКОЛИ НЕ ПИСАТИ КОМЕНТАРІ. Код має бути очевидним через зрозумілі імена змінних. Думати логічно, а не як нейронка.
 
 ## Current State
 
