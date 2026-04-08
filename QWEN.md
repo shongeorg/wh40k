@@ -2,53 +2,85 @@
 
 ## Project Overview
 
-This is a minimal **Astro** project (v6.1.4) named `wh40k`. It uses the Astro Starter Kit: Minimal template, which is a lightweight static site generator setup. The project is currently in its initial state with a single page (`src/pages/index.astro`).
+This is an **Astro 6.x** static site project named `wh40k`. It is currently a **minimal Astro starter template** — a blank canvas with no content, components, or data yet added. The project is intended to be deployed on **Vercel**.
 
 **Technologies:**
 - **Astro** v6.1.4
-- **TypeScript** (strict mode)
-- **Bun** (package manager, based on `bun.lock`)
-- Node.js >= 22.12.0
+- **TypeScript** (strict mode via `astro/tsconfigs/strict`)
+- **Bun** (inferred from `bun.lock`)
+- **Vercel** (deployment target, `vc` CLI in scripts)
+
+**Node.js:** >= 22.12.0
 
 ## Project Structure
 
 ```
 /
-├── public/             # Static assets (favicon, images, etc.)
+├── public/
+│   ├── favicon.ico
+│   └── favicon.svg
 ├── src/
 │   └── pages/
-│       └── index.astro # Home page
-├── astro.config.mjs    # Astro configuration
-├── tsconfig.json       # TypeScript configuration (strict mode)
-├── package.json        # Project dependencies and scripts
-├── bun.lock            # Bun lockfile
-└── .gitignore          # Git ignore rules
+│       └── index.astro        # Default Astro page (minimal HTML)
+├── astro.config.mjs           # Default Astro config (no plugins)
+├── tsconfig.json              # TypeScript config (extends astro/tsconfigs/strict)
+├── package.json               # Dependencies and scripts
+└── bun.lock                   # Bun lockfile
 ```
-
-Astro looks for `.astro` or `.md` files in `src/pages/` and automatically creates routes based on file names. Static assets belong in `public/`.
 
 ## Building and Running
 
 All commands are run from the project root:
 
-| Command            | Action                                          |
-| :----------------- | :---------------------------------------------- |
-| `bun install`      | Install dependencies                            |
-| `bun run dev`      | Start local dev server at `localhost:4321`      |
-| `bun run build`    | Build production site to `./dist/`              |
-| `bun run preview`  | Preview build locally before deploying          |
-| `bun run astro ...`| Run Astro CLI commands (e.g., `astro add`, `astro check`) |
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `bun install`             | Install dependencies                             |
+| `bun run dev`             | Start local dev server at `localhost:4321`       |
+| `bun run build`           | Build production site to `./dist/`               |
+| `bun run preview`         | Preview build locally before deploying           |
+| `bun run astro ...`       | Run Astro CLI commands (e.g., `astro add`, `astro check`) |
+| `bun run deploy`          | Deploy to Vercel (production) via `vc deploy --prod` |
 
 ## Development Conventions
 
-- **TypeScript**: Uses `astro/tsconfigs/strict` for strict type checking.
-- **Module Type**: ESM (`"type": "module"` in package.json).
-- **File-based Routing**: Pages in `src/pages/` map directly to routes.
-- **Components**: Can be placed in `src/components/` (not yet created).
-- **Static Assets**: Place in `public/`.
+### Commit Messages (Conventional Commits)
 
-## Notes
+- `feat:` - нова функція
+- `fix:` - виправлення бага
+- `docs:` - документація
+- `style:` - форматування
+- `refactor:` - рефакторинг
+- `test:` - тести
+- `chore:` - інше
+- `types:` - оновлення типів
 
-- The project is named `wh40k`, likely related to Warhammer 40,000, but currently contains only the minimal starter template.
-- No frameworks (React, Vue, Svelte, etc.) are integrated yet.
-- The Astro config is minimal with default settings.
+### Code Conventions
+
+- **Module Type:** ESM (`"type": "module"` in package.json)
+- **TypeScript:** Strict mode (`astro/tsconfigs/strict`)
+- **File-based Routing:** Pages in `src/pages/` map directly to routes
+- **Static Assets:** Place in `public/`
+- **Environment Variables:** `.env` and `.env.production` are gitignored
+
+## Current State
+
+**Minimal starter.** The project has only:
+- A bare `index.astro` page rendering `<h1>Astro</h1>`
+- Default Astro configuration with no plugins or customizations
+- No components, no data, no styling, no additional pages
+
+Everything is yet to be built.
+
+## Issues
+
+### Issue #1: Список 20 примархів на головній
+
+**Задача:** Вивести на `index.astro` список 20 примархів
+
+**Підхід:** Захардкодити 20 імен прямо в `index.astro`. Без JSON, без компонентів. Просто `<ul>` з 20 `<li>`.
+
+### Issue #2: Markdown-сторінки для кожного примарха
+
+**Задача:** Створити `.md` файли для кожного з 20 примархів в `src/pages/primarchs/`
+
+**Підхід:** Створити 20 `.md` файлів з frontmatter (ім'я, номер легіону, опис). Просто контент, без компонентів.
