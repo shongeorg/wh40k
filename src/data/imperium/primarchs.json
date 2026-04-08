@@ -1,22 +1,202 @@
 [
-  { "id": 1, "number": "I", "name": "Lion El'Jonson", "legion": "Dark Angels", "slug": "I-lion-el-jonson", "description": "The Lion, First Founding Primarch of the Dark Angels. Noble and secretive, he led his Legion through the shadows of the Great Crusade and Horus Heresy." },
-  { "id": 2, "number": "II", "name": "Unknown", "legion": "Expunged", "slug": "II-unknown", "description": "The Second Primarch and their Legion have been erased from Imperial records. Their name and deeds are forgotten." },
-  { "id": 3, "number": "III", "name": "Fulgrim", "legion": "Emperor's Children", "slug": "III-fulgrim", "description": "Primarch of the Emperor's Children. Once the most beautiful of the Primarchs, he fell to the influence of Slaanesh during the Horus Heresy." },
-  { "id": 4, "number": "IV", "name": "Perturabo", "legion": "Iron Warriors", "slug": "IV-perturabo", "description": "Primarch of the Iron Warriors. Master of siege and fortifications, bitter and proud, he fell to Chaos during the Horus Heresy." },
-  { "id": 5, "number": "V", "name": "Jaghatai Khan", "legion": "White Scars", "slug": "V-jaghatai-khan", "description": "Primarch of the White Scars. Swift warrior and master of cavalry tactics, he remained loyal during the Horus Heresy." },
-  { "id": 6, "number": "VI", "name": "Leman Russ", "legion": "Space Wolves", "slug": "VI-leman-russ", "description": "Primarch of the Space Wolves. Known as The Emperor's Executioner, a fierce and loyal warrior from the frozen world of Fenris." },
-  { "id": 7, "number": "VII", "name": "Rogal Dorn", "legion": "Imperial Fists", "slug": "VII-rogal-dorn", "description": "Primarch of the Imperial Fists. Master of fortification and defense, he led the heroic defense of Terra during the Siege." },
-  { "id": 8, "number": "VIII", "name": "Konrad Curze", "legion": "Night Lords", "slug": "VIII-konrad-curze", "description": "Primarch of the Night Lords. The Night Haunter ruled through terror and fear on his homeworld of Nostramo." },
-  { "id": 9, "number": "IX", "name": "Sanguinius", "legion": "Blood Angels", "slug": "IX-sanguinius", "description": "Primarch of the Blood Angels. The Great Angel, beloved by his sons, fell in single combat against Horus during the Siege of Terra." },
-  { "id": 10, "number": "X", "name": "Ferrus Manus", "legion": "Iron Hands", "slug": "X-ferrus-manus", "description": "Primarch of the Iron Hands. The Gorgon, master of the forge with hands of living metal, slain by Fulgrim during the Horus Heresy." },
-  { "id": 11, "number": "XI", "name": "Unknown", "legion": "Expunged", "slug": "XI-unknown", "description": "The Eleventh Primarch and their Legion have been erased from Imperial history. Their name and deeds are forgotten." },
-  { "id": 12, "number": "XII", "name": "Angron", "legion": "World Eaters", "slug": "XII-angron", "description": "Primarch of the World Eaters. The Red Angel, enslaved by the Butcher's Nails, became a mindless engine of war in service of Khorne." },
-  { "id": 13, "number": "XIII", "name": "Roboute Guilliman", "legion": "Ultramarines", "slug": "XIII-roboute-guilliman", "description": "Primarch of the Ultramarines. Author of the Codex Astartes, the Avenging Son, returned in the 41st millennium to lead the Indomitus Crusade." },
-  { "id": 14, "number": "XIV", "name": "Mortarion", "legion": "Death Guard", "slug": "XIV-mortarion", "description": "Primarch of the Death Guard. Lord of plagues and decay, devoted servant of Nurgle the Plague Father." },
-  { "id": 15, "number": "XV", "name": "Magnus the Red", "legion": "Thousand Sons", "slug": "XV-magnus-the-red", "description": "Primarch of the Thousand Sons. The Crimson King, master of sorcery, bound to Tzeentch after the Burning of Prospero." },
-  { "id": 16, "number": "XVI", "name": "Horus Lupercal", "legion": "Sons of Horus", "slug": "XVI-horus-lupercal", "description": "Primarch of the Sons of Horus. The Warmaster, leader of the Great Crusade, fallen to Chaos and architect of the Horus Heresy." },
-  { "id": 17, "number": "XVII", "name": "Lorgar Aurelian", "legion": "Word Bearers", "slug": "XVII-lorgar-aurelian", "description": "Primarch of the Word Bearers. The Urizen, first to worship the Emperor as a god, and first to turn to the worship of Chaos." },
-  { "id": 18, "number": "XVIII", "name": "Vulkan", "legion": "Salamanders", "slug": "XVIII-vulkan", "description": "Primarch of the Salamanders. The Lord of Fire, master of the forge, known for his compassion and unbreakable spirit." },
-  { "id": 19, "number": "XIX", "name": "Corvus Corax", "legion": "Raven Guard", "slug": "XIX-corvus-corax", "description": "Primarch of the Raven Guard. Master of stealth and shadow, the Liberator of Deliverance." },
-  { "id": 20, "number": "XX", "name": "Alpharius Omegon", "legion": "Alpha Legion", "slug": "XX-alpharius-omegon", "description": "Primarch(s) of the Alpha Legion. The Hydra, masters of deception and subterfuge. Whether one or two, none know for certain." }
+  {
+    "id": 1,
+    "number": "I",
+    "name": "Lion El'Jonson",
+    "legion": "Dark Angels",
+    "slug": "I-lion-el-jonson",
+    "description": "The Lion, First Founding Primarch of the Dark Angels.",
+    "factionsId": 4,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "number": "II",
+    "name": "Unknown",
+    "legion": "Expunged",
+    "slug": "II-unknown",
+    "description": "The Second Primarch, erased from Imperial records.",
+    "factionsId": 5,
+    "institutionsId": null
+  },
+  {
+    "id": 3,
+    "number": "III",
+    "name": "Fulgrim",
+    "legion": "Emperor's Children",
+    "slug": "III-fulgrim",
+    "description": "Primarch of the Emperor's Children. Fell to Slaanesh.",
+    "factionsId": 24,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "number": "IV",
+    "name": "Perturabo",
+    "legion": "Iron Warriors",
+    "slug": "IV-perturabo",
+    "description": "Primarch of the Iron Warriors. Master of siege.",
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "number": "V",
+    "name": "Jaghatai Khan",
+    "legion": "White Scars",
+    "slug": "V-jaghatai-khan",
+    "description": "Primarch of the White Scars. Swift warrior.",
+    "factionsId": 18,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "number": "VI",
+    "name": "Leman Russ",
+    "legion": "Space Wolves",
+    "slug": "VI-leman-russ",
+    "description": "Primarch of the Space Wolves. The Emperor's Executioner.",
+    "factionsId": 17,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "number": "VII",
+    "name": "Rogal Dorn",
+    "legion": "Imperial Fists",
+    "slug": "VII-rogal-dorn",
+    "description": "Primarch of the Imperial Fists. Master of defense.",
+    "factionsId": 12,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "number": "VIII",
+    "name": "Konrad Curze",
+    "legion": "Night Lords",
+    "slug": "VIII-konrad-curze",
+    "description": "Primarch of the Night Lords. The Night Haunter.",
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "number": "IX",
+    "name": "Sanguinius",
+    "legion": "Blood Angels",
+    "slug": "IX-sanguinius",
+    "description": "Primarch of the Blood Angels. The Great Angel.",
+    "factionsId": 3,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "number": "X",
+    "name": "Ferrus Manus",
+    "legion": "Iron Hands",
+    "slug": "X-ferrus-manus",
+    "description": "Primarch of the Iron Hands. The Gorgon.",
+    "factionsId": 14,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "number": "XI",
+    "name": "Unknown",
+    "legion": "Expunged",
+    "slug": "XI-unknown",
+    "description": "The Eleventh Primarch, erased from history.",
+    "factionsId": 5,
+    "institutionsId": null
+  },
+  {
+    "id": 12,
+    "number": "XII",
+    "name": "Angron",
+    "legion": "World Eaters",
+    "slug": "XII-angron",
+    "description": "Primarch of the World Eaters. The Red Angel.",
+    "factionsId": 26,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "number": "XIII",
+    "name": "Roboute Guilliman",
+    "legion": "Ultramarines",
+    "slug": "XIII-roboute-guilliman",
+    "description": "Primarch of the Ultramarines. The Avenging Son.",
+    "factionsId": 2,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "number": "XIV",
+    "name": "Mortarion",
+    "legion": "Death Guard",
+    "slug": "XIV-mortarion",
+    "description": "Primarch of the Death Guard. Lord of plagues.",
+    "factionsId": 23,
+    "institutionsId": 4
+  },
+  {
+    "id": 15,
+    "number": "XV",
+    "name": "Magnus the Red",
+    "legion": "Thousand Sons",
+    "slug": "XV-magnus-the-red",
+    "description": "Primarch of the Thousand Sons. The Crimson King.",
+    "factionsId": 25,
+    "institutionsId": 4
+  },
+  {
+    "id": 16,
+    "number": "XVI",
+    "name": "Horus Lupercal",
+    "legion": "Sons of Horus",
+    "slug": "XVI-horus-lupercal",
+    "description": "Primarch of the Sons of Horus. The Warmaster.",
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 17,
+    "number": "XVII",
+    "name": "Lorgar Aurelian",
+    "legion": "Word Bearers",
+    "slug": "XVII-lorgar-aurelian",
+    "description": "Primarch of the Word Bearers. The Urizen.",
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 18,
+    "number": "XVIII",
+    "name": "Vulkan",
+    "legion": "Salamanders",
+    "slug": "XVIII-vulkan",
+    "description": "Primarch of the Salamanders. Lord of Fire.",
+    "factionsId": 16,
+    "institutionsId": 4
+  },
+  {
+    "id": 19,
+    "number": "XIX",
+    "name": "Corvus Corax",
+    "legion": "Raven Guard",
+    "slug": "XIX-corvus-corax",
+    "description": "Primarch of the Raven Guard. Master of shadows.",
+    "factionsId": 15,
+    "institutionsId": 4
+  },
+  {
+    "id": 20,
+    "number": "XX",
+    "name": "Alpharius Omegon",
+    "legion": "Alpha Legion",
+    "slug": "XX-alpharius-omegon",
+    "description": "Primarch(s) of the Alpha Legion. The Hydra.",
+    "factionsId": 20,
+    "institutionsId": 4
+  }
 ]

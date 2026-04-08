@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "name": "Invictor Tactical Warsuit",
+    "slug": "invictor-tactical-warsuit",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 125,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Dreadnought",
+    "slug": "dreadnought",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 135,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Redemptor Dreadnought",
+    "slug": "redemptor-dreadnought",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 195,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Ballistus Dreadnought",
+    "slug": "ballistus-dreadnought",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 150,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Brutalis Dreadnought",
+    "slug": "brutalis-dreadnought",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Storm Speeder Hailstrike",
+    "slug": "storm-speeder-hailstrike",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 115,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Storm Speeder Thunderstrike",
+    "slug": "storm-speeder-thunderstrike",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 150,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Storm Speeder Hammerstrike",
+    "slug": "storm-speeder-hammerstrike",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 125,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "name": "Whirlwind",
+    "slug": "whirlwind",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 190,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "name": "Predator Destructor",
+    "slug": "predator-destructor",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 140,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Predator Annihilator",
+    "slug": "predator-annihilator",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 135,
+    "institutionsId": 4
+  },
+  {
+    "id": 12,
+    "name": "Gladiator Lancer",
+    "slug": "gladiator-lancer",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "name": "Gladiator Reaper",
+    "slug": "gladiator-reaper",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "name": "Gladiator Valiant",
+    "slug": "gladiator-valiant",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 150,
+    "institutionsId": 4
+  },
+  {
+    "id": 15,
+    "name": "Vindicator",
+    "slug": "vindicator",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 185,
+    "institutionsId": 4
+  },
+  {
+    "id": 16,
+    "name": "Land Raider",
+    "slug": "land-raider",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 4
+  },
+  {
+    "id": 17,
+    "name": "Land Raider Crusader",
+    "slug": "land-raider-crusader",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 4
+  },
+  {
+    "id": 18,
+    "name": "Land Raider Redeemer",
+    "slug": "land-raider-redeemer",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 270,
+    "institutionsId": 4
+  },
+  {
+    "id": 19,
+    "name": "Repulsor",
+    "slug": "repulsor",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 180,
+    "institutionsId": 4
+  },
+  {
+    "id": 20,
+    "name": "Repulsor Executioner",
+    "slug": "repulsor-executioner",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 4
+  },
+  {
+    "id": 21,
+    "name": "Rhino",
+    "slug": "rhino",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 22,
+    "name": "Razorback",
+    "slug": "razorback",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 23,
+    "name": "Impulsor",
+    "slug": "impulsor",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 24,
+    "name": "Drop Pod",
+    "slug": "drop-pod",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 25,
+    "name": "Stormhawk Interceptor",
+    "slug": "stormhawk-interceptor",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 155,
+    "institutionsId": 4
+  },
+  {
+    "id": 26,
+    "name": "Stormtalon Gunship",
+    "slug": "stormtalon-gunship",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 165,
+    "institutionsId": 4
+  },
+  {
+    "id": 27,
+    "name": "Stormraven Gunship",
+    "slug": "stormraven-gunship",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 280,
+    "institutionsId": 4
+  },
+  {
+    "id": 28,
+    "name": "Astraeus",
+    "slug": "astraeus",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 525,
+    "institutionsId": 4
+  },
+  {
+    "id": 29,
+    "name": "Thunderhawk Gunship",
+    "slug": "thunderhawk-gunship",
+    "factionsId": 1,
+    "type": "vehicle",
+    "points": 840,
+    "institutionsId": 4
+  }
+]

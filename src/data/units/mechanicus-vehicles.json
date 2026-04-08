@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Archaeopter Fusilave",
+    "slug": "archaeopter-fusilave",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 14
+  },
+  {
+    "id": 2,
+    "name": "Archaeopter Stratoraptor",
+    "slug": "archaeopter-stratoraptor",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 185,
+    "institutionsId": 14
+  },
+  {
+    "id": 3,
+    "name": "Archaeopter Transvector",
+    "slug": "archaeopter-transvector",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 150,
+    "institutionsId": 14
+  },
+  {
+    "id": 4,
+    "name": "Ironstrider Ballistarii",
+    "slug": "ironstrider-ballistarii",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 14
+  },
+  {
+    "id": 5,
+    "name": "Kastelan Robots",
+    "slug": "kastelan-robots",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 180,
+    "institutionsId": 14
+  },
+  {
+    "id": 6,
+    "name": "Onager Dunecrawler",
+    "slug": "onager-dunecrawler",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 155,
+    "institutionsId": 14
+  },
+  {
+    "id": 7,
+    "name": "Skorpius Disintegrator",
+    "slug": "skorpius-disintegrator",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 165,
+    "institutionsId": 14
+  },
+  {
+    "id": 8,
+    "name": "Skorpius Dunerider",
+    "slug": "skorpius-dunerider",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 85,
+    "institutionsId": 14
+  },
+  {
+    "id": 9,
+    "name": "Sydonian Dragoons with taser lances",
+    "slug": "sydonian-dragoons-with-taser-lances",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 65,
+    "institutionsId": 14
+  },
+  {
+    "id": 10,
+    "name": "Sydonian Dragoons with radium jezzails",
+    "slug": "sydonian-dragoons-with-radium-jezzails",
+    "factionsId": 6,
+    "type": "vehicle",
+    "points": 55,
+    "institutionsId": 14
+  }
+]

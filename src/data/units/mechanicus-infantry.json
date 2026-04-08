@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "name": "Corpuscarii Electro-Priests",
+    "slug": "corpuscarii-electro-priests",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 14
+  },
+  {
+    "id": 2,
+    "name": "Fulgurite Electro-Priests",
+    "slug": "fulgurite-electro-priests",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 14
+  },
+  {
+    "id": 3,
+    "name": "Kataphron Breachers",
+    "slug": "kataphron-breachers",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 160,
+    "institutionsId": 14
+  },
+  {
+    "id": 4,
+    "name": "Kataphron Destroyers",
+    "slug": "kataphron-destroyers",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 14
+  },
+  {
+    "id": 5,
+    "name": "Pteraxii Skystalkers",
+    "slug": "pteraxii-skystalkers",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 14
+  },
+  {
+    "id": 6,
+    "name": "Pteraxii Sterylizors",
+    "slug": "pteraxii-sterylizors",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 14
+  },
+  {
+    "id": 7,
+    "name": "Sicarian Infiltrators",
+    "slug": "sicarian-infiltrators",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 14
+  },
+  {
+    "id": 8,
+    "name": "Sicarian Ruststalkers",
+    "slug": "sicarian-ruststalkers",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 14
+  },
+  {
+    "id": 9,
+    "name": "Skitarii Marshal",
+    "slug": "skitarii-marshal",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 35,
+    "institutionsId": 14
+  },
+  {
+    "id": 10,
+    "name": "Skitarii Rangers",
+    "slug": "skitarii-rangers",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 14
+  },
+  {
+    "id": 11,
+    "name": "Skitarii Vanguard",
+    "slug": "skitarii-vanguard",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 14
+  },
+  {
+    "id": 12,
+    "name": "Tech-Priest Dominus",
+    "slug": "tech-priest-dominus",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 14
+  },
+  {
+    "id": 13,
+    "name": "Tech-Priest Enginseer",
+    "slug": "tech-priest-enginseer",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 55,
+    "institutionsId": 14
+  },
+  {
+    "id": 14,
+    "name": "Tech-Priest Manipulus",
+    "slug": "tech-priest-manipulus",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 60,
+    "institutionsId": 14
+  },
+  {
+    "id": 15,
+    "name": "Technoarcheologist",
+    "slug": "technoarcheologist",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 45,
+    "institutionsId": 14
+  },
+  {
+    "id": 16,
+    "name": "Cybernetica Datasmith",
+    "slug": "cybernetica-datasmith",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 35,
+    "institutionsId": 14
+  },
+  {
+    "id": 17,
+    "name": "Sydonian Skatros",
+    "slug": "sydonian-skatros",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 14
+  },
+  {
+    "id": 18,
+    "name": "Servitor Battleclade",
+    "slug": "servitor-battleclade",
+    "factionsId": 6,
+    "type": "infantry",
+    "points": 60,
+    "institutionsId": 14
+  }
+]

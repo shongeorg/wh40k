@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "name": "God-Emperor",
+    "slug": "god-emperor",
+    "caste": "supreme",
+    "factionsId": 5,
+    "description": "The God-Emperor of Mankind — nominal ruler of the Imperium, sealed upon the Golden Throne, source of the Astronomican."
+  },
+  {
+    "id": 2,
+    "name": "High Lords of Terra",
+    "slug": "high-lords-of-terra",
+    "caste": "supreme",
+    "factionsId": 5,
+    "description": "Council of 12 rulers governing in the Emperor's name. Currently led by Roboute Guilliman as Lord Commander Imperatus."
+  },
+  {
+    "id": 3,
+    "name": "Planetary Governors",
+    "slug": "planetary-governors",
+    "caste": "administratum",
+    "factionsId": 5,
+    "description": "Hereditary or appointed rulers of individual worlds. Hold vast power so long as tithe is paid."
+  },
+  {
+    "id": 4,
+    "name": "Adeptus Astartes",
+    "slug": "adeptus-astartes",
+    "caste": "superhuman",
+    "factionsId": 1,
+    "description": "Genetically enhanced super-soldiers — Space Marines of various Chapters.",
+    "unitFiles": [
+      {
+        "name": "space-marines-infantry",
+        "units": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+          21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37,
+          38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48
+        ]
+      },
+      {
+        "name": "space-marines-vehicles",
+        "units": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+          21, 22, 23, 24, 25, 26, 27, 28, 29
+        ]
+      },
+      { "name": "ultramarines-infantry", "units": [1, 2, 3, 4, 5, 6, 7, 8] },
+      {
+        "name": "blood-angels-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+      },
+      { "name": "blood-angels-vehicles", "units": [1, 2] },
+      { "name": "dark-angels-infantry", "units": [1, 2, 3, 4, 5, 6, 7, 8] },
+      { "name": "dark-angels-vehicles", "units": [1, 2, 3, 4] },
+      {
+        "name": "black-templars-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      },
+      { "name": "black-templars-vehicles", "units": [1, 2, 3, 4, 5, 6, 7] },
+      {
+        "name": "space-wolves-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+      },
+      { "name": "space-wolves-vehicles", "units": [1, 2, 3, 4] },
+      { "name": "salamanders-infantry", "units": [1, 2] },
+      { "name": "iron-hands-infantry", "units": [1, 2] },
+      { "name": "raven-guard-infantry", "units": [1, 2] },
+      { "name": "white-scars-infantry", "units": [1] },
+      { "name": "imperial-fists-infantry", "units": [1, 2, 3] }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Adeptus Custodes",
+    "slug": "adeptus-custodes",
+    "caste": "superhuman",
+    "factionsId": 8,
+    "description": "The Golden Host — genetically perfected personal guardians of the Emperor.",
+    "unitFiles": [
+      {
+        "name": "custodes-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+      },
+      {
+        "name": "custodes-vehicles",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sisters of Silence",
+    "slug": "sisters-of-silence",
+    "caste": "superhuman",
+    "factionsId": 5,
+    "description": "Soulless blanks — anti-psyker operatives working alongside Custodes (Talons of the Emperor)."
+  },
+  {
+    "id": 7,
+    "name": "Inquisition",
+    "slug": "inquisition",
+    "caste": "military",
+    "factionsId": 19,
+    "description": "Secret police with unlimited authority. Divided into Ordo Xenos, Ordo Malleus, Ordo Hereticus."
+  },
+  {
+    "id": 8,
+    "name": "Officio Assassinorum",
+    "slug": "officio-assassinorum",
+    "caste": "military",
+    "factionsId": 19,
+    "description": "Secret temples of assassins — Vindicare, Eversor, Callidus, Culexus."
+  },
+  {
+    "id": 9,
+    "name": "Adeptus Ministorum",
+    "slug": "adeptus-ministorum",
+    "caste": "administratum",
+    "factionsId": 7,
+    "description": "State religion — the Ecclesiarchy, spreading the Imperial Creed across the galaxy."
+  },
+  {
+    "id": 10,
+    "name": "Astra Telepathica",
+    "slug": "astra-telepathica",
+    "caste": "administratum",
+    "factionsId": 5,
+    "description": "Organization controlling psykers — Astropaths, Primaris Psykers, Black Ships."
+  },
+  {
+    "id": 11,
+    "name": "Navis Nobilite",
+    "slug": "navis-nobilite",
+    "caste": "administratum",
+    "factionsId": 5,
+    "description": "Navigator Houses — mutant aristocrats with a third eye, the only ones who can guide ships through the Warp."
+  },
+  {
+    "id": 12,
+    "name": "Astra Militarum",
+    "slug": "astra-militarum",
+    "caste": "military",
+    "factionsId": 5,
+    "description": "The Imperial Guard — billions of common soldiers, backbone of the Imperial military.",
+    "unitFiles": [
+      {
+        "name": "infantry",
+        "units": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+          21, 22, 23, 24, 25, 26
+        ]
+      },
+      {
+        "name": "vehicles",
+        "units": [
+          1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+          21
+        ]
+      },
+      { "name": "artillery", "units": [1, 2, 3, 4] }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Adepta Sororitas",
+    "slug": "adepta-sororitas",
+    "caste": "military",
+    "factionsId": 7,
+    "description": "Sisters of Battle — female warrior orders militant of the Ecclesiarchy.",
+    "unitFiles": [
+      {
+        "name": "sororitas-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+      },
+      { "name": "sororitas-vehicles", "units": [1, 2, 3, 4, 5, 6, 7, 8] }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Adeptus Mechanicus",
+    "slug": "adeptus-mechanicus",
+    "caste": "tech",
+    "factionsId": 6,
+    "description": "Tech-priests of Mars — masters of technology and production, worshipping the Machine God.",
+    "unitFiles": [
+      {
+        "name": "mechanicus-infantry",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+      },
+      {
+        "name": "mechanicus-vehicles",
+        "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Collegia Titanica",
+    "slug": "collegia-titanica",
+    "caste": "tech",
+    "factionsId": 13,
+    "description": "Pilots of the god-machines — Titans, the pinnacle of military might."
+  },
+  {
+    "id": 16,
+    "name": "Servitors",
+    "slug": "servitors",
+    "caste": "masses",
+    "factionsId": 5,
+    "description": "Lobotomized humans — criminal or vat-grown — turned into bio-robots for simple tasks."
+  },
+  {
+    "id": 17,
+    "name": "The Masses",
+    "slug": "the-masses",
+    "caste": "masses",
+    "factionsId": 5,
+    "description": "Billions of hive city workers, factory laborers, and citizens of the Imperium."
+  },
+  {
+    "id": 18,
+    "name": "Scribes",
+    "slug": "scribes",
+    "caste": "masses",
+    "factionsId": 5,
+    "description": "Bureaucrats whose sole purpose is to record reports, often by hand, across millennia."
+  },
+  {
+    "id": 19,
+    "name": "Imperial Navy",
+    "slug": "imperial-navy",
+    "caste": "navy",
+    "factionsId": 5,
+    "description": "The vast fleet of gothic cathedral-ships protecting the Imperium's void space."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Kor'sarro Khan",
+    "slug": "kor'sarro-khan",
+    "factionsId": 18,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "Armoured Sentinels",
+    "slug": "armoured-sentinels",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 65,
+    "institutionsId": 12
+  },
+  {
+    "id": 2,
+    "name": "Baneblade",
+    "slug": "baneblade",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 450,
+    "institutionsId": 12
+  },
+  {
+    "id": 3,
+    "name": "Banehammer",
+    "slug": "banehammer",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 420,
+    "institutionsId": 12
+  },
+  {
+    "id": 4,
+    "name": "Banesword",
+    "slug": "banesword",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 450,
+    "institutionsId": 12
+  },
+  {
+    "id": 5,
+    "name": "Chimera",
+    "slug": "chimera",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 85,
+    "institutionsId": 12
+  },
+  {
+    "id": 6,
+    "name": "Doomhammer",
+    "slug": "doomhammer",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 415,
+    "institutionsId": 12
+  },
+  {
+    "id": 7,
+    "name": "Hellhammer",
+    "slug": "hellhammer",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 420,
+    "institutionsId": 12
+  },
+  {
+    "id": 8,
+    "name": "Hellhound",
+    "slug": "hellhound",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 125,
+    "institutionsId": 12
+  },
+  {
+    "id": 9,
+    "name": "Hydra",
+    "slug": "hydra",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 95,
+    "institutionsId": 12
+  },
+  {
+    "id": 10,
+    "name": "Rogal Dorn Battle Tank",
+    "slug": "rogal-dorn-battle-tank",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 250,
+    "institutionsId": 12
+  },
+  {
+    "id": 11,
+    "name": "Scout Sentinels",
+    "slug": "scout-sentinels",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 55,
+    "institutionsId": 12
+  },
+  {
+    "id": 12,
+    "name": "Shadowsword",
+    "slug": "shadowsword",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 410,
+    "institutionsId": 12
+  },
+  {
+    "id": 13,
+    "name": "Stormlord",
+    "slug": "stormlord",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 430,
+    "institutionsId": 12
+  },
+  {
+    "id": 14,
+    "name": "Stormsword",
+    "slug": "stormsword",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 465,
+    "institutionsId": 12
+  },
+  {
+    "id": 15,
+    "name": "Leman Russ Commander",
+    "slug": "leman-russ-commander",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 235,
+    "institutionsId": 12
+  },
+  {
+    "id": 16,
+    "name": "Taurox",
+    "slug": "taurox",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 12
+  },
+  {
+    "id": 17,
+    "name": "Taurox Prime",
+    "slug": "taurox-prime",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 90,
+    "institutionsId": 12
+  },
+  {
+    "id": 18,
+    "name": "Valkyrie",
+    "slug": "valkyrie",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 190,
+    "institutionsId": 12
+  },
+  {
+    "id": 19,
+    "name": "Cyclops Demolition Vehicle",
+    "slug": "cyclops-demolition-vehicle",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 25,
+    "institutionsId": 12
+  },
+  {
+    "id": 20,
+    "name": "Avenger Strike Fighter",
+    "slug": "avenger-strike-fighter",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 130,
+    "institutionsId": 12
+  },
+  {
+    "id": 21,
+    "name": "Rogal Dorn Commander",
+    "slug": "rogal-dorn-commander",
+    "factionsId": 5,
+    "type": "vehicle",
+    "points": 275,
+    "institutionsId": 12
+  }
+]

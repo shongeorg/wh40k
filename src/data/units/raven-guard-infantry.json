@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Kayvaan Shrike",
+    "slug": "kayvaan-shrike",
+    "factionsId": 15,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Aethon Shaan",
+    "slug": "aethon-shaan",
+    "factionsId": 15,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  }
+]

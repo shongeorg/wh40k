@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Anathema Psykana Rhino",
+    "slug": "anathema-psykana-rhino",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 5
+  },
+  {
+    "id": 2,
+    "name": "Venerable Contemptor Dreadnought",
+    "slug": "venerable-contemptor-dreadnought",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 170,
+    "institutionsId": 5
+  },
+  {
+    "id": 3,
+    "name": "Venerable Land Raider",
+    "slug": "venerable-land-raider",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 5
+  },
+  {
+    "id": 4,
+    "name": "Contemptor-Galatus Dreadnought",
+    "slug": "contemptor-galatus-dreadnought",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 165,
+    "institutionsId": 5
+  },
+  {
+    "id": 5,
+    "name": "Contemptor-Achillus Dreadnought",
+    "slug": "contemptor-achillus-dreadnought",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 155,
+    "institutionsId": 5
+  },
+  {
+    "id": 6,
+    "name": "Pallas Grav-attack",
+    "slug": "pallas-grav-attack",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 105,
+    "institutionsId": 5
+  },
+  {
+    "id": 7,
+    "name": "Caladius Grav-tank",
+    "slug": "caladius-grav-tank",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 215,
+    "institutionsId": 5
+  },
+  {
+    "id": 8,
+    "name": "Telemon Heavy Dreadnought",
+    "slug": "telemon-heavy-dreadnought",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 225,
+    "institutionsId": 5
+  },
+  {
+    "id": 9,
+    "name": "Coronus Grav-carrier",
+    "slug": "coronus-grav-carrier",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 200,
+    "institutionsId": 5
+  },
+  {
+    "id": 10,
+    "name": "Orion Assault Dropship",
+    "slug": "orion-assault-dropship",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 690,
+    "institutionsId": 5
+  },
+  {
+    "id": 11,
+    "name": "Ares Gunship",
+    "slug": "ares-gunship",
+    "factionsId": 8,
+    "type": "vehicle",
+    "points": 580,
+    "institutionsId": 5
+  }
+]

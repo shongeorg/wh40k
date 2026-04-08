@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Azrael",
+    "slug": "azrael",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 115,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Belial",
+    "slug": "belial",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Ezekiel",
+    "slug": "ezekiel",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Asmodai",
+    "slug": "asmodai",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Lazarus",
+    "slug": "lazarus",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Deathwing Knights",
+    "slug": "deathwing-knights",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 250,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Deathwing Terminator Squad",
+    "slug": "deathwing-terminator-squad",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 180,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Inner Circle Companions",
+    "slug": "inner-circle-companions",
+    "factionsId": 4,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  }
+]

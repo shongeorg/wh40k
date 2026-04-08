@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Astra Telepathica", "slug": "astra-telepathica", "description": "The organization that controls and trains psykers across the Imperium. Responsible for the Black Ships, the Scholastica Psykana, and the Astronomican's operation.", "factionsId": 5, "institutionsId": 10 },
+  { "id": 2, "name": "Astropaths", "slug": "astropaths", "description": "Psyker-communicators bonded to the Emperor's soul. The only ones who can send messages across the vast distances of the Warp via the Astropathic Choir.", "factionsId": 5, "institutionsId": 10 },
+  { "id": 3, "name": "Scholastica Psykana", "slug": "scholastica-psykana", "description": "The governing body of sanctioned Imperial psykers. Trains and deploys battle-psykers to the Astra Militarum and Astartes.", "factionsId": 5, "institutionsId": 10 }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Logan Grimnar",
+    "slug": "logan-grimnar",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 110,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Njal Stormcaller",
+    "slug": "njal-stormcaller",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Arjac Rockfist",
+    "slug": "arjac-rockfist",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Ulrik the Slayer",
+    "slug": "ulrik-the-slayer",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Ragnar Blackmane",
+    "slug": "ragnar-blackmane",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Blood Claws",
+    "slug": "blood-claws",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 135,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Grey Hunters",
+    "slug": "grey-hunters",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 180,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Wolf Guard Terminators",
+    "slug": "wolf-guard-terminators",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 170,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "name": "Wulfen",
+    "slug": "wulfen",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "name": "Iron Priest",
+    "slug": "iron-priest",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 60,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Wolf Priest",
+    "slug": "wolf-priest",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 12,
+    "name": "Wolf Guard Battle Leader",
+    "slug": "wolf-guard-battle-leader",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "name": "Wolf Guard Headtakers",
+    "slug": "wolf-guard-headtakers",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "name": "Wulfen with Storm Shields",
+    "slug": "wulfen-with-storm-shields",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 15,
+    "name": "Wolf Guard Headtakers",
+    "slug": "wolf-guard-headtakers",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 16,
+    "name": "Wolf Scouts",
+    "slug": "wolf-scouts",
+    "factionsId": 17,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 4
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Gladiator Lancer",
+    "slug": "gladiator-lancer",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Gladiator Reaper",
+    "slug": "gladiator-reaper",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Gladiator Valiant",
+    "slug": "gladiator-valiant",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Impulsor",
+    "slug": "impulsor",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Repulsor",
+    "slug": "repulsor",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 180,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Repulsor Executioner",
+    "slug": "repulsor-executioner",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Land Raider Crusader",
+    "slug": "land-raider-crusader",
+    "factionsId": 9,
+    "type": "vehicle",
+    "points": 220,
+    "institutionsId": 4
+  }
+]

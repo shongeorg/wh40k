@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "name": "Cadian Castellan",
+    "slug": "cadian-castellan",
+    "factionsId": 5,
+    "type": "model",
+    "points": 55,
+    "institutionsId": 12
+  },
+  {
+    "id": 2,
+    "name": "Cadian Command Squad",
+    "slug": "cadian-command-squad",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 65,
+    "institutionsId": 12
+  },
+  {
+    "id": 3,
+    "name": "Commissar",
+    "slug": "commissar",
+    "factionsId": 5,
+    "type": "model",
+    "points": 30,
+    "institutionsId": 12
+  },
+  {
+    "id": 4,
+    "name": "Gaunt’s Ghosts",
+    "slug": "gaunt-s-ghosts",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 100,
+    "institutionsId": 12
+  },
+  {
+    "id": 5,
+    "name": "‘Iron Hand’ Straken [Legends]",
+    "slug": "iron-hand-straken-legends",
+    "factionsId": 5,
+    "type": "model",
+    "points": 55,
+    "institutionsId": 12
+  },
+  {
+    "id": 6,
+    "name": "Militarum Tempestus Command Squad",
+    "slug": "militarum-tempestus-command-squad",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 85,
+    "institutionsId": 12
+  },
+  {
+    "id": 7,
+    "name": "Nork Deddog",
+    "slug": "nork-deddog",
+    "factionsId": 5,
+    "type": "model",
+    "points": 60,
+    "institutionsId": 12
+  },
+  {
+    "id": 8,
+    "name": "Ogryn Bodyguard",
+    "slug": "ogryn-bodyguard",
+    "factionsId": 5,
+    "type": "model",
+    "points": 40,
+    "institutionsId": 12
+  },
+  {
+    "id": 9,
+    "name": "Primaris Psyker",
+    "slug": "primaris-psyker",
+    "factionsId": 5,
+    "type": "model",
+    "points": 60,
+    "institutionsId": 12
+  },
+  {
+    "id": 10,
+    "name": "Regimental Attachés [Legends]",
+    "slug": "regimental-attach-s-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 40,
+    "institutionsId": 12
+  },
+  {
+    "id": 11,
+    "name": "Tech-Priest Enginseer",
+    "slug": "tech-priest-enginseer",
+    "factionsId": 5,
+    "type": "model",
+    "points": 45,
+    "institutionsId": 12
+  },
+  {
+    "id": 12,
+    "name": "Sergeant Harker [Legends]",
+    "slug": "sergeant-harker-legends",
+    "factionsId": 5,
+    "type": "model",
+    "points": 40,
+    "institutionsId": 12
+  },
+  {
+    "id": 13,
+    "name": "Sly Marbo",
+    "slug": "sly-marbo",
+    "factionsId": 5,
+    "type": "model",
+    "points": 55,
+    "institutionsId": 12
+  },
+  {
+    "id": 14,
+    "name": "Ursula Creed",
+    "slug": "ursula-creed",
+    "factionsId": 5,
+    "type": "model",
+    "points": 85,
+    "institutionsId": 12
+  },
+  {
+    "id": 15,
+    "name": "Death Korps Grenadier Squad [Legends]",
+    "slug": "death-korps-grenadier-squad-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 110,
+    "institutionsId": 12
+  },
+  {
+    "id": 16,
+    "name": "Rein and Raus [Legends]",
+    "slug": "rein-and-raus-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 50,
+    "institutionsId": 12
+  },
+  {
+    "id": 17,
+    "name": "Quartermaster Cadre Squad [Legends]",
+    "slug": "quartermaster-cadre-squad-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 45,
+    "institutionsId": 12
+  },
+  {
+    "id": 18,
+    "name": "Elysian Sniper Squad [Legends]",
+    "slug": "elysian-sniper-squad-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 65,
+    "institutionsId": 12
+  },
+  {
+    "id": 19,
+    "name": "Tempestus Aquilons",
+    "slug": "tempestus-aquilons",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 100,
+    "institutionsId": 12
+  },
+  {
+    "id": 20,
+    "name": "Ratlings",
+    "slug": "ratlings",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 60,
+    "institutionsId": 12
+  },
+  {
+    "id": 21,
+    "name": "Krieg Command Squad",
+    "slug": "krieg-command-squad",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 65,
+    "institutionsId": 12
+  },
+  {
+    "id": 22,
+    "name": "Catachan Command Squad",
+    "slug": "catachan-command-squad",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 65,
+    "institutionsId": 12
+  },
+  {
+    "id": 23,
+    "name": "Ministorum Priest",
+    "slug": "ministorum-priest",
+    "factionsId": 5,
+    "type": "model",
+    "points": 35,
+    "institutionsId": 12
+  },
+  {
+    "id": 24,
+    "name": "Krieg Heavy Weapons Squad",
+    "slug": "krieg-heavy-weapons-squad",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 75,
+    "institutionsId": 12
+  },
+  {
+    "id": 25,
+    "name": "Provisionally Prepared [Legends]",
+    "slug": "provisionally-prepared-legends",
+    "factionsId": 5,
+    "type": "model",
+    "points": 40,
+    "institutionsId": 12
+  },
+  {
+    "id": 26,
+    "name": "Hell's Last [Legends]",
+    "slug": "hell-s-last-legends",
+    "factionsId": 5,
+    "type": "unit",
+    "points": 80,
+    "institutionsId": 12
+  }
+]

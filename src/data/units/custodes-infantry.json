@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "Aleya",
+    "slug": "aleya",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 5
+  },
+  {
+    "id": 2,
+    "name": "Allarus Custodians",
+    "slug": "allarus-custodians",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 5
+  },
+  {
+    "id": 3,
+    "name": "Blade Champion",
+    "slug": "blade-champion",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 5
+  },
+  {
+    "id": 4,
+    "name": "Custodian Guard",
+    "slug": "custodian-guard",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 160,
+    "institutionsId": 5
+  },
+  {
+    "id": 5,
+    "name": "Custodian Wardens",
+    "slug": "custodian-wardens",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 210,
+    "institutionsId": 5
+  },
+  {
+    "id": 6,
+    "name": "Knight-Centura",
+    "slug": "knight-centura",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 55,
+    "institutionsId": 5
+  },
+  {
+    "id": 7,
+    "name": "Prosecutors",
+    "slug": "prosecutors",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 40,
+    "institutionsId": 5
+  },
+  {
+    "id": 8,
+    "name": "Shield-Captain",
+    "slug": "shield-captain",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 5
+  },
+  {
+    "id": 9,
+    "name": "Shield-Captain in Allarus Terminator Armour",
+    "slug": "shield-captain-in-allarus-terminator-armour",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 130,
+    "institutionsId": 5
+  },
+  {
+    "id": 10,
+    "name": "Trajann Valoris",
+    "slug": "trajann-valoris",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 140,
+    "institutionsId": 5
+  },
+  {
+    "id": 11,
+    "name": "Valerian",
+    "slug": "valerian",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 110,
+    "institutionsId": 5
+  },
+  {
+    "id": 12,
+    "name": "Vigilators",
+    "slug": "vigilators",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 5
+  },
+  {
+    "id": 13,
+    "name": "Witchseekers",
+    "slug": "witchseekers",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 5
+  },
+  {
+    "id": 14,
+    "name": "Custodian Guard with Adrasite and Pyrithite spears",
+    "slug": "custodian-guard-with-adrasite-and-pyrithite-spears",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 250,
+    "institutionsId": 5
+  },
+  {
+    "id": 15,
+    "name": "Sagittarum Custodians",
+    "slug": "sagittarum-custodians",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 225,
+    "institutionsId": 5
+  },
+  {
+    "id": 16,
+    "name": "Aquilon Custodians",
+    "slug": "aquilon-custodians",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 195,
+    "institutionsId": 5
+  },
+  {
+    "id": 17,
+    "name": "Venatari Custodians",
+    "slug": "venatari-custodians",
+    "factionsId": 8,
+    "type": "infantry",
+    "points": 165,
+    "institutionsId": 5
+  }
+]

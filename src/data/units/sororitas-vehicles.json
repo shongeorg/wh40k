@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Castigator",
+    "slug": "castigator",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 13
+  },
+  {
+    "id": 2,
+    "name": "Exorcist",
+    "slug": "exorcist",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 210,
+    "institutionsId": 13
+  },
+  {
+    "id": 3,
+    "name": "Immolator",
+    "slug": "immolator",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 115,
+    "institutionsId": 13
+  },
+  {
+    "id": 4,
+    "name": "Mortifiers",
+    "slug": "mortifiers",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 70,
+    "institutionsId": 13
+  },
+  {
+    "id": 5,
+    "name": "Morvenn Vahl",
+    "slug": "morvenn-vahl",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 170,
+    "institutionsId": 13
+  },
+  {
+    "id": 6,
+    "name": "Paragon Warsuits",
+    "slug": "paragon-warsuits",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 210,
+    "institutionsId": 13
+  },
+  {
+    "id": 7,
+    "name": "Penitent Engines",
+    "slug": "penitent-engines",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 13
+  },
+  {
+    "id": 8,
+    "name": "Sororitas Rhino",
+    "slug": "sororitas-rhino",
+    "factionsId": 7,
+    "type": "vehicle",
+    "points": 75,
+    "institutionsId": 13
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Chaplain Grimaldus",
+    "slug": "chaplain-grimaldus",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 110,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "High Marshal Helbrecht",
+    "slug": "high-marshal-helbrecht",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Crusader Squad",
+    "slug": "crusader-squad",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 150,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Sword Brethren Squad",
+    "slug": "sword-brethren-squad",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Emperor's Champion",
+    "slug": "emperor's-champion",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Castellan",
+    "slug": "castellan",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 60,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Marshal",
+    "slug": "marshal",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Execrator",
+    "slug": "execrator",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "name": "Crusade Ancient",
+    "slug": "crusade-ancient",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "name": "Sternguard Veteran Squad",
+    "slug": "sternguard-veteran-squad",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Terminator Squad",
+    "slug": "terminator-squad",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 175,
+    "institutionsId": 4
+  },
+  {
+    "id": 12,
+    "name": "Emperor's Champion (Anointed)",
+    "slug": "emperor's-champion-anointed",
+    "factionsId": 9,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  }
+]

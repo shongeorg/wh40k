@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "name": "Aestred Thurga and Agathae Dolan",
+    "slug": "aestred-thurga-and-agathae-dolan",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 13
+  },
+  {
+    "id": 2,
+    "name": "Arco-Flagellants",
+    "slug": "arco-flagellants",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 45,
+    "institutionsId": 13
+  },
+  {
+    "id": 3,
+    "name": "Canoness",
+    "slug": "canoness",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 13
+  },
+  {
+    "id": 4,
+    "name": "Daemonifuge",
+    "slug": "daemonifuge",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 13
+  },
+  {
+    "id": 5,
+    "name": "Dialogus",
+    "slug": "dialogus",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 40,
+    "institutionsId": 13
+  },
+  {
+    "id": 6,
+    "name": "Dogmata",
+    "slug": "dogmata",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 45,
+    "institutionsId": 13
+  },
+  {
+    "id": 7,
+    "name": "Hospitaller",
+    "slug": "hospitaller",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 13
+  },
+  {
+    "id": 8,
+    "name": "Imagifier",
+    "slug": "imagifier",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 13
+  },
+  {
+    "id": 9,
+    "name": "Palatine",
+    "slug": "palatine",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 13
+  },
+  {
+    "id": 10,
+    "name": "Ministorum Priest",
+    "slug": "ministorum-priest",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 13
+  },
+  {
+    "id": 11,
+    "name": "Retributor Squad",
+    "slug": "retributor-squad",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 13
+  },
+  {
+    "id": 12,
+    "name": "Saint Celestine",
+    "slug": "saint-celestine",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 150,
+    "institutionsId": 13
+  },
+  {
+    "id": 13,
+    "name": "Seraphim Squad",
+    "slug": "seraphim-squad",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 13
+  },
+  {
+    "id": 14,
+    "name": "Triumph of Saint Katherine",
+    "slug": "triumph-of-saint-katherine",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 235,
+    "institutionsId": 13
+  },
+  {
+    "id": 15,
+    "name": "Zephyrim Squad",
+    "slug": "zephyrim-squad",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 13
+  },
+  {
+    "id": 16,
+    "name": "Geminae Superia",
+    "slug": "geminae-superia",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": null,
+    "institutionsId": 13
+  },
+  {
+    "id": 17,
+    "name": "Canoness with Jump Pack",
+    "slug": "canoness-with-jump-pack",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 13
+  },
+  {
+    "id": 18,
+    "name": "Sanctifiers",
+    "slug": "sanctifiers",
+    "factionsId": 7,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 13
+  }
+]

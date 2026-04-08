@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Nephilim Jetfighter",
+    "slug": "nephilim-jetfighter",
+    "factionsId": 4,
+    "type": "vehicle",
+    "points": 195,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Ravenwing Dark Talon",
+    "slug": "ravenwing-dark-talon",
+    "factionsId": 4,
+    "type": "vehicle",
+    "points": 210,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Land Speeder Vengeance",
+    "slug": "land-speeder-vengeance",
+    "factionsId": 4,
+    "type": "vehicle",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Ravenwing Darkshroud",
+    "slug": "ravenwing-darkshroud",
+    "factionsId": 4,
+    "type": "vehicle",
+    "points": 100,
+    "institutionsId": 4
+  }
+]

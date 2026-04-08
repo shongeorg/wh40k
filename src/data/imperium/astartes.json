@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Dark Angels",
+    "slug": "dark-angels",
+    "description": "The First Legion, secretive and honorable, hiding the truth of the Fallen.",
+    "primarchId": 1,
+    "factionsId": 4,
+    "institutionsId": 4,
+    "units": [1, 2, 3, 4, 5, 6, 7, 8],
+    "vehicleUnits": [1, 2, 3, 4]
+  },
+  {
+    "id": 2,
+    "name": "Emperor's Children",
+    "slug": "emperors-children",
+    "description": "Once perfectionists of beauty, now obsessed with the excesses of Slaanesh.",
+    "primarchId": 3,
+    "factionsId": 24,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Iron Warriors",
+    "slug": "iron-warriors",
+    "description": "Masters of siege warfare, bitter and relentless.",
+    "primarchId": 4,
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "White Scars",
+    "slug": "white-scars",
+    "description": "Swift cavalry warriors, masters of the lightning strike.",
+    "primarchId": 5,
+    "factionsId": 18,
+    "institutionsId": 4,
+    "units": [1],
+    "vehicleUnits": []
+  },
+  {
+    "id": 5,
+    "name": "Space Wolves",
+    "slug": "space-wolves",
+    "description": "Feral warriors of Fenris, fierce and independent.",
+    "primarchId": 6,
+    "factionsId": 17,
+    "institutionsId": 4,
+    "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    "vehicleUnits": [1, 2, 3, 4]
+  },
+  {
+    "id": 6,
+    "name": "Imperial Fists",
+    "slug": "imperial-fists",
+    "description": "Masters of fortification and defense, defenders of Terra.",
+    "primarchId": 7,
+    "factionsId": 12,
+    "institutionsId": 4,
+    "units": [1, 2, 3],
+    "vehicleUnits": []
+  },
+  {
+    "id": 7,
+    "name": "Night Lords",
+    "slug": "night-lords",
+    "description": "Masters of terror tactics and night warfare.",
+    "primarchId": 8,
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Blood Angels",
+    "slug": "blood-angels",
+    "description": "Noble and artistic, cursed with the Red Thirst.",
+    "primarchId": 9,
+    "factionsId": 3,
+    "institutionsId": 4,
+    "units": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+    "vehicleUnits": [1, 2]
+  },
+  {
+    "id": 9,
+    "name": "Iron Hands",
+    "slug": "iron-hands",
+    "description": "Cybernetic warriors who believe flesh is weak.",
+    "primarchId": 10,
+    "factionsId": 14,
+    "institutionsId": 4,
+    "units": [1, 2],
+    "vehicleUnits": []
+  },
+  {
+    "id": 10,
+    "name": "World Eaters",
+    "slug": "world-eaters",
+    "description": "Berserkers of Khorne, consumed by mindless rage.",
+    "primarchId": 12,
+    "factionsId": 26,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Ultramarines",
+    "slug": "ultramarines",
+    "description": "The exemplars of the Codex Astartes, disciplined and strategic.",
+    "primarchId": 13,
+    "factionsId": 2,
+    "institutionsId": 4,
+    "units": [1, 2, 3, 4, 5, 6, 7, 8],
+    "vehicleUnits": []
+  },
+  {
+    "id": 12,
+    "name": "Death Guard",
+    "slug": "death-guard",
+    "description": "Plague warriors of Nurgle, immortal and rotting.",
+    "primarchId": 14,
+    "factionsId": 23,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "name": "Thousand Sons",
+    "slug": "thousand-sons",
+    "description": "Psykers bound to Tzeentch, cursed by the Rubric.",
+    "primarchId": 15,
+    "factionsId": 25,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "name": "Sons of Horus",
+    "slug": "sons-of-horus",
+    "description": "Formerly the Luna Wolves, the Warmaster's chosen.",
+    "primarchId": 16,
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 15,
+    "name": "Word Bearers",
+    "slug": "word-bearers",
+    "description": "The first to turn to Chaos, dark missionaries.",
+    "primarchId": 17,
+    "factionsId": 20,
+    "institutionsId": 4
+  },
+  {
+    "id": 16,
+    "name": "Salamanders",
+    "slug": "salamanders",
+    "description": "Compassionate warrior-smiths, masters of flame.",
+    "primarchId": 18,
+    "factionsId": 16,
+    "institutionsId": 4,
+    "units": [1, 2],
+    "vehicleUnits": []
+  },
+  {
+    "id": 17,
+    "name": "Raven Guard",
+    "slug": "raven-guard",
+    "description": "Masters of stealth and hit-and-run tactics.",
+    "primarchId": 19,
+    "factionsId": 15,
+    "institutionsId": 4,
+    "units": [1, 2],
+    "vehicleUnits": []
+  },
+  {
+    "id": 18,
+    "name": "Alpha Legion",
+    "slug": "alpha-legion",
+    "description": "The Hydra — masters of deception and subterfuge.",
+    "primarchId": 20,
+    "factionsId": 20,
+    "institutionsId": 4
+  }
+]

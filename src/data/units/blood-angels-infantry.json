@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Astorath",
+    "slug": "astorath",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Chief Librarian Mephiston",
+    "slug": "chief-librarian-mephiston",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Commander Dante",
+    "slug": "commander-dante",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Death Company Intercessors",
+    "slug": "death-company-intercessors",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Death Company Marines with Jump Packs",
+    "slug": "death-company-marines-with-jump-packs",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Lemartes",
+    "slug": "lemartes",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Sanguinary Guard",
+    "slug": "sanguinary-guard",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 125,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Sanguinary Priest",
+    "slug": "sanguinary-priest",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "name": "The Sanguinor",
+    "slug": "the-sanguinor",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 140,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "name": "Blood Angels Captain",
+    "slug": "blood-angels-captain",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Death Company Captain",
+    "slug": "death-company-captain",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 12,
+    "name": "Death Company Captain with Jump Pack",
+    "slug": "death-company-captain-with-jump-pack",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "name": "Death Company Marines with Bolt Rifles",
+    "slug": "death-company-marines-with-bolt-rifles",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "name": "Death Company Marines",
+    "slug": "death-company-marines",
+    "factionsId": 3,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Bjorn the Fell-Handed",
+    "slug": "bjorn-the-fell-handed",
+    "factionsId": 17,
+    "type": "vehicle",
+    "points": 170,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Wulfen Dreadnought",
+    "slug": "wulfen-dreadnought",
+    "factionsId": 17,
+    "type": "vehicle",
+    "points": 145,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Murderfang",
+    "slug": "murderfang",
+    "factionsId": 17,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Venerable Dreadnought",
+    "slug": "venerable-dreadnought",
+    "factionsId": 17,
+    "type": "vehicle",
+    "points": 140,
+    "institutionsId": 4
+  }
+]

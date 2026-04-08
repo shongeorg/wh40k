@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Baal Predator",
+    "slug": "baal-predator",
+    "factionsId": 3,
+    "type": "vehicle",
+    "points": 125,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Death Company Dreadnought",
+    "slug": "death-company-dreadnought",
+    "factionsId": 3,
+    "type": "vehicle",
+    "points": 160,
+    "institutionsId": 4
+  }
+]

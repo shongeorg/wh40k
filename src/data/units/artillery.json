@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Basilisk",
+    "slug": "basilisk",
+    "factionsId": 5,
+    "type": "artillery",
+    "points": 140,
+    "institutionsId": 12
+  },
+  {
+    "id": 2,
+    "name": "Deathstrike",
+    "slug": "deathstrike",
+    "factionsId": 5,
+    "type": "artillery",
+    "points": 145,
+    "institutionsId": 12
+  },
+  {
+    "id": 3,
+    "name": "Manticore",
+    "slug": "manticore",
+    "factionsId": 5,
+    "type": "artillery",
+    "points": 165,
+    "institutionsId": 12
+  },
+  {
+    "id": 4,
+    "name": "Wyvern",
+    "slug": "wyvern",
+    "factionsId": 5,
+    "type": "artillery",
+    "points": 110,
+    "institutionsId": 12
+  }
+]

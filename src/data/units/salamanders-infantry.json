@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Adrax Agatone",
+    "slug": "adrax-agatone",
+    "factionsId": 16,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Vulkan He'stan",
+    "slug": "vulkan-he'stan",
+    "factionsId": 16,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  }
+]

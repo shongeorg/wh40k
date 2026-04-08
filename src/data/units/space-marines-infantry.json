@@ -1,0 +1,434 @@
+[
+  {
+    "id": 1,
+    "name": "Captain in Gravis Armour",
+    "slug": "captain-in-gravis-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Captain in Phobos Armour",
+    "slug": "captain-in-phobos-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Captain in Terminator Armour",
+    "slug": "captain-in-terminator-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Captain with Jump Pack",
+    "slug": "captain-with-jump-pack",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Intercessor Squad",
+    "slug": "intercessor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Infernus Squad",
+    "slug": "infernus-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Assault Intercessor Squad",
+    "slug": "assault-intercessor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Heavy Intercessor Squad",
+    "slug": "heavy-intercessor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 9,
+    "name": "Infiltrator Squad",
+    "slug": "infiltrator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 10,
+    "name": "Incursor Squad",
+    "slug": "incursor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 11,
+    "name": "Tactical Squad",
+    "slug": "tactical-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 140,
+    "institutionsId": 4
+  },
+  {
+    "id": 12,
+    "name": "Scout Squad",
+    "slug": "scout-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 13,
+    "name": "Bladeguard Veteran Squad",
+    "slug": "bladeguard-veteran-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 14,
+    "name": "Vanguard Veteran Squad with Jump Packs",
+    "slug": "vanguard-veteran-squad-with-jump-packs",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 15,
+    "name": "Sternguard Veteran Squad",
+    "slug": "sternguard-veteran-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 16,
+    "name": "Reiver Squad",
+    "slug": "reiver-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 17,
+    "name": "Aggressor Squad",
+    "slug": "aggressor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 18,
+    "name": "Terminator Assault Squad",
+    "slug": "terminator-assault-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 180,
+    "institutionsId": 4
+  },
+  {
+    "id": 19,
+    "name": "Terminator Squad",
+    "slug": "terminator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 170,
+    "institutionsId": 4
+  },
+  {
+    "id": 20,
+    "name": "Centurion Assault Squad",
+    "slug": "centurion-assault-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 150,
+    "institutionsId": 4
+  },
+  {
+    "id": 21,
+    "name": "Centurion Devastator Squad",
+    "slug": "centurion-devastator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 165,
+    "institutionsId": 4
+  },
+  {
+    "id": 22,
+    "name": "Suppressor Squad",
+    "slug": "suppressor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 23,
+    "name": "Inceptor Squad",
+    "slug": "inceptor-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 24,
+    "name": "Hellblaster Squad",
+    "slug": "hellblaster-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 110,
+    "institutionsId": 4
+  },
+  {
+    "id": 25,
+    "name": "Eliminator Squad",
+    "slug": "eliminator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 26,
+    "name": "Eradicator Squad",
+    "slug": "eradicator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 27,
+    "name": "Devastator Squad",
+    "slug": "devastator-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 28,
+    "name": "Desolation Squad",
+    "slug": "desolation-squad",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 200,
+    "institutionsId": 4
+  },
+  {
+    "id": 29,
+    "name": "Lieutenant",
+    "slug": "lieutenant",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 4
+  },
+  {
+    "id": 30,
+    "name": "Lieutenant in Reiver Armour",
+    "slug": "lieutenant-in-reiver-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 55,
+    "institutionsId": 4
+  },
+  {
+    "id": 31,
+    "name": "Lieutenant in Phobos Armour",
+    "slug": "lieutenant-in-phobos-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 55,
+    "institutionsId": 4
+  },
+  {
+    "id": 32,
+    "name": "Librarian",
+    "slug": "librarian",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 65,
+    "institutionsId": 4
+  },
+  {
+    "id": 33,
+    "name": "Librarian in Phobos Armour",
+    "slug": "librarian-in-phobos-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 34,
+    "name": "Librarian in Terminator Armour",
+    "slug": "librarian-in-terminator-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 35,
+    "name": "Chaplain",
+    "slug": "chaplain",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 60,
+    "institutionsId": 4
+  },
+  {
+    "id": 36,
+    "name": "Chaplain in Terminator Armour",
+    "slug": "chaplain-in-terminator-armour",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 37,
+    "name": "Chaplain with Jump Pack",
+    "slug": "chaplain-with-jump-pack",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 38,
+    "name": "Techmarine",
+    "slug": "techmarine",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 55,
+    "institutionsId": 4
+  },
+  {
+    "id": 39,
+    "name": "Lieutenant with Combi-weapon",
+    "slug": "lieutenant-with-combi-weapon",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 40,
+    "name": "Apothecary",
+    "slug": "apothecary",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 4
+  },
+  {
+    "id": 41,
+    "name": "Apothecary Biologis",
+    "slug": "apothecary-biologis",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 42,
+    "name": "Ancient",
+    "slug": "ancient",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 50,
+    "institutionsId": 4
+  },
+  {
+    "id": 43,
+    "name": "Bladeguard Ancient",
+    "slug": "bladeguard-ancient",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 45,
+    "institutionsId": 4
+  },
+  {
+    "id": 44,
+    "name": "Ancient in Terminator Armor",
+    "slug": "ancient-in-terminator-armor",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 45,
+    "name": "Judiciar",
+    "slug": "judiciar",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 46,
+    "name": "Captain",
+    "slug": "captain",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 80,
+    "institutionsId": 4
+  },
+  {
+    "id": 47,
+    "name": "Assault Intercessors with Jump Packs",
+    "slug": "assault-intercessors-with-jump-packs",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  },
+  {
+    "id": 48,
+    "name": "Company Heroes",
+    "slug": "company-heroes",
+    "factionsId": 1,
+    "type": "infantry",
+    "points": 105,
+    "institutionsId": 4
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Darnath Lysander",
+    "slug": "darnath-lysander",
+    "factionsId": 12,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Tor Garadon",
+    "slug": "tor-garadon",
+    "factionsId": 12,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Pedro Kantor",
+    "slug": "pedro-kantor",
+    "factionsId": 12,
+    "type": "infantry",
+    "points": 90,
+    "institutionsId": 4
+  }
+]

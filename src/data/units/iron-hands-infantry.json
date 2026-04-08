@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Iron Father Feirros",
+    "slug": "iron-father-feirros",
+    "factionsId": 14,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Caanok Var",
+    "slug": "caanok-var",
+    "factionsId": 14,
+    "type": "infantry",
+    "points": 100,
+    "institutionsId": 4
+  }
+]

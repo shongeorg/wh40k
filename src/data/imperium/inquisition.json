@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Ordo Xenos", "slug": "ordo-xenos", "description": "The Ordos Xenos — Inquisitors dedicated to combating alien threats to the Imperium. They hunt down xenos infiltrators, investigate alien artifacts, and purge xenos-tainted worlds.", "factionsId": 19, "institutionsId": 7 },
+  { "id": 2, "name": "Ordo Malleus", "slug": "ordo-malleus", "description": "The Hammer of Daemons — Inquisitors who battle the forces of Chaos and the daemonic incursions from the Warp. The oldest of the Ordos.", "factionsId": 19, "institutionsId": 7 },
+  { "id": 3, "name": "Ordo Hereticus", "slug": "ordo-hereticus", "description": "The Witch Hunters — Inquisitors who root out internal threats: mutants, rogue psykers, heretics, and cults within the Imperium.", "factionsId": 19, "institutionsId": 7 }
+]

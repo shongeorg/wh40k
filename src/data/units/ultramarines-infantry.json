@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Captain Sicarius",
+    "slug": "captain-sicarius",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 85,
+    "institutionsId": 4
+  },
+  {
+    "id": 2,
+    "name": "Chief Librarian Tigurius",
+    "slug": "chief-librarian-tigurius",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 75,
+    "institutionsId": 4
+  },
+  {
+    "id": 3,
+    "name": "Marneus Calgar",
+    "slug": "marneus-calgar",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 200,
+    "institutionsId": 4
+  },
+  {
+    "id": 4,
+    "name": "Uriel Ventris",
+    "slug": "uriel-ventris",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 95,
+    "institutionsId": 4
+  },
+  {
+    "id": 5,
+    "name": "Lieutenant Titus",
+    "slug": "lieutenant-titus",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 70,
+    "institutionsId": 4
+  },
+  {
+    "id": 6,
+    "name": "Marneus Calgar in Armour of Antilochus",
+    "slug": "marneus-calgar-in-armour-of-antilochus",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 140,
+    "institutionsId": 4
+  },
+  {
+    "id": 7,
+    "name": "Cato Sicarius",
+    "slug": "cato-sicarius",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 120,
+    "institutionsId": 4
+  },
+  {
+    "id": 8,
+    "name": "Victrix Honour Guard",
+    "slug": "victrix-honour-guard",
+    "factionsId": 2,
+    "type": "infantry",
+    "points": 130,
+    "institutionsId": 4
+  }
+]

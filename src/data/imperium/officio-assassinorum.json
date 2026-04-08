@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Officio Assassinorum", "slug": "officio-assassinorum", "description": "The secret temples of assassins — elite killers serving the Emperor and the High Lords. Each temple specializes in a different method of assassination.", "factionsId": 19, "institutionsId": 8 },
+  { "id": 2, "name": "Temple Vindicare", "slug": "temple-vindicare", "description": "The Temple of Marksmen — master snipers who eliminate high-value targets from extreme range with longshot rifles.", "factionsId": 19, "institutionsId": 8 },
+  { "id": 3, "name": "Temple Eversor", "slug": "temple-eversor", "description": "The Temple of Assassins — berserker killers enhanced by combat drugs, sent to decapitate enemy forces in close combat.", "factionsId": 19, "institutionsId": 8 },
+  { "id": 4, "name": "Temple Callidus", "slug": "temple-callidus", "description": "The Temple of Shapeshifters — masters of infiltration and disguise, using the Polymorphine drug to assume any identity.", "factionsId": 19, "institutionsId": 8 },
+  { "id": 5, "name": "Temple Culexus", "slug": "temple-culexus", "description": "The Temple of the Soulless — home to Pariah assassins who are soulless blanks, immune to psychic powers and devastating to psykers and daemons.", "factionsId": 19, "institutionsId": 8 }
+]
