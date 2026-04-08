@@ -1,0 +1,114 @@
+---
+import emperor from '../../data/imperium/emperor.json';
+import highLords from '../../data/imperium/high-lords.json';
+import adeptusTerra from '../../data/imperium/adeptus-terra.json';
+import planetaryGovernors from '../../data/imperium/planetary-governors.json';
+import astraTelepathica from '../../data/imperium/astra-telepathica.json';
+import navisNobilite from '../../data/imperium/navis-nobilite.json';
+import inquisition from '../../data/imperium/inquisition.json';
+import adeptusMinistorum from '../../data/imperium/adeptus-ministorum.json';
+import adeptaSororitas from '../../data/imperium/adepta-sororitas.json';
+import astraMilitarum from '../../data/imperium/astra-militarum.json';
+import officioAssassinorum from '../../data/imperium/officio-assassinorum.json';
+import adeptusMechanicus from '../../data/imperium/adeptus-mechanicus.json';
+import collegiaTitanica from '../../data/imperium/collegia-titanica.json';
+import theMasses from '../../data/imperium/the-masses.json';
+import servitors from '../../data/imperium/servitors.json';
+import scribes from '../../data/imperium/scribes.json';
+import imperialNavy from '../../data/imperium/imperial-navy.json';
+import sistersOfSilence from '../../data/imperium/sisters-of-silence.json';
+import primarchs from '../../data/imperium/primarchs.json';
+import astartes from '../../data/imperium/astartes.json';
+import adeptusCustodes from '../../data/imperium/adeptus-custodes.json';
+import factions from '../../data/factions/factions.json';
+
+const imperiumIds = factions.filter(f => f.alignment === 'imperium').map(f => f.id);
+const chaosIds = factions.filter(f => f.alignment === 'chaos').map(f => f.id);
+const loyalPrimarchs = primarchs.filter(p => imperiumIds.includes(p.factionsId));
+const traitorPrimarchs = primarchs.filter(p => chaosIds.includes(p.factionsId));
+const lostPrimarchs = primarchs.filter(p => p.factionsId === null);
+const deadPrimarchs = [9, 10, 8, 16]; // Sanguinius, Ferrus Manus, Curze, Horus
+const loyalAstartes = astartes.filter(a => imperiumIds.includes(a.factionsId));
+const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>WH40K — Imperium</title>
+	</head>
+	<body>
+		<h1>The Imperium of Man</h1>
+
+		<h2>1. Supreme Authority</h2>
+		<ul>
+			{emperor.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{highLords.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>2. Superhumans & Defenders</h2>
+		<ul>
+			{loyalPrimarchs.filter(p => !deadPrimarchs.includes(p.id)).map(e => <li><strong>{e.number}. {e.name}</strong> — {e.legion}</li>)}
+			{adeptusCustodes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{loyalAstartes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{sistersOfSilence.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>2a. Fallen Primarchs (Deceased)</h2>
+		<ul>
+			{primarchs.filter(p => deadPrimarchs.includes(p.id)).map(e => <li><strong>{e.number}. {e.name}</strong> — {e.legion} — <em>Deceased</em></li>)}
+		</ul>
+
+		<h2>2b. Lost Primarchs (Expunged)</h2>
+		<ul>
+			{lostPrimarchs.map(e => <li><strong>{e.number}. {e.name}</strong> — {e.legion}</li>)}
+		</ul>
+
+		<h2>2c. Traitor Primarchs & Legions (Chaos)</h2>
+		<ul>
+			{traitorPrimarchs.map(e => <li><strong>{e.number}. {e.name}</strong> — {e.legion}</li>)}
+		</ul>
+		<ul>
+			{traitorAstartes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>3. State Apparatus & Psykers</h2>
+		<ul>
+			{adeptusTerra.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{planetaryGovernors.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{astraTelepathica.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{navisNobilite.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>4. Military & Faith</h2>
+		<ul>
+			{inquisition.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{adeptusMinistorum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{adeptaSororitas.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{astraMilitarum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{officioAssassinorum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>5. Technology & Production</h2>
+		<ul>
+			{adeptusMechanicus.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{collegiaTitanica.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>6. Lower Classes & Resources</h2>
+		<ul>
+			{theMasses.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{servitors.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{scribes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+
+		<h2>7. The Fleet</h2>
+		<ul>
+			{imperialNavy.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+		</ul>
+	</body>
+</html>

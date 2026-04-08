@@ -9,14 +9,14 @@ import primarchs from '../data/imperium/primarchs.json';
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>WH40K — Primarchs</title>
+		<title>WH40K</title>
 	</head>
 	<body>
-		<h1>The 20 Primarchs</h1>
 		<ul>
-			{primarchs.map(p => (
-				<li><strong>{p.number}.</strong> <a href={`/imperium/primarchs/${p.slug}`}>{p.name}</a> — {p.legion}</li>
-			))}
+			<li>
+				<a href="/imperium">imperium</a>
+			</li>
 		</ul>
+		
 	</body>
 </html>
