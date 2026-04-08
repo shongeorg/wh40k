@@ -93,6 +93,19 @@ Everything is yet to be built.
 
 **Підхід:** Замінити текст у списку на `<a href="/primarchs/...">` для кожного з 20 примархів
 
+### Issue #4: Генератор сторінок з JSON + data-файл примархів ✅ DONE
+
+**Задача:** Створити систему генерації статичних `.md` сторінок з JSON-даних
+
+**Підхід:** Кожен JSON файл в `src/data/` — масив об'єктів з `id` (унікальний), `slug` (для URL), `description`
+
+### Issue #5: Primarch pages (index + 20 detail pages)
+
+**План:**
+1. Створити `src/pages/primarchs/index.astro` — список 20 примархів з `src/data/imperium/primarchs.json`
+2. Створити 20 директорій: `src/pages/primarchs/I-lion-el-jonson/`, `II-unknown/`, `III-fulgrim/` ... `XX-alpharius-omegon/`
+3. У кожній — `index.astro` з `BaseLayout`, імпорт `primarchs.json`, фільтр по `slug`, вивід заголовка + опису
+
 ### Issue #4: Генератор сторінок з JSON + data-файл примархів
 
 **Задача:** Створити систему генерації статичних `.md` сторінок з JSON-даних

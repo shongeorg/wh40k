@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import primarchs from '../../../data/imperium/primarchs.json';
+
+const p = primarchs.find(x => x.slug === 'IX-sanguinius');
+---
+
+<BaseLayout title={p.name}>
+	<h1>{p.name}</h1>
+	<p>{p.description}</p>
+</BaseLayout>

@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import primarchs from '../../data/imperium/primarchs.json';
+---
+
+<BaseLayout title="WH40K — Primarchs">
+	<h1>The 20 Primarchs</h1>
+	<ul>
+		{primarchs.map(p => (
+			<li><strong>{p.number}.</strong> <a href={`/primarchs/${p.slug}`}>{p.name}</a> — {p.legion}</li>
+		))}
+	</ul>
+</BaseLayout>
