@@ -1,25 +1,25 @@
 ---
 const primarchs = [
-  { number: "I", name: "Lion El'Jonson", legion: "Dark Angels" },
-  { number: "II", name: "Unknown", legion: "Expunged" },
-  { number: "III", name: "Fulgrim", legion: "Emperor's Children" },
-  { number: "IV", name: "Perturabo", legion: "Iron Warriors" },
-  { number: "V", name: "Jaghatai Khan", legion: "White Scars" },
-  { number: "VI", name: "Leman Russ", legion: "Space Wolves" },
-  { number: "VII", name: "Rogal Dorn", legion: "Imperial Fists" },
-  { number: "VIII", name: "Konrad Curze", legion: "Night Lords" },
-  { number: "IX", name: "Sanguinius", legion: "Blood Angels" },
-  { number: "X", name: "Ferrus Manus", legion: "Iron Hands" },
-  { number: "XI", name: "Unknown", legion: "Expunged" },
-  { number: "XII", name: "Angron", legion: "World Eaters" },
-  { number: "XIII", name: "Roboute Guilliman", legion: "Ultramarines" },
-  { number: "XIV", name: "Mortarion", legion: "Death Guard" },
-  { number: "XV", name: "Magnus the Red", legion: "Thousand Sons" },
-  { number: "XVI", name: "Horus Lupercal", legion: "Sons of Horus" },
-  { number: "XVII", name: "Lorgar Aurelian", legion: "Word Bearers" },
-  { number: "XVIII", name: "Vulkan", legion: "Salamanders" },
-  { number: "XIX", name: "Corvus Corax", legion: "Raven Guard" },
-  { number: "XX", name: "Alpharius Omegon", legion: "Alpha Legion" },
+  { number: "I", name: "Lion El'Jonson", legion: "Dark Angels", slug: "I-lion-el-jonson" },
+  { number: "II", name: "Unknown", legion: "Expunged", slug: "II-unknown" },
+  { number: "III", name: "Fulgrim", legion: "Emperor's Children", slug: "III-fulgrim" },
+  { number: "IV", name: "Perturabo", legion: "Iron Warriors", slug: "IV-perturabo" },
+  { number: "V", name: "Jaghatai Khan", legion: "White Scars", slug: "V-jaghatai-khan" },
+  { number: "VI", name: "Leman Russ", legion: "Space Wolves", slug: "VI-leman-russ" },
+  { number: "VII", name: "Rogal Dorn", legion: "Imperial Fists", slug: "VII-rogal-dorn" },
+  { number: "VIII", name: "Konrad Curze", legion: "Night Lords", slug: "VIII-konrad-curze" },
+  { number: "IX", name: "Sanguinius", legion: "Blood Angels", slug: "IX-sanguinius" },
+  { number: "X", name: "Ferrus Manus", legion: "Iron Hands", slug: "X-ferrus-manus" },
+  { number: "XI", name: "Unknown", legion: "Expunged", slug: "XI-unknown" },
+  { number: "XII", name: "Angron", legion: "World Eaters", slug: "XII-angron" },
+  { number: "XIII", name: "Roboute Guilliman", legion: "Ultramarines", slug: "XIII-roboute-guilliman" },
+  { number: "XIV", name: "Mortarion", legion: "Death Guard", slug: "XIV-mortarion" },
+  { number: "XV", name: "Magnus the Red", legion: "Thousand Sons", slug: "XV-magnus-the-red" },
+  { number: "XVI", name: "Horus Lupercal", legion: "Sons of Horus", slug: "XVI-horus-lupercal" },
+  { number: "XVII", name: "Lorgar Aurelian", legion: "Word Bearers", slug: "XVII-lorgar-aurelian" },
+  { number: "XVIII", name: "Vulkan", legion: "Salamanders", slug: "XVIII-vulkan" },
+  { number: "XIX", name: "Corvus Corax", legion: "Raven Guard", slug: "XIX-corvus-corax" },
+  { number: "XX", name: "Alpharius Omegon", legion: "Alpha Legion", slug: "XX-alpharius-omegon" },
 ];
 ---
 
@@ -36,7 +36,7 @@ const primarchs = [
 		<h1>The 20 Primarchs</h1>
 		<ul>
 			{primarchs.map(p => (
-				<li><strong>{p.number}.</strong> {p.name} — {p.legion}</li>
+				<li><strong>{p.number}.</strong> <a href={`/primarchs/${p.slug}`}>{p.name}</a> — {p.legion}</li>
 			))}
 		</ul>
 	</body>
