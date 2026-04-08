@@ -1,5 +1,26 @@
 ---
-
+const primarchs = [
+  { number: "I", name: "Lion El'Jonson", legion: "Dark Angels" },
+  { number: "II", name: "Unknown", legion: "Expunged" },
+  { number: "III", name: "Fulgrim", legion: "Emperor's Children" },
+  { number: "IV", name: "Perturabo", legion: "Iron Warriors" },
+  { number: "V", name: "Jaghatai Khan", legion: "White Scars" },
+  { number: "VI", name: "Leman Russ", legion: "Space Wolves" },
+  { number: "VII", name: "Rogal Dorn", legion: "Imperial Fists" },
+  { number: "VIII", name: "Konrad Curze", legion: "Night Lords" },
+  { number: "IX", name: "Sanguinius", legion: "Blood Angels" },
+  { number: "X", name: "Ferrus Manus", legion: "Iron Hands" },
+  { number: "XI", name: "Unknown", legion: "Expunged" },
+  { number: "XII", name: "Angron", legion: "World Eaters" },
+  { number: "XIII", name: "Roboute Guilliman", legion: "Ultramarines" },
+  { number: "XIV", name: "Mortarion", legion: "Death Guard" },
+  { number: "XV", name: "Magnus the Red", legion: "Thousand Sons" },
+  { number: "XVI", name: "Horus Lupercal", legion: "Sons of Horus" },
+  { number: "XVII", name: "Lorgar Aurelian", legion: "Word Bearers" },
+  { number: "XVIII", name: "Vulkan", legion: "Salamanders" },
+  { number: "XIX", name: "Corvus Corax", legion: "Raven Guard" },
+  { number: "XX", name: "Alpharius Omegon", legion: "Alpha Legion" },
+];
 ---
 
 <html lang="en">
@@ -9,9 +30,14 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>WH40K — Primarchs</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>The 20 Primarchs</h1>
+		<ul>
+			{primarchs.map(p => (
+				<li><strong>{p.number}.</strong> {p.name} — {p.legion}</li>
+			))}
+		</ul>
 	</body>
 </html>
