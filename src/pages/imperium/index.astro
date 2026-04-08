@@ -21,6 +21,7 @@ import primarchs from '../../data/imperium/primarchs.json';
 import astartes from '../../data/imperium/astartes.json';
 import adeptusCustodes from '../../data/imperium/adeptus-custodes.json';
 import factions from '../../data/factions/factions.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const imperiumIds = factions.filter(f => f.alignment === 'imperium').map(f => f.id);
 const chaosIds = factions.filter(f => f.alignment === 'chaos').map(f => f.id);
@@ -32,16 +33,7 @@ const loyalAstartes = astartes.filter(a => imperiumIds.includes(a.factionsId));
 const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>WH40K — Imperium</title>
-	</head>
-	<body>
+<BaseLayout title="WH40K — Imperium">
 		<h1>The Imperium of Man</h1>
 
 		<h2>1. Supreme Authority</h2>
@@ -110,5 +102,4 @@ const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 		<ul>
 			{imperialNavy.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
 		</ul>
-	</body>
-</html>
+</BaseLayout>
