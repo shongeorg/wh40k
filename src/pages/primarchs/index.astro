@@ -4,10 +4,119 @@ import primarchs from '../../data/imperium/primarchs.json';
 ---
 
 <BaseLayout title="WH40K — Primarchs">
-	<h1>The 20 Primarchs</h1>
-	<ul>
-		{primarchs.map(p => (
-			<li><strong>{p.number}.</strong> <a href={`/primarchs/${p.slug}`}>{p.name}</a> — {p.legion}</li>
-		))}
-	</ul>
+	<section class="primarchs-page">
+		<h1 class="page-title">The 20 Primarchs</h1>
+		<p class="page-subtitle">
+			Genetically-engineered transhuman sons of the Emperor of Mankind,
+			created in the late 30th Millennium to lead the Space Marine Legions
+			during the Great Crusade.
+		</p>
+		<ul class="primarchs-list">
+			{primarchs.map(p => (
+				<li class="primarch-card">
+					<a href={`/primarchs/${p.slug}`} class="card-link">
+						<span class="primarch-number">{p.number}</span>
+						<div class="card-content">
+							<h2 class="primarch-name">{p.name}</h2>
+							<p class="primarch-legion">{p.legion}</p>
+						</div>
+					</a>
+				</li>
+			))}
+		</ul>
+	</section>
 </BaseLayout>
+
+
+<style>
+.primarchs-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-60);
+	}
+
+	.page-subtitle {
+		color: var(--grey-70);
+		text-align: center;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	.primarchs-list {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+		gap: var(--space-60);
+		list-style: none;
+		padding: 0;
+	}
+
+	.primarch-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--yellow-60);
+			box-shadow: 0 0 1rem rgba(255, 209, 26, 0.15);
+		}
+	}
+
+	.card-link {
+		display: flex;
+		align-items: center;
+		gap: var(--space-60);
+		padding: var(--space-64);
+		text-decoration: none;
+		color: inherit;
+	}
+
+	.primarch-number {
+		font-family: 'Cinzel Decorative', serif;
+		font-size: 2rem;
+		color: var(--yellow-55);
+		min-width: 3rem;
+		text-align: center;
+	}
+
+	.card-content {
+		flex: 1;
+	}
+
+	.primarch-name {
+		font-family: 'Cinzel Decorative', serif;
+		font-size: 1.3rem;
+		color: var(--yellow-60);
+		margin: 0 0 var(--space-56);
+	}
+
+	.primarch-legion {
+		color: var(--grey-70);
+		font-size: 0.95rem;
+		margin: 0;
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.primarchs-list {
+			grid-template-columns: 1fr;
+			gap: var(--space-60);
+		}
+
+		.card-link {
+			padding: var(--space-60);
+		}
+	}
+}
+</style>

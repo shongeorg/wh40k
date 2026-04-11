@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import primarchs from '../../../data/imperium/primarchs.json';
 import heroImg from './hero.png';
 
-const p = primarchs.find(x => x.slug === 'VI-leman-russ');
+const p = primarchs.find(x => x.slug === 'VI-leman-russ')!;
 ---
 
 <BaseLayout title={p.name}>

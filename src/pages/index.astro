@@ -5,6 +5,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout title="WH40K">
 	<div>
-		<a href="/imperium">imperium</a>
+		<a href="/imperium" class="nav-link">Imperium</a>
 	</div>
 </BaseLayout>
+
+
+<style>
+.nav-link {
+	color: var(--link-color);
+	text-decoration: none;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+</style>

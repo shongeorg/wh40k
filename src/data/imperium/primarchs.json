@@ -5,7 +5,7 @@
     "name": "Lion El'Jonson",
     "legion": "Dark Angels",
     "slug": "I-lion-el-jonson",
-    "description": "The Lion, First Founding Primarch of the Dark Angels.",
+    "description": "The Lion, First and greatest of the Primarchs. Lord of the Dark Angels Legion, master strategist and peerless duelist. Discovered on Caliban, he became the Emperor's most trusted general during the Great Crusade. After the Horus Heresy, he fell into a death-like slumber, awakening only in the 41st millennium to face the Fallen and the rise of Primaris Marines.",
     "factionsId": 4,
     "institutionsId": 4
   },
@@ -15,7 +15,7 @@
     "name": "Unknown",
     "legion": "Expunged",
     "slug": "II-unknown",
-    "description": "The Second Primarch, erased from Imperial records.",
+    "description": "The Second Primarch, erased from Imperial records. His fate and the reasons for his expunging remain one of the greatest mysteries of the Imperium. All traces of his legion were destroyed during the Great Crusade or Horus Heresy.",
     "factionsId": 5,
     "institutionsId": null
   },
@@ -25,7 +25,7 @@
     "name": "Fulgrim",
     "legion": "Emperor's Children",
     "slug": "III-fulgrim",
-    "description": "Primarch of the Emperor's Children. Fell to Slaanesh.",
+    "description": "The Phoenician, Primarch of the Emperor's Children. Once the most aesthetically refined of all Primarchs, devoted to perfection in all things. Corrupted by a daemon-possessed sword and fell to the worship of Slaanesh, becoming a Daemon Prince of the Prince of Pleasure.",
     "factionsId": 24,
     "institutionsId": 4
   },
@@ -35,7 +35,7 @@
     "name": "Perturabo",
     "legion": "Iron Warriors",
     "slug": "IV-perturabo",
-    "description": "Primarch of the Iron Warriors. Master of siege.",
+    "description": "The Lord of the Iron Cage, Primarch of the Iron Warriors. Master of siege warfare and fortifications. Bitter and resentful of being used as a siege hammer, he joined Horus's rebellion and became a Daemon Prince of Chaos Undivided, eternally warring against his brother Rogal Dorn.",
     "factionsId": 20,
     "institutionsId": 4
   },
@@ -45,7 +45,7 @@
     "name": "Jaghatai Khan",
     "legion": "White Scars",
     "slug": "V-jaghatai-khan",
-    "description": "Primarch of the White Scars. Swift warrior.",
+    "description": "The Great Khan, Primarch of the White Scars. Master of lightning-fast cavalry tactics and the art of the hunt. Born on the harsh world of Chogoris, he led his Legion with speed and honor, remaining fiercely loyal during the Horus Heresy.",
     "factionsId": 18,
     "institutionsId": 4
   },
@@ -55,7 +55,7 @@
     "name": "Leman Russ",
     "legion": "Space Wolves",
     "slug": "VI-leman-russ",
-    "description": "Primarch of the Space Wolves. The Emperor's Executioner.",
+    "description": "The Wolf King, Primarch of the Space Wolves. Known as the Emperor's Executioner for his role in destroying the Second and Eleventh Legions. Fierce, cunning, and brutal, he led from the front on the frozen world of Fenris.",
     "factionsId": 17,
     "institutionsId": 4
   },
@@ -65,7 +65,7 @@
     "name": "Rogal Dorn",
     "legion": "Imperial Fists",
     "slug": "VII-rogal-dorn",
-    "description": "Primarch of the Imperial Fists. Master of defense.",
+    "description": "The Indomitable, Primarch of the Imperial Fists. Master of defensive warfare and fortification. Tasked with fortifying Terra during the Great Crusade, he became the primary defender of the Imperial Palace during the Siege of Terra, holding the walls against Horus's forces.",
     "factionsId": 12,
     "institutionsId": 4
   },
@@ -75,7 +75,7 @@
     "name": "Konrad Curze",
     "legion": "Night Lords",
     "slug": "VIII-konrad-curze",
-    "description": "Primarch of the Night Lords. The Night Haunter.",
+    "description": "The Night Haunter, Primarch of the Night Lords. Plagued by visions of the future and driven to insanity, he ruled his homeworld of Nostramo through terror. His methods of psychological warfare were unmatched, but his descent into madness led to his eventual assassination.",
     "factionsId": 20,
     "institutionsId": 4
   },
@@ -85,7 +85,7 @@
     "name": "Sanguinius",
     "legion": "Blood Angels",
     "slug": "IX-sanguinius",
-    "description": "Primarch of the Blood Angels. The Great Angel.",
+    "description": "The Great Angel, Primarch of the Blood Angels. Noble, beautiful, and possessed of immense psychic power. The most beloved of all Primarchs, he was the only one capable of matching Horus in direct combat. Sacrificed himself during the Siege of Terra, but failed to slay the Warmaster.",
     "factionsId": 3,
     "institutionsId": 4
   },
@@ -95,7 +95,7 @@
     "name": "Ferrus Manus",
     "legion": "Iron Hands",
     "slug": "X-ferrus-manus",
-    "description": "Primarch of the Iron Hands. The Gorgon.",
+    "description": "The Gorgon, Primarch of the Iron Hands. A master artificer with hands of living metal, he was the brother who taught Ferrus the value of self-improvement. Killed by his foster brother Fulgrim during the Isstvan V atrocity, his death sparked the Iron Hands' obsession with flesh weakness.",
     "factionsId": 14,
     "institutionsId": 4
   },
@@ -105,7 +105,7 @@
     "name": "Unknown",
     "legion": "Expunged",
     "slug": "XI-unknown",
-    "description": "The Eleventh Primarch, erased from history.",
+    "description": "The Eleventh Primarch, erased from all Imperial records. Like the Second, his existence was scrubbed from history. Some believe his legion was destroyed for dabbling in forbidden xenos knowledge.",
     "factionsId": 5,
     "institutionsId": null
   },
@@ -115,7 +115,7 @@
     "name": "Angron",
     "legion": "World Eaters",
     "slug": "XII-angron",
-    "description": "Primarch of the World Eaters. The Red Angel.",
+    "description": "The Red Angel, Primarch of the World Eaters. Forced to wear the Butcher's Nails — neural implants that caused uncontrollable rage — on his homeworld of Nuceria. Driven mad by pain and bloodlust, he became a Daemon Prince of Khorne, the Blood God.",
     "factionsId": 26,
     "institutionsId": 4
   },
@@ -125,7 +125,7 @@
     "name": "Roboute Guilliman",
     "legion": "Ultramarines",
     "slug": "XIII-roboute-guilliman",
-    "description": "Primarch of the Ultramarines. The Avenging Son.",
+    "description": "The Avenging Son, Primarch of the Ultramarines. Author of the Codex Astartes and the greatest administrator in Imperial history. Mortally wounded by Fulgrim, he was interred in stasis for ten thousand years until resurrected in the 41st millennium to lead the Imperium as Lord Commander.",
     "factionsId": 2,
     "institutionsId": 4
   },
@@ -135,7 +135,7 @@
     "name": "Mortarion",
     "legion": "Death Guard",
     "slug": "XIV-mortarion",
-    "description": "Primarch of the Death Guard. Lord of plagues.",
+    "description": "The Death Lord, Primarch of the Death Guard. Raised on the toxic world of Barbarus, he developed an obsession with death and poison. Corrupted by Nurgle, the Plague God, he became a Daemon Prince of decay, spreading pestilence across the galaxy.",
     "factionsId": 23,
     "institutionsId": 4
   },
@@ -145,7 +145,7 @@
     "name": "Magnus the Red",
     "legion": "Thousand Sons",
     "slug": "XV-magnus-the-red",
-    "description": "Primarch of the Thousand Sons. The Crimson King.",
+    "description": "The Crimson King, Primarch of the Thousand Sons. A master sorcerer of immense power, his attempt to warn the Emperor about Horus's betrayal was manipulated by the Ruinous Powers. Damned by Tzeentch, he became a Daemon Prince of the Changer of Ways.",
     "factionsId": 25,
     "institutionsId": 4
   },
@@ -155,7 +155,7 @@
     "name": "Horus Lupercal",
     "legion": "Sons of Horus",
     "slug": "XVI-horus-lupercal",
-    "description": "Primarch of the Sons of Horus. The Warmaster.",
+    "description": "The Warmaster, Primarch of the Luna Wolves/Sons of Horus. Once the Emperor's favorite and greatest military commander. Wounded and corrupted by Chaos on Davin, he led the Horus Heresy against the Imperium. Slain by the Emperor aboard the Battle Barge Vengeful Spirit.",
     "factionsId": 20,
     "institutionsId": 4
   },
@@ -165,7 +165,7 @@
     "name": "Lorgar Aurelian",
     "legion": "Word Bearers",
     "slug": "XVII-lorgar-aurelian",
-    "description": "Primarch of the Word Bearers. The Urizen.",
+    "description": "The Urizen, Primarch of the Word Bearers. The first Primarch to turn to Chaos and the architect of the Horus Heresy. A devout preacher seeking a god to worship, he was shown the Ruinous Powers by Erebus. His machinations set the entire galaxy ablaze.",
     "factionsId": 20,
     "institutionsId": 4
   },
@@ -175,7 +175,7 @@
     "name": "Vulkan",
     "legion": "Salamanders",
     "slug": "XVIII-vulkan",
-    "description": "Primarch of the Salamanders. Lord of Fire.",
+    "description": "The Lord of Fire, Primarch of the Salamanders. A master craftsman and the most compassionate of all Primarchs. He valued the lives of common citizens above all else. Killed by the Daemon Primarch Mortarion, his immortality and gene-seed remain a mystery.",
     "factionsId": 16,
     "institutionsId": 4
   },
@@ -185,7 +185,7 @@
     "name": "Corvus Corax",
     "legion": "Raven Guard",
     "slug": "XIX-corvus-corax",
-    "description": "Primarch of the Raven Guard. Master of shadows.",
+    "description": "The Liberator, Primarch of the Raven Guard. Master of stealth, guerrilla warfare, and shadow tactics. Born into slavery on the mining world of Lycaeus, he freed his people through cunning and subterfuge. Deeply scarred by the Isstvan V massacre, he went into self-imposed exile.",
     "factionsId": 15,
     "institutionsId": 4
   },
@@ -195,7 +195,7 @@
     "name": "Alpharius Omegon",
     "legion": "Alpha Legion",
     "slug": "XX-alpharius-omegon",
-    "description": "Primarch(s) of the Alpha Legion. The Hydra.",
+    "description": "The Hydra, Primarch(s) of the Alpha Legion. The most mysterious of all Primarchs — some say there are two, others that there are many. Masters of deception, infiltration, and subterfuge. Their true allegiance during the Heresy remains one of the greatest enigmas of the 41st millennium.",
     "factionsId": 20,
     "institutionsId": 4
   }
