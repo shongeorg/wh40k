@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Genestealer Cults",
+    "slug": "genestealer-cults",
+    "factionsId": 32,
+    "description": "Genestealer Cults begin with a single Genestealer — a Tyranid organism that infiltrates a world and infects hosts with its genetic material. Over generations, the infected population grows into a hybrid cult, secretly infiltrating every level of society — from factory workers to planetary governors. When the cult is mature, the Tyranid Hive Fleet arrives, the cult rises in open rebellion, and the world falls from within."
+  },
+  {
+    "id": 2,
+    "name": "The Patriarch",
+    "slug": "the-patriarch",
+    "factionsId": 32,
+    "description": "Every Genestealer Cult is founded by a single Genestealer — the Patriarch. This monstrous creature is the genetic source of the entire cult, its DNA infecting every hybrid born from its tainted lineage. The Patriarch is a terrifying close-combat predator, capable of slaughtering entire squads of Guardsmen in seconds."
+  },
+  {
+    "id": 3,
+    "name": "The Cult Hierarchy",
+    "slug": "cult-hierarchy",
+    "factionsId": 32,
+    "description": "Genestealer Cults mirror the Tyranid genetic progression: Purestrain Genestealers are the apex predators, Hybrids (Hybrid Metamorphs, Hybrid Trueborns, Hybrid Aberrants) form the warrior caste, and Neophytes are the barely-mutated human masses who serve as the cult's infantry. The Magus — a powerful psyker hybrid — serves as the cult's spiritual and military leader."
+  },
+  {
+    "id": 4,
+    "name": "Cult Ambush Tactics",
+    "slug": "cult-ambush-tactics",
+    "factionsId": 32,
+    "description": "Genestealer Cults excel at infiltration and ambush. Their warriors can deploy from hidden tunnels, ambush from within civilian populations, and strike from unexpected angles. Their improvised vehicles — mining trucks, civilian transports, and jury-rigged artillery — belie their deadly effectiveness."
+  }
+]

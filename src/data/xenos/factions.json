@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Aeldari",
+    "slug": "aeldari",
+    "factionsId": 31,
+    "description": "Craftworlds — the surviving Aeldari civilization, ancient and psychic, fighting to preserve their dying race and prevent Slaanesh from claiming their souls."
+  },
+  {
+    "id": 2,
+    "name": "Drukhari",
+    "slug": "drukhari",
+    "factionsId": 31,
+    "description": "The Dark Eldar — piratical raiders from Commorragh, the Dark City in the Webway, who inflict agony to sustain their existence against Slaanesh."
+  },
+  {
+    "id": 3,
+    "name": "Orks",
+    "slug": "orks",
+    "factionsId": 28,
+    "description": "The green tide — a fungal, warlike alien species that lives only for fighting, powered by the Waaagh! psychic field that makes their technology work through collective belief."
+  },
+  {
+    "id": 4,
+    "name": "Tyranids",
+    "slug": "tyranids",
+    "factionsId": 30,
+    "description": "The Great Devourer — an ancient alien swarm guided by the Hive Mind, consuming all biomass in the galaxy as Hive Fleets descend from the void between stars."
+  },
+  {
+    "id": 5,
+    "name": "Necrons",
+    "slug": "necrons",
+    "factionsId": 29,
+    "description": "The Undying — ancient robotic undead, once the Necrontyr, now immortal beings of living metal awakening from sixty million years of slumber to reclaim their empire."
+  },
+  {
+    "id": 6,
+    "name": "T'au Empire",
+    "slug": "tau-empire",
+    "factionsId": 27,
+    "description": "The Greater Good — a young but rapidly expanding alien civilization guided by the philosophy that all species should unite, wielding advanced battlesuit technology."
+  },
+  {
+    "id": 7,
+    "name": "Genestealer Cults",
+    "slug": "genestealer-cults",
+    "factionsId": 32,
+    "description": "The Hidden Threat — infiltrator cults born from Tyranid Genestealer infection, rising up from within to weaken worlds before the Hive Fleet arrives."
+  },
+  {
+    "id": 8,
+    "name": "Leagues of Votann",
+    "slug": "leagues-of-votann",
+    "factionsId": 33,
+    "description": "The Kin — ancient human-adjacent miners and engineers of the galactic core, guided by ancestral wisdom and driven by the Oath of Reckoning."
+  }
+]

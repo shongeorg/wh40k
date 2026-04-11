@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Drukhari Kabals",
+    "slug": "kabal-of-the-wyches",
+    "factionsId": 31,
+    "description": "The Kabals are the dark mirror of the Aeldari — piratical warbands who dwell in Commorragh, the Dark City hidden deep within the Webway. To survive the soul-draining hunger of Slaanesh, they must inflict agony upon others. Their warriors are clad in sleek armour, wielding weapons laced with venom and dark energy."
+  },
+  {
+    "id": 2,
+    "name": "Wych Cults",
+    "slug": "wych-cults",
+    "factionsId": 31,
+    "description": "The Wyches are gladiators of Commorragh — close-combat specialists who fight in the arenas of the Dark City and on the battlefield. Led by their Supreme Hecatrixes, they possess supernatural speed, hyper-flexible limbs, and the ability to steal life force from those they wound. Each Cult is devoted to a different aspect of arena combat."
+  },
+  {
+    "id": 3,
+    "name": "Haemonculus Covens",
+    "slug": "haemonculus-covens",
+    "factionsId": 31,
+    "description": "The Haemonculi are the flesh-crafters of Commorragh — twisted bio-alchemists who can reshape living flesh, extend lifespans, and create abominations from willing and unwilling subjects. Their creations include Grotesques, Wracks, and the dreaded Talos — constructs of scrap and pain."
+  },
+  {
+    "id": 4,
+    "name": "Archons & Supreme Leaders",
+    "slug": "archons-leaders",
+    "factionsId": 31,
+    "description": "The Archons rule the Kabals of Commorragh through fear, cunning, and centuries of experience. The most infamous include Asdrubael Vect — the Supreme Overlord of Commorragh himself, ruler of the Kabal of the Black Heart. Below them are the Lhamaeans, the true rulers who manipulate events from the shadows."
+  }
+]

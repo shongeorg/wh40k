@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Aeldari Craftworlds",
+    "slug": "craftworlds",
+    "factionsId": 31,
+    "description": "The Craftworlds are vast, hollow worldships — mobile civilizations carrying the last survivors of the ancient Aeldari empire. Each Craftworld follows a unique Path, from the seer-guided Ulthwé to the warrior-proud Biel-Tan. Their warriors walk the Path of the Warrior as Aspect Warriors, their Farseers divine the future through the Webway, and their fallen are entombed in wraithbone constructs — Wraithguard, Wraithlords, and the towering Wraithknights."
+  },
+  {
+    "id": 2,
+    "name": "Aspect Shrines",
+    "slug": "aspect-shrines",
+    "factionsId": 31,
+    "description": "Aspect Warriors who walk the Path of the Warrior, each shrine embodying a different facet of Aeldari warfare: Dire Avengers (disciplined fire), Howling Banshees (terrifying assault), Striking Scorpions (close-quarters predation), Fire Dragons (anti-armour specialists), Dark Reapers (heavy suppression), Warp Spiders (teleportation harassment), Swooping Hawks (aerial strikes), and Shining Spears (devastating charges)."
+  },
+  {
+    "id": 3,
+    "name": "Wraith Constructs",
+    "slug": "wraith-constructs",
+    "factionsId": 31,
+    "description": "The honoured dead of the Craftworlds are not lost — their souls are bound within wraithstone gems and housed in constructs of living wraithbone. From the versatile Wraithlord to the towering Wraithknight, these constructs serve as the Craftworlds' heaviest warriors, piloted by the spirits of ancient heroes."
+  },
+  {
+    "id": 4,
+    "name": "The Phoenix Lords",
+    "slug": "phoenix-lords",
+    "factionsId": 31,
+    "description": "The immortal Aspect Lords of the Aeldari — ancient heroes who sacrificed themselves to save their Craftworlds and were reborn in their Aspect Armour. Each Phoenix Lord commands their respective shrine: Asurmen the First (Howling Banshees), Jain Zar (Howling Banshees), Fuegan (Fire Dragons), Karandras (Striking Scorpions), Baharroth (Warp Spiders), and Maugan Ra (Dark Reapers)."
+  },
+  {
+    "id": 5,
+    "name": "Ynnari",
+    "slug": "ynnari",
+    "factionsId": 31,
+    "description": "Followers of Ynnead — the God of the Dead, a new Aeldari deity born from the souls of the fallen. Led by the enigmatic Yvraine, the Ynnari seek to awaken Ynnead fully and defeat Slaanesh once and for all. They draw power from death itself, growing stronger as they slay their enemies."
+  }
+]

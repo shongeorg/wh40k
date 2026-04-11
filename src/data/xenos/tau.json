@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "T'au Empire",
+    "slug": "tau-empire",
+    "factionsId": 27,
+    "description": "The T'au Empire is a young but rapidly expanding alien civilization guided by the philosophy of the Greater Good — the belief that all sentient beings should unite for the benefit of all. Unlike the xenophobic Imperium, the T'au willingly incorporate other species into their empire. Their advanced technology, powered by powerful fusion reactors, includes pulse weaponry, stealth suits, and the mighty Battle Suits that are the backbone of their military."
+  },
+  {
+    "id": 2,
+    "name": "Fire Caste",
+    "slug": "fire-caste",
+    "factionsId": 27,
+    "description": "The Fire Caste (Shas) are the warriors of the T'au Empire — the pilots of the mighty Battle Suits and the frontline infantry of the Fire Warriors. Organized into Septs (planetary colonies), they follow the Mont'ka (Killing Blow) and Kauyon (Patient Hunter) doctrines of warfare. Their battlesuits range from the versatile Crisis Suit to the colossal Orca dropship and the mighty Riptide."
+  },
+  {
+    "id": 3,
+    "name": "Earth Caste",
+    "slug": "earth-caste",
+    "factionsId": 27,
+    "description": "The Earth Caste (Fio) are the engineers, scientists, and inventors of the T'au Empire. They design and manufacture all T'au technology — from the smallest pulse pistol to the largest battleship. Their innovations in plasma technology, anti-grav systems, and artificial intelligence drive the T'au technological advantage."
+  },
+  {
+    "id": 4,
+    "name": "Water Caste",
+    "slug": "water-caste",
+    "factionsId": 27,
+    "description": "The Water Caste (Por) are the diplomats, merchants, and negotiators of the T'au Empire. They travel between worlds and species, spreading the philosophy of the Greater Good and negotiating the incorporation of new worlds into the Empire. They are the face of T'au expansion — charismatic, patient, and persuasive."
+  },
+  {
+    "id": 5,
+    "name": "Air Caste",
+    "slug": "air-caste",
+    "factionsId": 27,
+    "description": "The Air Caste (Kor) are the pilots of the T'au Empire's vast fleet of aircraft and voidships. Their pilots are among the most skilled in the galaxy, flying sleek Barracuda fighters, massive Manta dropships, and the devastating Sun Shark bombers. They control the skies and the void."
+  },
+  {
+    "id": 6,
+    "name": "Ethereal Caste",
+    "slug": "ethereal-caste",
+    "factionsId": 27,
+    "description": "The Ethereals (Aun) are the ruling caste of the T'au Empire — charismatic leaders who radiate an aura of calm and determination. They are the spiritual and political guides of the T'au people, their mere presence inspiring unwavering loyalty. The most famous is Aun'Va — the oldest and most revered Ethereal, who unified the T'au homeworld and led them to the stars."
+  }
+]

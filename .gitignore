@@ -26,3 +26,9 @@ pnpm-debug.log*
 .vercel
 
 .venv
+
+.obsidian
+
+QWEN.md
+
+todo.md

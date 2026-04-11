@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Tyranid Hive Fleets",
+    "slug": "hive-fleets",
+    "factionsId": 30,
+    "description": "The Tyranids are an ancient alien race of voracious bio-engineered consumers. They come in the form of vast Hive Fleets — living armadas of bio-ships that travel between galaxies, stripping every world of biomass and leaving nothing but barren rock behind. Guided by the Hive Mind, a collective consciousness that links every Tyranid organism, they are the ultimate consumer organism of the galaxy."
+  },
+  {
+    "id": 2,
+    "name": "Hive Fleet Behemoth",
+    "slug": "hive-fleet-behemoth",
+    "factionsId": 30,
+    "description": "The first Hive Fleet to attack the Imperium, striking at Macragge — homeworld of the Ultramarines. Behemoth favoured overwhelming numbers and brute force, swarming Space Marine defences with endless waves of Termagants and Hormagaunts before crashing heavier bio-forms into the survivors."
+  },
+  {
+    "id": 3,
+    "name": "Hive Fleet Kraken",
+    "slug": "hive-fleet-kraken",
+    "factionsId": 30,
+    "description": "The second Hive Fleet, Kraken adopted a more insidious strategy — splitting into dozens of tendril fleets that struck multiple worlds simultaneously. Kraken forces favour speed, infiltration, and hit-and-run tactics, using Lictors and Genestealers to weaken defences before the main assault."
+  },
+  {
+    "id": 4,
+    "name": "Hive Fleet Leviathan",
+    "slug": "hive-fleet-leviathan",
+    "factionsId": 30,
+    "description": "The largest Hive Fleet yet encountered, Leviathan struck on multiple fronts simultaneously. Its immense size allowed it to overwhelm Imperial defences through sheer mass. Leviathan bio-forms are the most heavily armoured, with thick chitinous shells protecting their organisms."
+  },
+  {
+    "id": 5,
+    "name": "Synapse Creatures",
+    "slug": "synapse-creatures",
+    "factionsId": 30,
+    "description": "The commanding organisms of the Tyranid swarm — Hive Tyrants, Neurothropes, Zoanthropes, and other psychic leaders that broadcast the will of the Hive Mind to lesser organisms. Without their guiding presence, Tyranid lesser forms devolve into feral beasts."
+  },
+  {
+    "id": 6,
+    "name": "Bio-Titans & Harridans",
+    "slug": "bio-titans-harridans",
+    "factionsId": 30,
+    "description": "The largest Tyranid organisms — Hierophants, Tyrannofexes, and the aerial Harridans. These colossal bio-forms serve as living artillery, assault platforms, and flying fortresses. A single Hierophant can tower over Imperial Knights."
+  }
+]

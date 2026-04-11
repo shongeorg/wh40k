@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Leagues of Votann",
+    "slug": "leagues-of-votann",
+    "factionsId": 33,
+    "description": "The Leagues of Votann — also known as the Squats — are an ancient human-adjacent species who split from humanity in the Dark Age of Technology. Dwellers of the galactic core, they are master engineers and miners, organized into Kindreds (clans) and governed by the ancestral wisdom of the Votann — a collective ancestral intelligence accessed through ancestral cores. They are driven by the Oath of Reckoning — a sacred duty to reclaim the treasures and worlds stolen from them during the Long Night."
+  },
+  {
+    "id": 2,
+    "name": "Ironkin Kindreds",
+    "slug": "ironkin-kindreds",
+    "factionsId": 33,
+    "description": "The Ironkin are the heavy infantry of the Leagues — warriors clad in massive suits of powered armour, wielding heavy weapons and storm shields. They are the anvil of the Leagues' armies, advancing with implacable determination and delivering devastating volleys of fire."
+  },
+  {
+    "id": 3,
+    "name": "Ancestral Heroes",
+    "slug": "ancestral-heroes",
+    "factionsId": 33,
+    "description": "The greatest warriors of the Leagues — Hearthkyn Warriors, Einhyrjar Champions, and the legendary Magni Bronson. These heroes carry the wisdom of the ancestors and the strength of generations of warriors. They lead by example, their presence inspiring the Kindred to greater feats of arms."
+  },
+  {
+    "id": 4,
+    "name": "Vehicles of the Leagues",
+    "slug": "league-vehicles",
+    "factionsId": 33,
+    "description": "The Leagues deploy heavily modified mining and industrial vehicles as weapons of war. Their Grimnyr-pattern walkers, Brokk-pattern land speeders, and the massive Landers — dropships that transport entire Kindreds to battle — are built to the same exacting standards as their weapons and armour."
+  }
+]

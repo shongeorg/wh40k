@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Necron Dynasties",
+    "slug": "necron-dynasties",
+    "factionsId": 29,
+    "description": "The Necrons are an ancient race of robotic undead — once the Necrontyr, a mortal species cursed with short, radioactive lives. They made a pact with the C'tan (star gods) and underwent the Biologisation — transferring their souls into immortal living metal bodies called necrodermis. For sixty million years they slept in tomb worlds beneath the galaxy's surface, and now they awaken to reclaim their empire."
+  },
+  {
+    "id": 2,
+    "name": "Sautekh Dynasty",
+    "slug": "sautekh-dynasty",
+    "factionsId": 29,
+    "description": "The greatest of the Necron Dynasties, ruled by the undying Szarekh — the last and greatest of the Silent Kings. The Sautekh Dynasty commands the largest armies and the most tomb worlds, their green-glowing warriors spreading across the galaxy in an inexorable reconquest."
+  },
+  {
+    "id": 3,
+    "name": "Novokh Dynasty",
+    "slug": "novokh-dynasty",
+    "factionsId": 29,
+    "description": "The bloodthirsty Novokh Dynasty favours close combat above all else. Their warriors are obsessed with the glory of melee slaughter, led by Lychguard and Immortals who charge into battle with warscythes and power weapons."
+  },
+  {
+    "id": 4,
+    "name": "Mephrit Dynasty",
+    "slug": "mephrit-dynasty",
+    "factionsId": 29,
+    "description": "The Mephrit are masters of precision and timing — their warriors strike with devastating volleys of gauss fire, synchronized to the nanosecond. They are known for their red-glowing necrodermis and their ruthless efficiency."
+  },
+  {
+    "id": 5,
+    "name": "Nihilakh Dynasty",
+    "slug": "nihilakh-dynasty",
+    "factionsId": 29,
+    "description": "The Nihilakh Dynasty holds the greatest concentration of Tomb Worlds and possesses the largest number of Necron forces. They favour slow, methodical advances backed by overwhelming firepower and massive constructs like Monoliths and Obelisks."
+  },
+  {
+    "id": 6,
+    "name": "Canoptek Constructs",
+    "slug": "canoptek-constructs",
+    "factionsId": 29,
+    "description": "The Canoptek constructs are the automated systems that maintain the Necron Tomb Worlds — Spyders, Scarabs, Wraiths, and Sentinels. These autonomous constructs repair, defend, and maintain the Necron infrastructure, operating independently of the Necron command hierarchy."
+  },
+  {
+    "id": 7,
+    "name": "The C'tan Shards",
+    "slug": "ctan-shards",
+    "factionsId": 29,
+    "description": "The shattered remnants of the Star Gods — the C'tan were cosmic entities of immense power, bound and shattered by the Necrons during the War in Heaven. Now, individual C'tan Shards are enslaved as weapons of war — Nightbringer, Void Dragon, Deceiver, and the Burning One — each a fragment of godlike power trapped in necrodermis."
+  }
+]

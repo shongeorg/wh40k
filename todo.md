@@ -14,6 +14,27 @@
 
 хаос — сторінки для фракцій хаосу
 
+## ішью 5
+
+ксенос — розібрати що потрібно
+
+План:
+1. Створити src/data/xenos/ — JSON файли для кожної раси:
+   - factions.json — загальний список всіх ксенос фракцій
+   - aeldari.json — Craftworlds (Аельдарі)
+   - drukhari.json — Drukhari (Темні Ельдари)
+   - orks.json — Orks (Орки)
+   - tyranids.json — Tyranids (Тіраніди)
+   - necrons.json — Necrons (Некрони)
+   - tau.json — T'au Empire (Тау)
+   - Кожен файл: опис раси + структура даних (фракції, юніти, лідери)
+2. Створити src/pages/xenos/index.astro — головна сторінка (як /imperium та /chaos)
+3. Створити детальні сторінки src/pages/xenos/{race}/ — по аналогії з imperium/ та chaos/
+4. Додати іконки (вже є: drukhari, necrons, orks, tyranids з 40k.gallery)
+5. Додати TTS на всі сторінки
+6. Навігація — додати посилання на /xenos в Header
+
+
 Що є:
 - 7 хаос фракцій в factions.json (Chaos Space Marines, Chaos Daemons, Chaos Knights, Death Guard, Emperor's Children, Thousand Sons, World Eaters)
 - Trait-ор примархи та астартес вже фільтруються на /imperium
