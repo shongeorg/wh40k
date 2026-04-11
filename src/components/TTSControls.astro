@@ -1,0 +1,220 @@
+<script>
+const synth = window.speechSynthesis;
+
+let voices = [];
+let lastUsedVoice = null;
+
+function findRange(root, charIndex, charLength) {
+	let currentIndex = 0;
+	const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+	let node;
+	while ((node = walker.nextNode())) {
+		const len = node.textContent.length;
+		if (charIndex >= currentIndex && charIndex < currentIndex + len) {
+			const start = charIndex - currentIndex;
+			const range = new Range();
+			range.setStart(node, start);
+			range.setEnd(node, Math.min(start + charLength, len));
+			return range;
+		}
+		currentIndex += len;
+	}
+	return null;
+}
+
+function wrapWords(el) {
+	const text = el.textContent;
+	el.textContent = '';
+	text.split(/(\s+)/).forEach(part => {
+		if (/\s+/.test(part)) {
+			el.appendChild(document.createTextNode(part));
+		} else if (part) {
+			const span = document.createElement('span');
+			span.className = 'tts-word';
+			span.textContent = part;
+			el.appendChild(span);
+		}
+	});
+}
+
+function highlightWord(el, charIndex, charLength) {
+	const words = el.querySelectorAll('.tts-word');
+	let currentChar = 0;
+	for (const w of words) {
+		const wordLen = w.textContent.length;
+		if (charIndex >= currentChar && charIndex < currentChar + wordLen) {
+			el.querySelectorAll('.tts-word-active').forEach(s => s.classList.remove('tts-word-active'));
+			w.classList.add('tts-word-active');
+			return;
+		}
+		currentChar += wordLen + 1;
+	}
+}
+
+function getFirstSystemVoice() {
+	const systemVoices = voices.filter(v => v.localService);
+	return systemVoices[0] || null;
+}
+
+function loadVoices() {
+	voices = synth.getVoices();
+	const voice = getFirstSystemVoice();
+	if (voice) lastUsedVoice = voice;
+}
+
+function reset(speakBtn, stopBtn, el) {
+	synth.cancel();
+	el?.querySelectorAll('.tts-word-active').forEach(s => s.classList.remove('tts-word-active'));
+	stopBtn.classList.remove('speaking');
+	speakBtn.disabled = false;
+}
+
+function speak(text, speakBtn, stopBtn, el) {
+	if (!text.trim()) return;
+	reset(speakBtn, stopBtn, el);
+
+	const ut = new SpeechSynthesisUtterance(text);
+	if (lastUsedVoice) ut.voice = lastUsedVoice;
+
+	ut.onboundary = (event) => {
+		if (event.name === 'word') {
+			highlightWord(el, event.charIndex, event.charLength);
+		}
+	};
+
+	ut.onstart = () => stopBtn.classList.add('speaking');
+	ut.onend = () => reset(speakBtn, stopBtn, el);
+	ut.onerror = () => reset(speakBtn, stopBtn, el);
+
+	synth.speak(ut);
+}
+
+document.querySelectorAll('[data-tts]').forEach(el => {
+	wrapWords(el);
+
+	const controls = document.createElement('div');
+	controls.className = 'tts-controls';
+	controls.innerHTML = `
+		<button class="tts-btn tts-speak-btn" aria-label="Speak">
+			<svg class="tts-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+				<path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+				<path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+			</svg>
+			<span>Speak</span>
+		</button>
+		<button class="tts-btn tts-stop-btn" aria-label="Stop">
+			<svg class="tts-icon" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+				<rect x="6" y="6" width="12" height="12" rx="2"></rect>
+			</svg>
+			<span>Stop</span>
+		</button>
+	`;
+
+	const speakBtn = controls.querySelector('.tts-speak-btn');
+	const stopBtn = controls.querySelector('.tts-stop-btn');
+
+	speakBtn.onclick = () => speak(el.textContent, speakBtn, stopBtn, el);
+	stopBtn.onclick = () => reset(speakBtn, stopBtn, el);
+
+	el.parentElement.insertBefore(controls, el.nextElementSibling);
+});
+
+if (synth.onvoiceschanged !== undefined) {
+	synth.onvoiceschanged = loadVoices;
+}
+loadVoices();
+
+window.addEventListener('beforeunload', () => synth.cancel());
+</script>
+
+<style>
+:global(.tts-controls) {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 1rem;
+	width: fit-content;
+}
+
+:global(.tts-btn) {
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	background: var(--dark-15);
+	color: var(--yellow-70);
+	border: 1px solid var(--dark-30);
+	padding: 0.5rem 1rem;
+	border-radius: 0.25rem;
+	font-weight: bold;
+	font-family: 'Cinzel', serif;
+	font-size: 0.8rem;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	transition: all 0.2s ease;
+	width: auto;
+}
+
+:global(.tts-btn:hover:not(:disabled)) {
+	background: var(--dark-20);
+	border-color: var(--yellow-60);
+	color: var(--yellow-55);
+}
+
+:global(.tts-btn:active:not(:disabled)) {
+	transform: scale(0.97);
+}
+
+:global(.tts-btn:disabled) {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+:global(.tts-icon) {
+	width: 1rem;
+	height: 1rem;
+	flex-shrink: 0;
+	transition: stroke 0.2s ease, fill 0.2s ease;
+}
+
+:global(.tts-speak-btn:hover:not(:disabled) .tts-icon) {
+	stroke: var(--yellow-55);
+}
+
+:global(.tts-stop-btn.speaking) {
+	background: var(--tomato) !important;
+	border-color: var(--tomato) !important;
+	color: var(--absolute-white) !important;
+	animation: tts-pulse 1.5s infinite;
+}
+
+:global(.tts-stop-btn.speaking .tts-icon) {
+	fill: var(--absolute-white);
+}
+
+:global(.tts-word) {
+	transition: color 0.1s ease, background 0.1s ease;
+	border-radius: 0.15rem;
+	padding: 0.1em 0.05em;
+}
+
+:global(.tts-word-active) {
+	background: var(--yellow-60) !important;
+	color: var(--dark-08) !important;
+}
+
+@keyframes tts-pulse {
+	0% {
+		transform: scale(1);
+		box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7);
+	}
+	70% {
+		transform: scale(1.03);
+		box-shadow: 0 0 0 10px rgba(255, 77, 77, 0);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+</style>

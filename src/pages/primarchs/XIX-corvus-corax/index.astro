@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import primarchs from '../../../data/imperium/primarchs.json';
 import heroImg from './hero.png';
+import TTSControls from '../../../components/TTSControls.astro';
 
 const p = primarchs.find(x => x.slug === 'XIX-corvus-corax')!;
 ---
@@ -9,5 +10,6 @@ const p = primarchs.find(x => x.slug === 'XIX-corvus-corax')!;
 <BaseLayout title={p.name}>
 	<h1>{p.name}</h1>
 	<img src={heroImg.src} alt={p.name} class="cover" />
-	<p>{p.description}</p>
+	<p data-tts>{p.description}</p>
+	<TTSControls />
 </BaseLayout>
