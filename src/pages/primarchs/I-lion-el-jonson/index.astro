@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import primarchs from '../../../data/imperium/primarchs.json';
+import heroImg from './hero.png';
 
 const p = primarchs.find(x => x.slug === 'I-lion-el-jonson');
 ---
 
 <BaseLayout title={p.name}>
 	<h1>{p.name}</h1>
+	<img src={heroImg.src} alt={p.name} class="cover" />
 	<p>{p.description}</p>
 </BaseLayout>
