@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Khorne Berzererkers", "slug": "khorne-berzererkers", "factionId": 26, "type": "infantry", "points": 60 },
+  { "id": 2, "name": "World Eaters Marines", "slug": "we-marines", "factionId": 26, "type": "infantry", "points": 50 },
+  { "id": 3, "name": "Butcher's Nails Veterans", "slug": "butchers-nails-vets", "factionId": 26, "type": "infantry", "points": 70 },
+  { "id": 4, "name": "Bloodletters", "slug": "we-bloodletters", "factionId": 26, "type": "daemon", "points": 55 },
+  { "id": 5, "name": "Defiler", "slug": "defiler", "factionId": 26, "type": "vehicle", "points": 150 }
+]

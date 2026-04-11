@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Noise Marines", "slug": "noise-marines", "factionId": 24, "type": "infantry", "points": 55 },
+  { "id": 2, "name": "Emperor's Children Marines", "slug": "ec-marines", "factionId": 24, "type": "infantry", "points": 50 },
+  { "id": 3, "name": "Daemonettes", "slug": "ec-daemonettes", "factionId": 24, "type": "daemon", "points": 40 },
+  { "id": 4, "name": "Sonic Weapons", "slug": "sonic-weapons", "factionId": 24, "type": "vehicle", "points": 120 }
+]

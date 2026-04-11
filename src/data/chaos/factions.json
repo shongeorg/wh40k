@@ -1,0 +1,70 @@
+[
+  {
+    "id": 20,
+    "name": "Chaos Space Marines",
+    "slug": "chaos-space-marines",
+    "title": "Traitor Legions",
+    "description": "The fallen Space Marines who turned against the Emperor during the Horus Heresy. Bound to the Dark Gods, they wage endless war against the Imperium from the Eye of Terror and beyond.",
+    "primarchId": null,
+    "factionId": 20,
+    "alignment": "chaos"
+  },
+  {
+    "id": 21,
+    "name": "Chaos Daemons",
+    "slug": "chaos-daemons",
+    "title": "Forces of the Warp",
+    "description": "Manifestations of the Chaos Gods — Khorne's Bloodletters, Tzeentch's Horrors, Nurgle's Plaguebearers, and Slaanesh's Daemonettes. Each embodies the essence of their patron god.",
+    "factionId": 21,
+    "alignment": "chaos"
+  },
+  {
+    "id": 22,
+    "name": "Chaos Knights",
+    "slug": "chaos-knights",
+    "title": "Renegade Questor Traitoris",
+    "description": "Corrupted walker engines — once-noble Knight houses that turned to the Dark Gods. Their war machines are twisted by daemonic pacts, driven by madness and malice.",
+    "factionId": 22,
+    "alignment": "chaos"
+  },
+  {
+    "id": 23,
+    "name": "Death Guard",
+    "slug": "death-guard",
+    "title": "Plague Legion of Nurgle",
+    "description": "Once loyal Space Marines under Primarch Mortarion, now immortal plague warriors of Nurgle. They spread pestilence and decay, immune to pain and disease.",
+    "primarchId": 14,
+    "factionId": 23,
+    "alignment": "chaos"
+  },
+  {
+    "id": 24,
+    "name": "Emperor's Children",
+    "slug": "emperors-children",
+    "title": "Daemonette Legion of Slaanesh",
+    "description": "Formerly the most refined of all Legions, now obsessed with excess, sensation, and perfection in all things — especially pain and pleasure. Led by Daemon Primarch Fulgrim.",
+    "primarchId": 3,
+    "factionId": 24,
+    "alignment": "chaos"
+  },
+  {
+    "id": 25,
+    "name": "Thousand Sons",
+    "slug": "thousand-sons",
+    "title": "Sorcerers of Tzeentch",
+    "description": "Once the most psychically gifted Legion, cursed by the Rubric of Ahriman. Now rubber-armored automatons led by sorcerer-lords and the Daemon Primarch Magnus the Red.",
+    "primarchId": 15,
+    "factionId": 25,
+    "alignment": "chaos"
+  },
+  {
+    "id": 26,
+    "name": "World Eaters",
+    "slug": "world-eaters",
+    "title": "Berserkers of Khorne",
+    "description": "Driven mad by the Butcher's Nails and devotion to Khorne. Mindless berserkers who exist only for slaughter and the glory of the Blood God. Led by Daemon Primarch Angron.",
+    "primarchId": 12,
+    "factionId": 26,
+    "alignment": "chaos"
+  }
+]

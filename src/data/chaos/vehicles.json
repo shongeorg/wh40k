@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Chaos Rhino", "slug": "chaos-rhino", "factionId": 20, "type": "vehicle", "points": 65 },
+  { "id": 2, "name": "Chaos Predator", "slug": "chaos-predator", "factionId": 20, "type": "vehicle", "points": 110 },
+  { "id": 3, "name": "Chaos Land Raider", "slug": "chaos-land-raider", "factionId": 20, "type": "vehicle", "points": 180 },
+  { "id": 4, "name": "Forgefiend", "slug": "forgefiend", "factionId": 20, "type": "vehicle", "points": 130 },
+  { "id": 5, "name": "Heldrake", "slug": "heldrake", "factionId": 20, "type": "vehicle", "points": 155 },
+  { "id": 6, "name": "Maulerfiend", "slug": "maulerfiend", "factionId": 20, "type": "vehicle", "points": 120 }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Abaddon the Despoiler",
+    "slug": "abaddon-the-despoiler",
+    "title": "Warmaster of Chaos",
+    "factionId": 20,
+    "description": "Formerly First Captain of the Luna Wolves, now leader of the Black Legion and the greatest threat to the Imperium. Has launched 13 Black Crusades against the Imperium, the 13th destroying Cadia."
+  },
+  {
+    "id": 2,
+    "name": "Horus Lupercal",
+    "slug": "horus-lupercal",
+    "title": "The Fallen Warmaster",
+    "factionId": 20,
+    "description": "Once the Emperor's favorite and greatest general. Corrupted by Chaos on Davin, he led the Horus Heresy. Slain by the Emperor aboard the Vengeful Spirit, his legacy lives on in the Traitor Legions."
+  },
+  {
+    "id": 3,
+    "name": "Mortarion",
+    "slug": "mortalion-daemon-primarch",
+    "title": "Daemon Primarch of Nurgle",
+    "factionId": 23,
+    "description": "Primarch of the Death Guard, raised on the toxic world of Barbarus. Now a Daemon Prince of Nurgle, spreading pestilence and decay across the galaxy."
+  },
+  {
+    "id": 4,
+    "name": "Fulgrim",
+    "slug": "fulgrim-daemon-primarch",
+    "title": "Daemon Primarch of Slaanesh",
+    "factionId": 24,
+    "description": "Once the most aesthetically refined of all Primarchs. Corrupted by a daemon-possessed sword, now a Daemon Prince of the Prince of Pleasure, obsessed with perfection and excess."
+  },
+  {
+    "id": 5,
+    "name": "Magnus the Red",
+    "slug": "magnus-the-red-daemon-primarch",
+    "title": "Daemon Primarch of Tzeentch",
+    "factionId": 25,
+    "description": "The Crimson King, master sorcerer of the Thousand Sons. Damned by Tzeentch, his attempts to warn the Emperor were manipulated. Now a Daemon Prince of the Changer of Ways."
+  },
+  {
+    "id": 6,
+    "name": "Angron",
+    "slug": "angron-daemon-primarch",
+    "title": "Daemon Primarch of Khorne",
+    "factionId": 26,
+    "description": "The Red Angel of the World Eaters. Forced to wear the Butcher's Nails, driven mad by pain and rage. Now a Daemon Prince of Khorne, eternally seeking battle and slaughter."
+  },
+  {
+    "id": 7,
+    "name": "Ahriman",
+    "slug": "ahriman",
+    "title": "Chief Librarian of the Thousand Sons",
+    "factionId": 25,
+    "description": "Architect of the Rubric of Ahriman — the sorcery that turned his legion into dust-enslaved automatons. Seeks to undo his mistake while serving Tzeentch's unknowable plans."
+  },
+  {
+    "id": 8,
+    "name": "Typhus",
+    "slug": "typhus",
+    "title": "Herald of Nurgle",
+    "factionId": 23,
+    "description": "Formerly captain of the Death Guard, now Herald of Nurgle. Spreads the Great Plague across the galaxy, commanding the infamous Death Guard plague fleets."
+  },
+  {
+    "id": 9,
+    "name": "Lucius the Eternal",
+    "slug": "lucius-the-eternal",
+    "title": "Blade of Slaanesh",
+    "factionId": 24,
+    "description": "The most skilled duelist of the Emperor's Children. Killed and resurrected by Slaanesh countless times — each death makes him stronger. Cannot be permanently killed."
+  },
+  {
+    "id": 10,
+    "name": "Khârn the Betrayer",
+    "slug": "kharn-the-betrayer",
+    "title": "Champion of Khorne",
+    "factionId": 26,
+    "description": "The most feared champion of the World Eaters. In a fit of Khornate madness, he killed his own brothers at the Battle of Skalathrax. Wields the daemon axe Gorechild."
+  },
+  {
+    "id": 11,
+    "name": "Lorgar Aurelian",
+    "slug": "lorgar-aurelian-daemon-primarch",
+    "title": "Daemon Primarch of Chaos Undivided",
+    "factionId": 20,
+    "description": "Primarch of the Word Bearers, the first to turn to Chaos. Architect of the Horus Heresy. Now a Daemon Prince, preaching the gospel of the Dark Gods across the galaxy."
+  },
+  {
+    "id": 12,
+    "name": "Perturabo",
+    "slug": "perturabo-daemon-primarch",
+    "title": "Daemon Primarch of Chaos Undivided",
+    "factionId": 20,
+    "description": "The Iron Warrior, master of siege and fortification. Bitter and resentful, he became a Daemon Prince of Chaos Undivided. Wields the Logos, a daemon sword of immense power."
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Rubric Marines", "slug": "rubric-marines", "factionId": 25, "type": "infantry", "points": 55 },
+  { "id": 2, "name": "Thousand Sons Sorcerer", "slug": "ts-sorcerer", "factionId": 25, "type": "infantry", "points": 85 },
+  { "id": 3, "name": "Thousand Sons Terminators", "slug": "ts-terminators", "factionId": 25, "type": "infantry", "points": 110 },
+  { "id": 4, "name": "Horrors of Tzeentch", "slug": "ts-horrors", "factionId": 25, "type": "daemon", "points": 45 },
+  { "id": 5, "name": "Mutalith Vortex Beast", "slug": "mutalith-vortex-beast", "factionId": 25, "type": "vehicle", "points": 160 }
+]

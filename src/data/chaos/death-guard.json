@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Plague Marines", "slug": "plague-marines", "factionId": 23, "type": "infantry", "points": 60 },
+  { "id": 2, "name": "Poxwalkers", "slug": "poxwalkers", "factionId": 23, "type": "infantry", "points": 25 },
+  { "id": 3, "name": "Death Guard Terminators", "slug": "death-guard-terminators", "factionId": 23, "type": "infantry", "points": 115 },
+  { "id": 4, "name": "Plagueburst Crawlers", "slug": "plagueburst-crawlers", "factionId": 23, "type": "vehicle", "points": 140 },
+  { "id": 5, "name": "Death Guard Land Raider", "slug": "death-guard-land-raider", "factionId": 23, "type": "vehicle", "points": 175 }
+]

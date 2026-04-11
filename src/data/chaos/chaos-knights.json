@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Chaos Knight Desecrator", "slug": "chaos-knight-desecrator", "factionId": 22, "type": "knight", "points": 350 },
+  { "id": 2, "name": "Chaos Knight Castigator", "slug": "chaos-knight-castigator", "factionId": 22, "type": "knight", "points": 380 },
+  { "id": 3, "name": "Chaos Knight Despoiler", "slug": "chaos-knight-despoiler", "factionId": 22, "type": "knight", "points": 420 },
+  { "id": 4, "name": "Chaos Knight Infernus", "slug": "chaos-knight-infernus", "factionId": 22, "type": "knight", "points": 450 },
+  { "id": 5, "name": "War Dog", "slug": "war-dog", "factionId": 22, "type": "knight", "points": 220 }
+]
