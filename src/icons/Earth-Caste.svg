@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 224 303.27">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #010101;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="m41.24,63.8c0-28.07,16.43-52.37,40.17-63.8H0v303.27h107.25v-168.88c-36.81-2.45-66.01-33.16-66.01-70.59Z"></path>
+  <path class="cls-1" d="m224,0h-81.41c23.74,11.43,40.17,35.73,40.17,63.8,0,37.42-29.2,68.13-66.01,70.59v168.88h107.25V0Z"></path>
+  <circle class="cls-1" cx="112" cy="63.8" r="63.76" transform="translate(-8.77 18.76) rotate(-9.22)"></circle>
+</svg>
