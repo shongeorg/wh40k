@@ -1,0 +1,254 @@
+---
+import chaosFactions from '../../data/chaos/factions.json';
+import chaosLeaders from '../../data/chaos/leaders.json';
+import primarchs from '../../data/imperium/primarchs.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const traitorPrimarchs = primarchs.filter(p => [3, 12, 14, 15, 16, 17].includes(p.id));
+const deadPrimarchs = [9, 10, 8, 16];
+const activeTraitorPrimarchs = traitorPrimarchs.filter(p => !deadPrimarchs.includes(p.id));
+
+const godFactions = chaosFactions.filter(f => [23, 24, 25, 26].includes(f.id));
+const generalFactions = chaosFactions.filter(f => [20, 21, 22].includes(f.id));
+---
+
+<BaseLayout title="WH40K — Chaos">
+	<section class="chaos-page">
+		<h1 class="page-title">The Forces of Chaos</h1>
+		<p class="page-subtitle">
+			The Traitor Legions, the Dark Gods, and all who wage war against the Imperium of Man.
+			Bound by blood, madness, and daemonic pacts since the Horus Heresy.
+		</p>
+
+		<h2 class="section-title">1. The Traitor Primarchs</h2>
+		<ul class="primarchs-list">
+			{activeTraitorPrimarchs.map(p => (
+				<li class="primarch-card">
+					<a href={`/primarchs/${p.slug}`}>
+						<span class="primarch-number">{p.number}</span>
+						<div>
+							<h3>{p.name}</h3>
+							<p>{p.legion}</p>
+						</div>
+					</a>
+				</li>
+			))}
+		</ul>
+
+		<h2 class="section-title">2. Chaos Factions</h2>
+		<ul class="factions-grid">
+			{generalFactions.map(f => (
+				<li class="faction-card">
+					<a href={`/chaos/${f.slug}`}>
+						<h3>{f.title}</h3>
+						<p>{f.name}</p>
+					</a>
+				</li>
+			))}
+		</ul>
+
+		<h2 class="section-title">3. The Dark Gods & Their Legions</h2>
+		<ul class="factions-grid">
+			{godFactions.map(f => (
+				<li class="faction-card">
+					<a href={`/chaos/${f.slug}`}>
+						<h3>{f.title}</h3>
+						<p>{f.name}</p>
+					</a>
+				</li>
+			))}
+		</ul>
+
+		<h2 class="section-title">4. Chaos Champions & Leaders</h2>
+		<ul class="leaders-grid">
+			{chaosLeaders.map(l => (
+				<li class="leader-card">
+					<h3>{l.name}</h3>
+					<p class="leader-title">{l.title}</p>
+					<p class="leader-desc">{l.description}</p>
+				</li>
+			))}
+		</ul>
+	</section>
+</BaseLayout>
+
+
+<style>
+.chaos-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--tomato);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-60);
+	}
+
+	.page-subtitle {
+		color: var(--grey-70);
+		text-align: center;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	.section-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--tomato);
+		font-size: 1.5rem;
+		text-align: center;
+		margin: var(--space-70) 0 var(--space-60);
+	}
+
+	.primarchs-list {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.primarch-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		text-align: center;
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--tomato);
+			box-shadow: 0 0 1rem rgba(255, 77, 77, 0.15);
+		}
+
+		a {
+			text-decoration: none;
+			color: inherit;
+		}
+	}
+
+	.primarch-number {
+		font-family: 'Cinzel Decorative', serif;
+		font-size: 1.5rem;
+		color: var(--tomato);
+		display: block;
+		margin-bottom: var(--space-8);
+	}
+
+	.primarch-card h3 {
+		font-family: 'Cinzel', serif;
+		color: var(--yellow-70);
+		font-size: 1rem;
+		margin: 0 0 var(--space-8);
+	}
+
+	.primarch-card p {
+		color: var(--grey-70);
+		font-size: 0.9rem;
+		margin: 0;
+	}
+
+	.factions-grid {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.faction-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		text-align: center;
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--tomato);
+			box-shadow: 0 0 1rem rgba(255, 77, 77, 0.15);
+		}
+
+		a {
+			text-decoration: none;
+			color: inherit;
+		}
+
+		h3 {
+			font-family: 'Cinzel Decorative', serif;
+			color: var(--tomato);
+			font-size: 1.1rem;
+			margin: 0 0 var(--space-56);
+		}
+
+		p {
+			color: var(--grey-70);
+			font-size: 0.9rem;
+			margin: 0;
+		}
+	}
+
+	.leaders-grid {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.leader-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--tomato);
+			box-shadow: 0 0 1rem rgba(255, 77, 77, 0.15);
+		}
+
+		h3 {
+			font-family: 'Cinzel Decorative', serif;
+			color: var(--tomato);
+			font-size: 1.1rem;
+			margin: 0 0 var(--space-56);
+		}
+	}
+
+	.leader-title {
+		color: var(--yellow-60);
+		font-size: 0.9rem;
+		font-weight: bold;
+		margin: 0 0 var(--space-56);
+	}
+
+	.leader-desc {
+		color: var(--grey-70);
+		font-size: 0.9rem;
+		line-height: 1.6;
+		margin: 0;
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.primarchs-list,
+		.factions-grid,
+		.leaders-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
+</style>
