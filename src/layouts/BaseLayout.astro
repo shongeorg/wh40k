@@ -26,3 +26,18 @@ const { title = 'WH40K' } = Astro.props;
 		<Footer />
 	</body>
 </html>
+
+
+<style>
+	body{
+		display: flex;
+		flex-direction: column;
+		min-height: 100vh;
+		header, footer{
+			flex: 0;
+		}
+		main{
+			flex: 1;
+		}
+	}
+</style>

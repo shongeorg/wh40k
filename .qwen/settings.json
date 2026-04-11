@@ -16,8 +16,8 @@
       "args": ["@playwright/mcp@latest"]
     },
     "mempalace": {
-      "command": "mempalace",
-      "args": ["mcp"]
+      "command": "python",
+      "args": ["-m", "mempalace.mcp_server"]
     }
   },
   "$version": 3

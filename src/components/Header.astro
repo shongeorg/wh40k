@@ -18,3 +18,46 @@
 		</ul>
 	</nav>
 </header>
+
+
+<style>
+header {
+	background-image: var(--gradient-primary);
+	box-shadow: 0 2px 4px var(--card-shadow);
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	nav{
+		display: flex;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		
+		ul{
+			display: flex;
+			flex-wrap: wrap;
+			
+			li{
+				margin-left: 1rem;
+				display: flex;
+				place-items: center;
+				a{
+
+					color: var(--link-color);
+					text-decoration: none;
+					text-transform: uppercase;
+					font-weight: bold;
+					&.logo {
+						font-size: 1.5rem;
+						font-family: 'Cinzel Decorative', cursive;
+					}
+				}
+			}
+			@media (max-width: 600px) {
+				flex-direction: column;
+				align-items: center;
+				gap: 0.5rem;
+			}
+		}
+	}
+}
+</style>
