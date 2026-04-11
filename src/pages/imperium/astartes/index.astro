@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import astartes from '../../../data/imperium/astartes.json';
+import factions from '../../../data/factions/factions.json';
+
+const imperiumIds = factions.filter(f => f.alignment === 'imperium').map(f => f.id);
+const chaosIds = factions.filter(f => f.alignment === 'chaos').map(f => f.id);
+const loyalChapters = astartes.filter(a => imperiumIds.includes(a.factionsId));
+const traitorChapters = astartes.filter(a => chaosIds.includes(a.factionsId));
+---
+
+<BaseLayout title="WH40K — Adeptus Astartes">
+	<section class="faction-page">
+		<h1 class="page-title">Adeptus Astartes</h1>
+		<p class="page-subtitle">
+			The Space Marines — genetically enhanced transhuman warriors,
+			the Angels of Death. Each Chapter carries the legacy of their
+			Primarch and fights in his name.
+		</p>
+
+		<h2 class="section-title">Loyalist Chapters</h2>
+		<ul class="chapters-grid">
+			{loyalChapters.map(c => (
+				<li class="chapter-card">
+					<h3 class="chapter-name">{c.name}</h3>
+					<p class="chapter-desc">{c.description}</p>
+					{c.units && c.units.length > 0 && (
+						<span class="unit-count">
+							{c.units.length} infantry
+							{c.vehicleUnits && c.vehicleUnits.length > 0 ? `, ${c.vehicleUnits.length} vehicles` : ''}
+						</span>
+					)}
+				</li>
+			))}
+		</ul>
+
+		<h2 class="section-title">Traitor Legions</h2>
+		<ul class="chapters-grid">
+			{traitorChapters.map(c => (
+				<li class="chapter-card traitor">
+					<h3 class="chapter-name">{c.name}</h3>
+					<p class="chapter-desc">{c.description}</p>
+				</li>
+			))}
+		</ul>
+
+		<a href="/imperium" class="back-link">← Back to Imperium</a>
+	</section>
+</BaseLayout>
+
+
+<style>
+.faction-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-60);
+	}
+
+	.page-subtitle {
+		color: var(--grey-70);
+		text-align: center;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	.section-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 1.5rem;
+		text-align: center;
+		margin: var(--space-70) 0 var(--space-60);
+	}
+
+	.chapters-grid {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.chapter-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--yellow-60);
+			box-shadow: 0 0 1rem rgba(255, 209, 26, 0.15);
+		}
+
+		&.traitor {
+			border-color: var(--dark-35);
+
+			&:hover {
+				border-color: var(--tomato);
+				box-shadow: 0 0 1rem rgba(255, 77, 77, 0.15);
+			}
+		}
+	}
+
+	.chapter-name {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 1.1rem;
+		margin: 0 0 var(--space-56);
+	}
+
+	.chapter-desc {
+		color: var(--grey-70);
+		font-size: 0.9rem;
+		line-height: 1.5;
+		margin: 0 0 var(--space-56);
+	}
+
+	.unit-count {
+		color: var(--grey-60);
+		font-size: 0.85rem;
+	}
+
+	.back-link {
+		display: inline-block;
+		color: var(--link-color);
+		text-decoration: underline;
+		text-decoration-style: dotted;
+		text-underline-offset: 0.2em;
+		transition: color 0.2s ease;
+
+		&:hover {
+			color: var(--yellow-55);
+		}
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.chapters-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
+</style>

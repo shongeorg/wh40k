@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import data from '../../../data/imperium/astra-telepathica.json';
+---
+
+<BaseLayout title="WH40K — Astra Telepathica">
+	<section class="list-page">
+		<h1 class="page-title">Astra Telepathica</h1>
+		<p class="page-subtitle">
+			The organization that controls and trains psykers across the Imperium.
+			Responsible for the Black Ships, the Scholastica Psykana, and the Astronomican's operation.
+		</p>
+		<ul class="items-list">
+			{data.map(item => (
+				<li class="item-card">
+					<h2 class="item-name">{item.name}</h2>
+					<p class="item-desc">{item.description}</p>
+				</li>
+			))}
+		</ul>
+		<a href="/imperium" class="back-link">← Back to Imperium</a>
+	</section>
+</BaseLayout>
+
+
+<style>
+.list-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-60);
+	}
+
+	.page-subtitle {
+		color: var(--grey-70);
+		text-align: center;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	.items-list {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-60);
+	}
+
+	.item-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--yellow-60);
+			box-shadow: 0 0 1rem rgba(255, 209, 26, 0.15);
+		}
+	}
+
+	.item-name {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 1.3rem;
+		margin: 0 0 var(--space-56);
+	}
+
+	.item-desc {
+		color: var(--grey-70);
+		font-size: 1rem;
+		line-height: 1.7;
+		margin: 0;
+	}
+
+	.back-link {
+		display: inline-block;
+		color: var(--link-color);
+		text-decoration: underline;
+		text-decoration-style: dotted;
+		text-underline-offset: 0.2em;
+		transition: color 0.2s ease;
+
+		&:hover {
+			color: var(--yellow-55);
+		}
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.item-card {
+			padding: var(--space-60);
+		}
+	}
+}
+</style>

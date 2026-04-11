@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const members = [
+	{ name: "Ecclesiarch", description: "Supreme leader of the Ecclesiarchy, voice of the Imperial Creed." },
+	{ name: "Fabricator-General", description: "Ruler of Mars, head of the Adeptus Mechanicus. Only non-human member." },
+	{ name: "Lord Commander Militatum", description: "Supreme commander of the Imperial Guard and Astra Militarum." },
+	{ name: "Lord Commander Solar", description: "Oversees the defense of the Sol system and Terra itself." },
+	{ name: "Master of the Administratum", description: "Head of the vast bureaucratic machine governing the Imperium." },
+	{ name: "Master of the Astra Telepathica", description: "Leader of the organization managing all Imperial psykers." },
+	{ name: "Master of the Navis Nobilite", description: "Head of the Navigator houses, controls warp travel." },
+	{ name: "Inquisitor Representative", description: "Voice of the Ordo Malleus within the Senatorum Imperialis." },
+	{ name: "Captain-General of the Adeptus Custodes", description: "Commander of the Emperor's personal guard." },
+	{ name: "Lord of the Tithe", description: "Oversees the collection and distribution of Imperial tithes." },
+	{ name: "Ministorum Representative", description: "Senior cleric of the Adeptus Ministorum." },
+	{ name: "Imperial Navy Representative", description: "Senior commander of the Imperial Navy fleet." }
+];
+---
+
+<BaseLayout title="WH40K — High Lords of Terra">
+	<section class="high-lords-page">
+		<h1 class="page-title">High Lords of Terra</h1>
+		<p class="page-subtitle">
+			The Senatorum Imperialis — the council of twelve rulers who govern
+			the Imperium of Man in the name of the God-Emperor.
+			Each Lord represents a major pillar of Imperial power.
+		</p>
+
+		<div class="members-grid">
+			{members.map(m => (
+				<div class="member-card">
+					<h2 class="member-name">{m.name}</h2>
+					<p class="member-desc">{m.description}</p>
+				</div>
+			))}
+		</div>
+	</section>
+</BaseLayout>
+
+
+<style>
+.high-lords-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-60);
+	}
+
+	.page-subtitle {
+		color: var(--grey-70);
+		text-align: center;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+
+	.members-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.member-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--yellow-60);
+			box-shadow: 0 0 1rem rgba(255, 209, 26, 0.15);
+		}
+	}
+
+	.member-name {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 1.2rem;
+		margin: 0 0 var(--space-56);
+	}
+
+	.member-desc {
+		color: var(--grey-70);
+		font-size: 0.95rem;
+		line-height: 1.6;
+		margin: 0;
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.members-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
+</style>

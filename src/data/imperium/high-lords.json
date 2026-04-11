@@ -1,4 +1,4 @@
 [
   { "id": 1, "name": "Roboute Guilliman", "slug": "robaute-guilliman-high-lord", "title": "Lord Commander Imperatus", "description": "Primarch of the Ultramarines, returned in the 41st millennium. Lord Regent of the Imperium, leader of the High Lords of Terra.", "link": "/primarchs/XIII-roboute-guilliman", "factionsId": 5, "institutionsId": 2 },
-  { "id": 2, "name": "High Lords of Terra", "slug": "high-lords-of-terra", "title": "The Senatorum Imperialis", "description": "Council of 12 rulers governing the Imperium in the Emperor's name. Includes the Ecclesiarch, the Fabricator-General, the Lord Commander Militatum, and others.", "factionsId": 5, "institutionsId": 2 }
+  { "id": 2, "name": "High Lords of Terra", "slug": "high-lords-of-terra", "title": "The Senatorum Imperialis", "description": "Council of 12 rulers governing the Imperium in the Emperor's name. Includes the Ecclesiarch, the Fabricator-General, the Lord Commander Militatum, and others.", "link": "/imperium/high-lords-of-terra", "factionsId": 5, "institutionsId": 2 }
 ]

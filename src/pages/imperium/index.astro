@@ -49,9 +49,9 @@ const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 		<h2>2. Superhumans & Defenders</h2>
 		<ul>
 			{loyalPrimarchs.filter(p => !deadPrimarchs.includes(p.id)).map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion}</li>)}
-			{adeptusCustodes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{loyalAstartes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{sistersOfSilence.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{adeptusCustodes.map(e => <li><a href="/imperium/adeptus-custodes"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{loyalAstartes.map(e => <li><a href="/imperium/astartes"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{sistersOfSilence.map(e => <li><a href="/imperium/sisters-of-silence"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>2a. Fallen Primarchs (Deceased)</h2>
@@ -69,42 +69,42 @@ const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
 			{traitorPrimarchs.map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion}</li>)}
 		</ul>
 		<ul>
-			{traitorAstartes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{traitorAstartes.map(e => <li><a href="/imperium/astartes"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>3. State Apparatus & Psykers</h2>
 		<ul>
-			{adeptusTerra.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{planetaryGovernors.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{astraTelepathica.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{navisNobilite.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{adeptusTerra.map(e => <li><a href="/imperium/adeptus-terra"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{planetaryGovernors.map(e => <li><a href="/imperium/planetary-governors"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{astraTelepathica.map(e => <li><a href="/imperium/astra-telepathica"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{navisNobilite.map(e => <li><a href="/imperium/navis-nobilite"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>4. Military & Faith</h2>
 		<ul>
-			{inquisition.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{adeptusMinistorum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{adeptaSororitas.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{astraMilitarum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{officioAssassinorum.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{inquisition.map(e => <li><a href="/imperium/inquisition"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{adeptusMinistorum.map(e => <li><a href="/imperium/adeptus-ministorum"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{adeptaSororitas.map(e => <li><a href="/imperium/adepta-sororitas"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{astraMilitarum.map(e => <li><a href="/imperium/astra-militarum"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{officioAssassinorum.map(e => <li><a href="/imperium/officio-assassinorum"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>5. Technology & Production</h2>
 		<ul>
-			{adeptusMechanicus.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{collegiaTitanica.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{adeptusMechanicus.map(e => <li><a href="/imperium/adeptus-mechanicus"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{collegiaTitanica.map(e => <li><a href="/imperium/collegia-titanica"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>6. Lower Classes & Resources</h2>
 		<ul>
-			{theMasses.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{servitors.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
-			{scribes.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{theMasses.map(e => <li><a href="/imperium/the-masses"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{servitors.map(e => <li><a href="/imperium/servitors"><strong>{e.name}</strong></a> — {e.description}</li>)}
+			{scribes.map(e => <li><a href="/imperium/scribes"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 
 		<h2>7. The Fleet</h2>
 		<ul>
-			{imperialNavy.map(e => <li><strong>{e.name}</strong> — {e.description}</li>)}
+			{imperialNavy.map(e => <li><a href="/imperium/imperial-navy"><strong>{e.name}</strong></a> — {e.description}</li>)}
 		</ul>
 </BaseLayout>
 

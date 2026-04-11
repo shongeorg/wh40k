@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import data from '../../../data/imperium/adeptus-mechanicus.json';
+import mechanicusInfantry from '../../../data/units/mechanicus-infantry.json';
+import mechanicusVehicles from '../../../data/units/mechanicus-vehicles.json';
+
+const faction = data[0]!;
+---
+
+<BaseLayout title="WH40K — Adeptus Mechanicus">
+	<section class="faction-page">
+		<h1 class="page-title">{faction.name}</h1>
+		<div class="content-card">
+			<p class="description">{faction.description}</p>
+		</div>
+
+		<h2 class="section-title">Skitarii & Infantry ({mechanicusInfantry.length} units)</h2>
+		<ul class="units-grid">
+			{mechanicusInfantry.map(u => (
+				<li class="unit-card">
+					<h3 class="unit-name">{u.name}</h3>
+					<p class="unit-points">{u.points} pts</p>
+				</li>
+			))}
+		</ul>
+
+		<h2 class="section-title">Vehicles ({mechanicusVehicles.length} units)</h2>
+		<ul class="units-grid">
+			{mechanicusVehicles.map(v => (
+				<li class="unit-card">
+					<h3 class="unit-name">{v.name}</h3>
+					<p class="unit-points">{v.points} pts</p>
+				</li>
+			))}
+		</ul>
+
+		<a href="/imperium" class="back-link">← Back to Imperium</a>
+	</section>
+</BaseLayout>
+
+
+<style>
+.faction-page {
+	padding-top: var(--space-70);
+	padding-bottom: var(--space-80);
+
+	.page-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 3rem;
+		text-align: center;
+		margin-bottom: var(--space-70);
+	}
+
+	.content-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-70);
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+	}
+
+	.description {
+		color: var(--grey-70);
+		font-size: 1.1rem;
+		line-height: 1.8;
+		margin: 0;
+	}
+
+	.section-title {
+		font-family: 'Cinzel Decorative', serif;
+		color: var(--yellow-60);
+		font-size: 1.5rem;
+		text-align: center;
+		margin: var(--space-70) 0 var(--space-60);
+	}
+
+	.units-grid {
+		list-style: none;
+		padding: 0;
+		max-width: 50rem;
+		margin: 0 auto var(--space-70);
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+		gap: var(--space-60);
+	}
+
+	.unit-card {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: 0.5rem;
+		padding: var(--space-64);
+		text-align: center;
+		transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+		&:hover {
+			border-color: var(--yellow-60);
+			box-shadow: 0 0 1rem rgba(255, 209, 26, 0.15);
+		}
+	}
+
+	.unit-name {
+		font-family: 'Cinzel', serif;
+		color: var(--yellow-70);
+		font-size: 1rem;
+		margin: 0 0 var(--space-56);
+	}
+
+	.unit-points {
+		color: var(--grey-60);
+		font-size: 0.9rem;
+		margin: 0;
+	}
+
+	.back-link {
+		display: inline-block;
+		color: var(--link-color);
+		text-decoration: underline;
+		text-decoration-style: dotted;
+		text-underline-offset: 0.2em;
+		transition: color 0.2s ease;
+
+		&:hover {
+			color: var(--yellow-55);
+		}
+	}
+
+	@media (max-width: 47.9375rem) {
+		.page-title {
+			font-size: 2rem;
+		}
+
+		.content-card {
+			padding: var(--space-60);
+		}
+
+		.units-grid {
+			grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+		}
+	}
+}
+</style>
