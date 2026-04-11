@@ -5,6 +5,7 @@
     "slug": "chaos-space-marines",
     "title": "Traitor Legions",
     "description": "The fallen Space Marines who turned against the Emperor during the Horus Heresy. Bound to the Dark Gods, they wage endless war against the Imperium from the Eye of Terror and beyond.",
+    "icon": "chaos-space-marines.svg",
     "primarchId": null,
     "factionId": 20,
     "alignment": "chaos"
@@ -33,6 +34,7 @@
     "slug": "death-guard",
     "title": "Plague Legion of Nurgle",
     "description": "Once loyal Space Marines under Primarch Mortarion, now immortal plague warriors of Nurgle. They spread pestilence and decay, immune to pain and disease.",
+    "icon": "nurgle.svg",
     "primarchId": 14,
     "factionId": 23,
     "alignment": "chaos"
@@ -63,6 +65,7 @@
     "slug": "world-eaters",
     "title": "Berserkers of Khorne",
     "description": "Driven mad by the Butcher's Nails and devotion to Khorne. Mindless berserkers who exist only for slaughter and the glory of the Blood God. Led by Daemon Primarch Angron.",
+    "icon": "khorne.svg",
     "primarchId": 12,
     "factionId": 26,
     "alignment": "chaos"

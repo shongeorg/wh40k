@@ -4,17 +4,27 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="WH40K">
-	<div>
+	<div class="nav-links">
 		<a href="/imperium" class="nav-link">Imperium</a>
+		<a href="/chaos" class="nav-link nav-chaos">Chaos</a>
 	</div>
 </BaseLayout>
 
 
 <style>
+.nav-links {
+	display: flex;
+	gap: var(--space-60);
+}
+
 .nav-link {
 	color: var(--link-color);
 	text-decoration: none;
 	text-transform: uppercase;
 	font-weight: bold;
+}
+
+.nav-chaos {
+	color: var(--tomato);
 }
 </style>

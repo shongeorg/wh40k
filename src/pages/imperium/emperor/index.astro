@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import emperor from '../../../data/imperium/emperor.json';
 import highLords from '../../../data/imperium/high-lords.json';
 import heroImg from './hero.png';
@@ -9,7 +10,8 @@ import heroImg from './hero.png';
 	<h1>{emperor[0].title}</h1>
 	<img src={heroImg.src} alt="The Emperor of Mankind" class="cover" />
 
-	<p>{emperor[0].description}</p>
+	<p data-tts>{emperor[0].description}</p>
+	<TTSControls />
 
 	<h2>Regents & High Lords</h2>
 	<ul>

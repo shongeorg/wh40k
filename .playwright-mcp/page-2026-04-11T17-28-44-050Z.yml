@@ -1,0 +1,264 @@
+- generic [ref=e3]:
+  - generic [ref=e6]:
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "" [ref=e9] [cursor=pointer]:
+          - /url: https://www.facebook.com/40Kgallery/
+      - listitem [ref=e10]:
+        - link "" [ref=e11] [cursor=pointer]:
+          - /url: https://twitter.com/40K_Gallery
+      - listitem [ref=e12]:
+        - link "" [ref=e13] [cursor=pointer]:
+          - /url: https://www.instagram.com/40k_gallery/
+      - listitem [ref=e14]:
+        - link "" [ref=e15] [cursor=pointer]:
+          - /url: https://www.pinterest.com/40k_gallery/40k-galleryartworks/
+      - listitem [ref=e16]:
+        - link "" [ref=e17] [cursor=pointer]:
+          - /url: https://www.youtube.com/@Electriccog
+      - listitem [ref=e18]:
+        - link "Reddit" [ref=e19] [cursor=pointer]:
+          - /url: https://www.reddit.com/user/ecogmedia/
+          - text: 
+      - listitem [ref=e20]:
+        - link "Tumblr" [ref=e21] [cursor=pointer]:
+          - /url: https://www.tumblr.com/40k-gallery
+          - text: 
+    - list [ref=e22]:
+      - listitem [ref=e23]:
+        - link "40K Polls" [ref=e24] [cursor=pointer]:
+          - /url: https://40k.gallery/40k-polls/
+      - listitem [ref=e25]:
+        - link "Contact" [ref=e26] [cursor=pointer]:
+          - /url: https://40k.gallery/contact/
+      - listitem [ref=e27]:
+        - link "Donate" [ref=e28] [cursor=pointer]:
+          - /url: https://40k.gallery/donate/
+      - listitem [ref=e29]:
+        - link "Settings" [ref=e30] [cursor=pointer]:
+          - /url: https://40k.gallery/website-settings/
+  - banner [ref=e31]:
+    - generic [ref=e32]:
+      - link "40K Gallery" [ref=e34] [cursor=pointer]:
+        - /url: https://40k.gallery/
+        - img "40K Gallery" [ref=e35]
+      - generic [ref=e36]:
+        - navigation [ref=e37]:
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "New" [ref=e40] [cursor=pointer]:
+                - /url: https://40k.gallery/new-additions/
+            - listitem [ref=e41]:
+              - generic [ref=e42]: Mankind 3
+            - listitem [ref=e43]:
+              - generic [ref=e44]: Xenos 3
+            - listitem [ref=e45]:
+              - generic [ref=e46]: Other 3
+            - listitem [ref=e47]:
+              - generic [ref=e48]: Artists 3
+            - listitem [ref=e49]:
+              - link "40K Tags" [ref=e50] [cursor=pointer]:
+                - /url: https://40k.gallery/40k-tags/
+            - listitem [ref=e51]:
+              - generic [ref=e52]: My Stuff 3
+            - listitem [ref=e53]:
+              - generic [ref=e54]: Website 3
+        - generic:
+          - generic: U
+        - text: a
+    - generic [ref=e56]:
+      - search [ref=e57]:
+        - searchbox "Search for:" [ref=e58]
+      - generic [ref=e59] [cursor=pointer]: M
+  - generic [ref=e60]:
+    - article [ref=e62]:
+      - generic [ref=e65]:
+        - heading "Warhammer 40K SVG Icons" [level=1] [ref=e74]
+        - generic [ref=e75]:
+          - generic [ref=e77]:
+            - insertion [ref=e80]
+            - generic [ref=e84]:
+              - heading "40K SVG Icons" [level=3] [ref=e86]
+              - generic [ref=e87]: This is a collection of 40K SVG icons that I have made for the site, these were SVG icons that I couldn’t find so I had to make some myself. Mostly they are used on the shoulder pages for the different chapters, please feel free to use them for your projects as well. I’m always adding to them so come back and see what is new.
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e94]:
+                - text: "Page: 1 / 5"
+                - link "Go to next page" [ref=e95] [cursor=pointer]:
+                  - /url: https://40k.gallery/warhammer-40k-svg-icons/page/2/
+                  - generic [ref=e96]: 
+              - generic [ref=e98]:
+                - text: "Go To:"
+                - combobox "Go To:" [ref=e99]:
+                  - option "1" [selected]
+                  - option "2"
+                  - option "3"
+                  - option "4"
+                  - option "5"
+            - generic [ref=e100]:
+              - generic [ref=e102]:
+                - link "Download Adepta Sororitas Theme Logo 40K SVG Icon" [ref=e104] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/02/40K-Gallery-Logo-adepta-sororitas.svg
+                  - img "Download Adepta Sororitas Theme Logo 40K SVG Icon" [ref=e106]
+                - generic [ref=e107]: Adepta Sororitas Theme Logo
+              - generic [ref=e109]:
+                - link "Download Adeptus Mechanicus Theme Logo 40K SVG Icon" [ref=e111] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/02/40K-Gallery-Logo-adeptus-mechanicus.svg
+                  - img "Download Adeptus Mechanicus Theme Logo 40K SVG Icon" [ref=e113]
+                - generic [ref=e114]: Adeptus Mechanicus Theme Logo
+              - generic [ref=e116]:
+                - link "Download Air Caste 40K SVG Icon" [ref=e118] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Air-Caste.svg
+                  - img "Download Air Caste 40K SVG Icon" [ref=e120]
+                - link "Air Caste" [ref=e122] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/air-caste/
+              - generic [ref=e125]:
+                - link "Download Angel Guard 40K SVG Icon" [ref=e127] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/06/Angel-Guard.svg
+                  - img "Download Angel Guard 40K SVG Icon" [ref=e129]
+                - link "Angel Guard" [ref=e131] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/angel-guard/
+              - generic [ref=e134]:
+                - link "Download Angels Encarmine 40K SVG Icon" [ref=e136] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Angels-Encarmine.svg
+                  - img "Download Angels Encarmine 40K SVG Icon" [ref=e138]
+                - link "Angels Encarmine" [ref=e140] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/angels-encarmine/
+              - generic [ref=e143]:
+                - link "Download Angels Revenant 40K SVG Icon" [ref=e145] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/04/Angels-Revenant.svg
+                  - img "Download Angels Revenant 40K SVG Icon" [ref=e147]
+                - link "Angels Revenant" [ref=e149] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/angels-revenant/
+              - generic [ref=e151]:
+                - link "Download Angels Sanguine 40K SVG Icon" [ref=e153] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Angels-Sanguine.svg
+                  - img "Download Angels Sanguine 40K SVG Icon" [ref=e155]
+                - link "Angels Sanguine" [ref=e157] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/angels-sanguine/
+              - generic [ref=e159]:
+                - link "Download Angels of Ecstasy 40K SVG Icon" [ref=e161] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Angels-of-Ecstasy.svg
+                  - img "Download Angels of Ecstasy 40K SVG Icon" [ref=e163]
+                - link "Angels of Ecstasy" [ref=e165] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/angels-of-ecstasy/
+              - generic [ref=e167]:
+                - link "Download Apocalypse Company 40K SVG Icon" [ref=e169] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Apocalypse-Company.svg
+                  - img "Download Apocalypse Company 40K SVG Icon" [ref=e171]
+                - link "Apocalypse Company" [ref=e173] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/apocalypse-company/
+              - generic [ref=e175]:
+                - link "Download Apostles of MinthRas 40K SVG Icon" [ref=e177] [cursor=pointer]:
+                  - /url: https://40k.gallery/wp-content/uploads/2025/09/Apostles-of-MinthRas.svg
+                  - img "Download Apostles of MinthRas 40K SVG Icon" [ref=e179]
+                - link "Apostles of MinthRas" [ref=e181] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/apostles-of-minthras/
+              - generic [ref=e183]:
+                - link "Download Astra Militarum Theme Logo 40K SVG Icon" [ref=e185] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/02/40K-Gallery-Logo-astra-militarum.svg
+                  - img "Download Astra Militarum Theme Logo 40K SVG Icon" [ref=e187]
+                - generic [ref=e188]: Astra Militarum Theme Logo
+              - generic [ref=e190]:
+                - link "Download Astral Knights 40K SVG Icon" [ref=e192] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Astral-Knights.svg
+                  - img "Download Astral Knights 40K SVG Icon" [ref=e194]
+                - link "Astral Knights" [ref=e196] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/astral-knights/
+              - generic [ref=e199]:
+                - link "Download Atomic Wyvern 40K SVG Icon" [ref=e201] [cursor=pointer]:
+                  - /url: https://40k.gallery/wp-content/uploads/2023/12/Atomic-Wyvern.svg
+                  - img "Download Atomic Wyvern 40K SVG Icon" [ref=e203]
+                - link "Atomic Wyvern" [ref=e205] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/atomic-wyvern/
+              - generic [ref=e208]:
+                - link "Download Aurora Chapter 40K SVG Icon" [ref=e210] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Aurora-Chapter.svg
+                  - img "Download Aurora Chapter 40K SVG Icon" [ref=e212]
+                - link "Aurora Chapter" [ref=e214] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/aurora-chapter/
+              - generic [ref=e217]:
+                - link "Download Black Inculpators 40K SVG Icon" [ref=e219] [cursor=pointer]:
+                  - /url: https://40k.gallery/wp-content/uploads/2024/12/Black-Inculpators.svg
+                  - img "Download Black Inculpators 40K SVG Icon" [ref=e221]
+                - link "Black Inculpators" [ref=e223] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/black-inculpators/
+              - generic [ref=e226]:
+                - link "Download Blazoned Legion 40K SVG Icon" [ref=e228] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2024/03/Blazoned-Legion.svg
+                  - img "Download Blazoned Legion 40K SVG Icon" [ref=e230]
+                - link "Blazoned Legion" [ref=e232] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/blazoned-legion/
+              - generic [ref=e235]:
+                - link "Download Brazen Beasts 40K SVG Icon" [ref=e237] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Brazen-Beasts.svg
+                  - img "Download Brazen Beasts 40K SVG Icon" [ref=e239]
+                - link "Brazen Beasts" [ref=e241] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/brazen-beasts/
+              - generic [ref=e244]:
+                - link "Download Brazen Claws 40K SVG Icon" [ref=e246] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Brazen-Claws.svg
+                  - img "Download Brazen Claws 40K SVG Icon" [ref=e248]
+                - link "Brazen Claws" [ref=e250] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/brazen-claws/
+              - generic [ref=e253]:
+                - link "Download Bringers of Decay 40K SVG Icon" [ref=e255] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Bringers-of-Decay.svg
+                  - img "Download Bringers of Decay 40K SVG Icon" [ref=e257]
+                - link "Bringers of Decay" [ref=e259] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/bringers-of-decay/
+              - generic [ref=e262]:
+                - link "Download Brotherhood of Darkness 40K SVG Icon" [ref=e264] [cursor=pointer]:
+                  - /url: https://artwork.40k.gallery/wp-content/uploads/2023/12/Brotherhood-of-Darkness.svg
+                  - img "Download Brotherhood of Darkness 40K SVG Icon" [ref=e266]
+                - link "Brotherhood of Darkness" [ref=e268] [cursor=pointer]:
+                  - /url: https://40k.gallery/tag/brotherhood-of-darkness/
+            - generic [ref=e271]:
+              - text: "Page: 1 / 5"
+              - link "Go to next page" [ref=e272] [cursor=pointer]:
+                - /url: https://40k.gallery/warhammer-40k-svg-icons/page/2/
+                - generic [ref=e273]: 
+    - contentinfo [ref=e274]:
+      - generic [ref=e276]:
+        - generic [ref=e278]:
+          - heading "40K Gallery" [level=3] [ref=e281]
+          - list [ref=e282]:
+            - listitem [ref=e283]:
+              - link "" [ref=e284] [cursor=pointer]:
+                - /url: https://www.facebook.com/groups/40K.Gallery/
+            - listitem [ref=e285]:
+              - link "" [ref=e286] [cursor=pointer]:
+                - /url: https://twitter.com/caslandr
+            - listitem [ref=e287]:
+              - link "" [ref=e288] [cursor=pointer]:
+                - /url: https://www.instagram.com/40k_gallery/
+            - listitem [ref=e289]:
+              - link "" [ref=e290] [cursor=pointer]:
+                - /url: https://www.pinterest.com/40k_gallery/40k-galleryartworks/
+            - listitem [ref=e291]:
+              - link "" [ref=e292] [cursor=pointer]:
+                - /url: https://www.youtube.com/playlist?list=PLeTYxCvMXkz6tQlf_ZPbpPk6WbIh9wNjl
+            - listitem [ref=e293]:
+              - link "" [ref=e294] [cursor=pointer]:
+                - /url: https://www.reddit.com/user/ecogmedia/
+            - listitem [ref=e295]:
+              - link "" [ref=e296] [cursor=pointer]:
+                - /url: https://www.tumblr.com/40k-gallery
+          - generic [ref=e298]:
+            - paragraph [ref=e299]:
+              - text: This website is for entertainment purposes only and fandom of Warhammer 40K.
+              - text: All intellectual properties are owned by
+              - link "Games Workshop" [ref=e300] [cursor=pointer]:
+                - /url: https://www.games-workshop.com/
+              - text: and to the artists and creators of their work.
+            - paragraph [ref=e301]:
+              - text: Site design and build by
+              - link "eCOG Media LLC" [ref=e302] [cursor=pointer]:
+                - /url: https://ecog.media/
+              - text: "|"
+              - link "Privacy Policy" [ref=e303] [cursor=pointer]:
+                - /url: /privacy-policy/
+              - text: "|"
+              - link "Cookie Policy" [ref=e304] [cursor=pointer]:
+                - /url: /cookie-policy/
+        - insertion [ref=e309]

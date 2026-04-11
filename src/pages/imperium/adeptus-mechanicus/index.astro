@@ -1,17 +1,21 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import data from '../../../data/imperium/adeptus-mechanicus.json';
 import mechanicusInfantry from '../../../data/units/mechanicus-infantry.json';
 import mechanicusVehicles from '../../../data/units/mechanicus-vehicles.json';
 
 const faction = data[0]!;
+const PAGE_ICON = '40K-Gallery-Logo-adeptus-mechanicus.svg';
 ---
 
 <BaseLayout title="WH40K — Adeptus Mechanicus">
 	<section class="faction-page">
 		<h1 class="page-title">{faction.name}</h1>
 		<div class="content-card">
-			<p class="description">{faction.description}</p>
+			<img class="page-icon" src={`/src/icons/${PAGE_ICON}`} alt="Adeptus Mechanicus" />
+			<p class="description" data-tts>{faction.description}</p>
+			<TTSControls />
 		</div>
 
 		<h2 class="section-title">Skitarii & Infantry ({mechanicusInfantry.length} units)</h2>
@@ -59,6 +63,16 @@ const faction = data[0]!;
 		padding: var(--space-70);
 		max-width: 50rem;
 		margin: 0 auto var(--space-70);
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+
+		.page-icon {
+			width: 5rem;
+			height: 5rem;
+			margin-bottom: var(--space-20);
+			opacity: 0.9;
+		}
 	}
 
 	.description {

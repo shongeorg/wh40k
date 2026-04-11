@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import data from '../../../data/imperium/adeptus-custodes.json';
 import custodesInfantry from '../../../data/units/custodes-infantry.json';
 import custodesVehicles from '../../../data/units/custodes-vehicles.json';
@@ -11,7 +12,8 @@ const faction = data[0]!;
 	<section class="faction-page">
 		<h1 class="page-title">{faction.name}</h1>
 		<div class="content-card">
-			<p class="description">{faction.description}</p>
+			<p class="description" data-tts>{faction.description}</p>
+			<TTSControls />
 		</div>
 
 		<h2 class="section-title">Infantry ({custodesInfantry.length} units)</h2>

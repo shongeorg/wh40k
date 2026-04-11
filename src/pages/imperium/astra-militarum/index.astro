@@ -1,19 +1,26 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import data from '../../../data/imperium/astra-militarum.json';
 import infantry from '../../../data/units/infantry.json';
 import vehicles from '../../../data/units/vehicles.json';
 import artillery from '../../../data/units/artillery.json';
+
+const PAGE_ICON = '40K-Gallery-Logo-astra-militarum.svg';
 ---
 
 <BaseLayout title="WH40K — Astra Militarum">
 	<section class="faction-page">
 		<h1 class="page-title">Astra Militarum</h1>
-		<p class="page-subtitle">
+		<div class="page-icon-wrap">
+			<img class="page-icon" src={`/src/icons/${PAGE_ICON}`} alt="Astra Militarum" />
+		</div>
+		<p class="page-subtitle" data-tts>
 			The Imperial Guard — the endless hammer of humanity. Billions of
 			soldiers, countless regiments, the backbone of the Imperium's
 			military might.
 		</p>
+		<TTSControls />
 
 		{data.map(section => (
 			<div class="section-block">
@@ -80,6 +87,17 @@ import artillery from '../../../data/units/artillery.json';
 		margin: 0 auto var(--space-70);
 		font-size: 1.1rem;
 		line-height: 1.6;
+	}
+
+	.page-icon-wrap {
+		text-align: center;
+		margin: 0 auto var(--space-32);
+
+		.page-icon {
+			width: 5rem;
+			height: 5rem;
+			opacity: 0.9;
+		}
 	}
 
 	.section-block {

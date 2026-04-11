@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import astartes from '../../../data/imperium/astartes.json';
 import factions from '../../../data/factions/factions.json';
 
@@ -7,16 +8,21 @@ const imperiumIds = factions.filter(f => f.alignment === 'imperium').map(f => f.
 const chaosIds = factions.filter(f => f.alignment === 'chaos').map(f => f.id);
 const loyalChapters = astartes.filter(a => imperiumIds.includes(a.factionsId));
 const traitorChapters = astartes.filter(a => chaosIds.includes(a.factionsId));
+const PAGE_ICON = '40K-Gallery-Logo-space-marines.svg';
 ---
 
 <BaseLayout title="WH40K — Adeptus Astartes">
 	<section class="faction-page">
 		<h1 class="page-title">Adeptus Astartes</h1>
-		<p class="page-subtitle">
+		<div class="page-icon-wrap">
+			<img class="page-icon" src={`/src/icons/${PAGE_ICON}`} alt="Adeptus Astartes" />
+		</div>
+		<p class="page-subtitle" data-tts>
 			The Space Marines — genetically enhanced transhuman warriors,
 			the Angels of Death. Each Chapter carries the legacy of their
 			Primarch and fights in his name.
 		</p>
+		<TTSControls />
 
 		<h2 class="section-title">Loyalist Chapters</h2>
 		<ul class="chapters-grid">
@@ -69,6 +75,17 @@ const traitorChapters = astartes.filter(a => chaosIds.includes(a.factionsId));
 		margin: 0 auto var(--space-70);
 		font-size: 1.1rem;
 		line-height: 1.6;
+	}
+
+	.page-icon-wrap {
+		text-align: center;
+		margin: 0 auto var(--space-32);
+
+		.page-icon {
+			width: 5rem;
+			height: 5rem;
+			opacity: 0.9;
+		}
 	}
 
 	.section-title {

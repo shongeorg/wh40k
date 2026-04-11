@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
 import data from '../../../data/imperium/servitors.json';
 
 const item = data[0]!;
@@ -9,7 +10,8 @@ const item = data[0]!;
 	<section class="detail-page">
 		<h1 class="page-title">{item.name}</h1>
 		<div class="content-card">
-			<p class="description">{item.description}</p>
+			<p class="description" data-tts>{item.description}</p>
+			<TTSControls />
 		</div>
 		<a href="/imperium" class="back-link">← Back to Imperium</a>
 	</section>

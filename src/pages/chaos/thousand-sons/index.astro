@@ -14,6 +14,7 @@ const vehicles = ts.filter(u => u.type === 'vehicle');
 	<section class="faction-page">
 		<h1 class="page-title">{faction.name}</h1>
 		<div class="content-card">
+			{faction.icon && <img class="page-icon" src={`/src/icons/${faction.icon}`} alt={faction.name} />}
 			<h2 class="card-title">{faction.title}</h2>
 			<p class="description" data-tts>{faction.description}</p>
 		</div>
@@ -74,6 +75,16 @@ const vehicles = ts.filter(u => u.type === 'vehicle');
 		padding: var(--space-70);
 		max-width: 50rem;
 		margin: 0 auto var(--space-70);
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+
+		.page-icon {
+			width: 5rem;
+			height: 5rem;
+			margin-bottom: var(--space-20);
+			opacity: 0.9;
+		}
 	}
 
 	.card-title {
