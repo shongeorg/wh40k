@@ -7,7 +7,7 @@ import TTSControls from '../../../components/TTSControls.astro';
 const p = primarchs.find(x => x.slug === 'VI-leman-russ')!;
 ---
 
-<BaseLayout title={p.name}>
+<BaseLayout title={p.name} description={`${p.name} — Primarch of the Space Wolves. The Great Wolf, Executioner of the Emperor, wolf among men.`}>
 	<h1>{p.name}</h1>
 	<img src={heroImg.src} alt={p.name} class="cover" />
 	<p data-tts>{p.description}</p>

@@ -9,7 +9,7 @@ const lesserDaemons = daemons.filter(d => d.type === 'daemon');
 const greaterDaemons = daemons.filter(d => d.type === 'greater-daemon');
 ---
 
-<BaseLayout title={faction.name}>
+<BaseLayout title={faction.name} description="Chaos Daemons — the servants of the Dark Gods, manifesting from the Warp to wreak havoc upon the mortal realm.">
 	<h1 class="page-title">{faction.name}</h1>
 	<p class="page-subtitle" data-tts>{faction.description}</p>
 	<TTSControls />

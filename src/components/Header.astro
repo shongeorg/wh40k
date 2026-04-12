@@ -1,29 +1,36 @@
 <header>
 	<nav class="container">
-		<ul>
-			<li>
-				<a href="/" class="logo">WH40K</a>
-			</li>
-		</ul>
-		<ul>
-			<li>
-				<a href="/">home</a>
-			</li>
-			<li>
-				<a href="/imperium">Imperium</a>
-			</li>
-			<li>
-				<a href="/chaos">Chaos</a>
-			</li>
-			<li>
-				<a href="/xenos">Xenos</a>
-			</li>
-			<li>
-				<a href="/primarchs">Primarchs</a>
-			</li>
+		<a href="/" class="logo">WH40K</a>
+		<button class="burger" aria-label="Menu" aria-expanded="false">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+		<ul class="nav-links">
+			<li><a href="/">home</a></li>
+			<li><a href="/imperium">Imperium</a></li>
+			<li><a href="/chaos">Chaos</a></li>
+			<li><a href="/xenos">Xenos</a></li>
+			<li><a href="/primarchs">Primarchs</a></li>
 		</ul>
 	</nav>
 </header>
+
+<script is:inline>
+	document.addEventListener('DOMContentLoaded', () => {
+		document.querySelector('.burger')?.addEventListener('click', function() {
+			const expanded = this.getAttribute('aria-expanded') === 'true';
+			this.setAttribute('aria-expanded', String(!expanded));
+			document.querySelector('.nav-links')?.classList.toggle('open');
+		});
+		document.querySelectorAll('.nav-links a').forEach(link => {
+			link.addEventListener('click', () => {
+				document.querySelector('.nav-links')?.classList.remove('open');
+				document.querySelector('.burger')?.setAttribute('aria-expanded', 'false');
+			});
+		});
+	});
+</script>
 
 
 <style>
@@ -38,34 +45,106 @@ header{
 	nav{
 		display: flex;
 		justify-content: space-between;
-		flex-wrap: wrap;
+		align-items: center;
+	}
+}
 
-		ul{
-			display: flex;
-			flex-wrap: wrap;
+.logo {
+	font-size: var(--space-24);
+	font-family: 'Cinzel Decorative', cursive;
+	color: var(--link-color);
+	text-decoration: none;
+	font-weight: bold;
+}
 
-			li{
-				margin-left: var(--space-16);
-				display: flex;
-				place-items: center;
-				a{
+.nav-links {
+	display: flex;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
 
-					color: var(--link-color);
-					text-decoration: none;
-					text-transform: uppercase;
-					font-weight: bold;
-					&.logo {
-						font-size: var(--space-24);
-						font-family: 'Cinzel Decorative', cursive;
-					}
-				}
-			}
-			@media (max-width: 600px) {
-				flex-direction: column;
-				align-items: center;
-				gap: var(--space-8);
+.nav-links li {
+	margin-left: var(--space-16);
+}
+
+.nav-links a {
+	color: var(--link-color);
+	text-decoration: none;
+	text-transform: uppercase;
+	font-weight: bold;
+}
+
+.burger {
+	display: none;
+	flex-direction: column;
+	gap: var(--space-5);
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: var(--space-8);
+	z-index: 1001;
+}
+
+.burger span {
+	display: block;
+	width: var(--space-24);
+	height: 2px;
+	background: var(--yellow-60);
+	transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.burger[aria-expanded="true"] span:nth-child(1) {
+	transform: translateY(calc(var(--space-5) + 2px)) rotate(45deg);
+}
+.burger[aria-expanded="true"] span:nth-child(2) {
+	opacity: 0;
+}
+.burger[aria-expanded="true"] span:nth-child(3) {
+	transform: translateY(calc(-1 * var(--space-5) - 2px)) rotate(-45deg);
+}
+
+@media (max-width: 64rem) {
+	.burger {
+		display: flex;
+	}
+	.nav-links {
+		position: fixed;
+		top: 0;
+		right: 0;
+		width: var(--space-120);
+		width: 50vw;
+		height: 100vh;
+		background: var(--dark-10);
+		flex-direction: column;
+		padding: var(--space-60) var(--space-24) var(--space-24);
+		gap: var(--space-16);
+		transform: translateX(100%);
+		transition: transform 0.3s ease;
+		@media (max-width: 90rem) {
+			width: 60vw;
+		}
+		@media (max-width: 47.9375rem) {
+			width: 80vw;
+		}
+	}
+	.nav-links li {
+		margin-left: 0;
+		a{
+			display: block;
+			width: 100%;
+			height: 100%;
+			padding: var(--space-12);
+			border-radius: var(--space-8);
+			transition: background-color 0.3s ease;
+			&:hover {
+				background-color: var(--dark-15);
+				color: var(--yellow-60);
 			}
 		}
+	}
+	.nav-links.open {
+		transform: translateX(0);
 	}
 }
 </style>

@@ -10,7 +10,7 @@ const daemons = ec.filter(u => u.type === 'daemon');
 const vehicles = ec.filter(u => u.type === 'vehicle');
 ---
 
-<BaseLayout title={faction.name}>
+<BaseLayout title={faction.name} description="The Emperor's Children — Fulgrim's fallen legion, obsessed with perfection and excess, devoted to Slaanesh.">
 	<h1 class="page-title">{faction.name}</h1>
 	<p class="page-subtitle" data-tts>{faction.description}</p>
 	<TTSControls />

@@ -36,3 +36,17 @@ todo.md
 AGENTS.md
 
 log.md
+
+.playwright-mcp
+
+.qwen
+
+.vscode
+
+/openhammer-api
+
+/screenshots
+
+/tests-full
+/tests-results
+/tests-coverage

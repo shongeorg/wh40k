@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
+import factions from '../../../data/imperium/factions.json';
+import data from '../../../data/imperium/adeptus-ministorum.json';
+const item = data[0]!;
+---
+
+<BaseLayout title={item.name} description="The Adeptus Ministorum — the Ecclesiarchy, the official state religion of the Imperium, preaching devotion to the God-Emperor.">
+	<section class="detail-page">
+		<h1 class="page-title">{item.name}</h1>
+		<div class="content-card">
+			<p class="description" data-tts>{item.description}</p>
+		</div>
+		<TTSControls />
+		<a href="/imperium" class="back-link">← Back to Imperium</a>
+	</section>
+</BaseLayout>

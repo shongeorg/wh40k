@@ -10,7 +10,7 @@ const daemons = we.filter(u => u.type === 'daemon');
 const vehicles = we.filter(u => u.type === 'vehicle');
 ---
 
-<BaseLayout title={faction.name}>
+<BaseLayout title={faction.name} description="The World Eaters — Angron's berserkers, bound by the Butcher's Nails, blood-mad servants of Khorne.">
 	<h1 class="page-title">{faction.name}</h1>
 	<p class="page-subtitle" data-tts>{faction.description}</p>
 	<TTSControls />

@@ -10,7 +10,7 @@ const faction = factions.find(f => f.id === 20)!;
 const factionLeaders = leaders.filter(l => l.factionId === 20);
 ---
 
-<BaseLayout title={faction.name}>
+<BaseLayout title={faction.name} description="Chaos Space Marines — the traitor Astartes who turned against the Emperor during the Horus Heresy, serving the Dark Gods.">
 	<h1 class="page-title">{faction.name}</h1>
 	<p class="page-subtitle" data-tts>{faction.description}</p>
 	<TTSControls />

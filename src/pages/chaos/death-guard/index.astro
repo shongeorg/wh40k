@@ -9,7 +9,7 @@ const infantry = deathGuard.filter(u => u.type === 'infantry');
 const vehicles = deathGuard.filter(u => u.type === 'vehicle');
 ---
 
-<BaseLayout title={faction.name}>
+<BaseLayout title={faction.name} description="The Death Guard — Mortarion's traitor legion, plague-bearers of Nurgle, spreading disease and decay across the galaxy.">
 	<h1 class="page-title">{faction.name}</h1>
 	<p class="page-subtitle" data-tts>{faction.description}</p>
 	<TTSControls />

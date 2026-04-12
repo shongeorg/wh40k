@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
+import factions from '../../../data/chaos/factions.json';
+const faction = factions.find(f => f.id === 22)!;
+---
+
+<BaseLayout title={faction.name} description="Chaos Knights — corrupted Imperial Knight suits, twisted by the Warp to serve the Dark Gods.">
+	<h1 class="page-title">{faction.name}</h1>
+	<p class="page-subtitle" data-tts>{faction.description}</p>
+	<TTSControls />
+	<a href="/chaos" class="back-link">← Back to Chaos</a>
+</BaseLayout>
