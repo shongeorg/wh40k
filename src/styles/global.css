@@ -1,6 +1,6 @@
-@view-transition {
+/* @view-transition {
   navigation: auto;
-}
+} */
 
 :root {
   --space-1: 0.0625rem;
@@ -288,6 +288,24 @@ a {
 @media (max-width: 47.9375rem) {
   :root {
     --container-width: 46.25rem;
+  }
+}
+
+.items {
+  --count: 3;
+  --gap: var(--space-16);
+  display: grid;
+  grid-template-columns: repeat(var(--count), 1fr);
+  gap: var(--gap);
+  @media (max-width: 90rem) {
+    --count: 2;
+  }
+
+  @media (max-width: 47.9375rem) {
+    --count: 1;
+  }
+  .item {
+    padding: var(--gap);
   }
 }
 

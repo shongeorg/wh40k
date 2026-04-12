@@ -10,161 +10,94 @@ const greaterDaemons = daemons.filter(d => d.type === 'greater-daemon');
 ---
 
 <BaseLayout title={faction.name}>
-	<section class="faction-page">
-		<h1 class="page-title">{faction.name}</h1>
-		<div class="content-card">
-			{faction.icon && <img class="page-icon" src={`/src/icons/${faction.icon}`} alt={faction.name} />}
-			<h2 class="card-title">{faction.title}</h2>
-			<p class="description" data-tts>{faction.description}</p>
-		</div>
+	<h1 class="page-title">{faction.name}</h1>
+	<p class="page-subtitle" data-tts>{faction.description}</p>
+	<TTSControls />
 
-		<h2 class="section-title">Lesser Daemons</h2>
-		<ul class="units-grid">
-			{lesserDaemons.map(d => (
-				<li class="unit-card">
-					<h3 class="unit-name">{d.name}</h3>
-					<p class="unit-god">{d.god}</p>
-					<p class="unit-points">{d.points} pts</p>
-				</li>
-			))}
-		</ul>
+	<h2 class="section-title">Lesser Daemons</h2>
+	<ul class="items">
+		{lesserDaemons.map(d => (
+			<li class="item">
+				<h3>{d.name}</h3>
+				<p>{d.god}</p>
+				<p>{d.points} pts</p>
+			</li>
+		))}
+	</ul>
 
-		<h2 class="section-title">Greater Daemons</h2>
-		<ul class="units-grid">
-			{greaterDaemons.map(d => (
-				<li class="unit-card">
-					<h3 class="unit-name">{d.name}</h3>
-					<p class="unit-god">{d.god}</p>
-					<p class="unit-points">{d.points} pts</p>
-				</li>
-			))}
-		</ul>
+	<h2 class="section-title">Greater Daemons</h2>
+	<ul class="items">
+		{greaterDaemons.map(d => (
+			<li class="item">
+				<h3>{d.name}</h3>
+				<p>{d.god}</p>
+				<p>{d.points} pts</p>
+			</li>
+		))}
+	</ul>
 
-		<TTSControls />
-		<a href="/chaos" class="back-link">← Back to Chaos</a>
-	</section>
+	<a href="/chaos" class="back-link">← Back to Chaos</a>
 </BaseLayout>
 
 
 <style>
-.faction-page {
-	padding-top: var(--space-70);
-	padding-bottom: var(--space-80);
+.page-title {
+	font-size: var(--space-48);
+	text-align: center;
+	margin-bottom: var(--space-60);
+}
 
-	.page-title {
-		font-family: 'Cinzel Decorative', serif;
-		color: var(--tomato);
-		font-size: 3rem;
-		text-align: center;
-		margin-bottom: var(--space-60);
+.page-subtitle {
+	color: var(--grey-70);
+	text-align: center;
+	font-size: var(--space-18);
+	line-height: 1.6;
+	margin: 0 auto var(--space-48);
+}
+
+.section-title {
+	text-align: center;
+	margin: var(--space-48) 0 var(--space-24);
+}
+
+.items .item {
+	background: var(--dark-15);
+	border: 1px solid var(--dark-30);
+	border-radius: var(--space-8);
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+	&:hover {
+		border-color: var(--tomato);
+		box-shadow: 0 0 var(--space-16) rgba(255, 77, 77, 0.15);
 	}
+}
 
-	.content-card {
-		background: var(--dark-15);
-		border: 1px solid var(--dark-30);
-		border-radius: 0.5rem;
-		padding: var(--space-70);
-		max-width: 50rem;
-		margin: 0 auto var(--space-70);
-		display: flex;
-		flex-direction: column;
-		align-items: center;
+.items .item h3 {
+	color: var(--yellow-70);
+	font-size: var(--space-16);
+	margin: 0 0 var(--space-8);
+}
 
-		.page-icon {
-			width: 5rem;
-			height: 5rem;
-			margin-bottom: var(--space-20);
-			opacity: 0.9;
-		}
-	}
+.items .item p {
+	color: var(--grey-60);
+	font-size: var(--space-13);
+	margin: 0 0 var(--space-4);
+}
 
-	.card-title {
-		font-family: 'Cinzel Decorative', serif;
-		color: var(--yellow-60);
-		font-size: 1.25rem;
-		margin: 0 0 var(--space-56);
-	}
+.back-link {
+	display: inline-block;
+	color: var(--link-color);
+	text-decoration: underline;
+	text-decoration-style: dotted;
+	text-underline-offset: 0.2em;
+	transition: color 0.2s ease;
 
-	.description {
-		color: var(--grey-70);
-		font-size: 1.1rem;
-		line-height: 1.8;
-		margin: 0;
-	}
-
-	.section-title {
-		font-family: 'Cinzel Decorative', serif;
-		color: var(--tomato);
-		font-size: 1.5rem;
-		text-align: center;
-		margin: 0 0 var(--space-60);
-	}
-
-	.units-grid {
-		list-style: none;
-		padding: 0;
-		max-width: 50rem;
-		margin: 0 auto;
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
-		gap: var(--space-60);
-	}
-
-	.unit-card {
-		background: var(--dark-15);
-		border: 1px solid var(--dark-30);
-		border-radius: 0.5rem;
-		padding: var(--space-64);
-		text-align: center;
-		transition: border-color 0.3s ease, box-shadow 0.3s ease;
-
-		&:hover {
-			border-color: var(--tomato);
-			box-shadow: 0 0 1rem rgba(255, 77, 77, 0.15);
-		}
-	}
-
-	.unit-name {
-		font-family: 'Cinzel', serif;
-		color: var(--yellow-70);
-		font-size: 1rem;
-		margin: 0 0 var(--space-56);
-	}
-
-	.unit-god {
-		color: var(--yellow-60);
-		font-size: 0.85rem;
-		font-weight: bold;
-		margin: 0 0 var(--space-56);
-	}
-
-	.unit-points {
-		color: var(--grey-60);
-		font-size: 0.9rem;
-		margin: 0;
-	}
-
-	.back-link {
-		display: inline-block;
-		color: var(--link-color);
-		text-decoration: underline;
-		text-decoration-style: dotted;
-		text-underline-offset: 0.2em;
-		transition: color 0.2s ease;
-
-		&:hover {
-			color: var(--tomato-light);
-		}
-	}
-
-	@media (max-width: 47.9375rem) {
-		.page-title {
-			font-size: 2rem;
-		}
-
-		.units-grid {
-			grid-template-columns: 1fr;
-		}
+	&:hover {
+		color: var(--tomato-light);
 	}
 }
 </style>

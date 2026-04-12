@@ -1,0 +1,169 @@
+---
+import xenosFactions from '../../data/xenos/factions.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const aeldari = xenosFactions.filter(f => f.factionsId === 31);
+const drukhari = xenosFactions.filter(f => f.slug === 'drukhari');
+const orks = xenosFactions.filter(f => f.factionsId === 28);
+const tyranids = xenosFactions.filter(f => f.factionsId === 30);
+const necrons = xenosFactions.filter(f => f.factionsId === 29);
+const tau = xenosFactions.filter(f => f.factionsId === 27);
+const gsc = xenosFactions.filter(f => f.factionsId === 32);
+const votann = xenosFactions.filter(f => f.factionsId === 33);
+---
+
+<BaseLayout title="WH40K — Xenos">
+	<h1 class="page-title">The Xenos Threats</h1>
+	<p class="page-subtitle">
+		The alien races that dwell beyond the borders of the Imperium.
+		Some seek conquest, others survival, and a few — the utter
+		destruction of all human life.
+	</p>
+
+	<h2 class="section-title">1. Aeldari — The Dying Race</h2>
+	<ul class="items">
+		{aeldari.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+		{drukhari.map(f => (
+			<li class="item">
+				<a href={`/xenos/drukhari`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">2. Orks — The Green Tide</h2>
+	<ul class="items">
+		{orks.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">3. Tyranids — The Great Devourer</h2>
+	<ul class="items">
+		{tyranids.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">4. Necrons — The Undying</h2>
+	<ul class="items">
+		{necrons.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">5. T'au Empire — The Greater Good</h2>
+	<ul class="items">
+		{tau.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">6. Genestealer Cults — The Hidden Threat</h2>
+	<ul class="items">
+		{gsc.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+
+	<h2 class="section-title">7. Leagues of Votann — The Kin</h2>
+	<ul class="items">
+		{votann.map(f => (
+			<li class="item">
+				<a href={`/xenos/${f.slug}`}>
+					<h3>{f.name}</h3>
+					<p>{f.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
+</BaseLayout>
+
+
+<style>
+.page-title {
+	font-size: var(--space-48);
+	text-align: center;
+	margin-bottom: var(--space-60);
+}
+
+.page-subtitle {
+	color: var(--grey-70);
+	text-align: center;
+	font-size: var(--space-18);
+	line-height: 1.6;
+	margin: 0 auto var(--space-48);
+}
+
+.section-title {
+	font-size: var(--space-24);
+	text-align: center;
+	margin: var(--space-48) 0 var(--space-24);
+}
+
+.items .item {
+	background: var(--dark-15);
+	border: 1px solid var(--dark-30);
+	border-radius: var(--space-8);
+	text-align: center;
+	padding: var(--space-24);
+	transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+	&:hover {
+		border-color: var(--lettuce);
+		box-shadow: 0 0 var(--space-16) rgba(107, 203, 119, 0.15);
+	}
+}
+
+.items .item a {
+	text-decoration: none;
+	color: inherit;
+}
+
+.items .item h3 {
+	color: var(--lettuce);
+	font-size: var(--space-16);
+	margin: 0 0 var(--space-8);
+}
+
+.items .item p {
+	color: var(--grey-70);
+	font-size: var(--space-13);
+	margin: 0;
+	line-height: 1.5;
+}
+</style>

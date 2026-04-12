@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TTSControls from '../../../components/TTSControls.astro';
+import data from '../../../data/xenos/orks.json';
+
+const faction = data[0]!;
+---
+
+<BaseLayout title="WH40K — Orks">
+	<h1 class="page-title">{faction.name}</h1>
+	<p class="page-subtitle" data-tts>{faction.description}</p>
+	<TTSControls />
+	<a href="/xenos" class="back-link">← Back to Xenos</a>
+</BaseLayout>
+
+
+<style>
+.page-title {
+	font-size: var(--space-48);
+	text-align: center;
+	margin-bottom: var(--space-60);
+}
+
+.page-subtitle {
+	color: var(--grey-70);
+	text-align: center;
+	font-size: var(--space-18);
+	line-height: 1.6;
+	margin: 0 auto var(--space-48);
+}
+
+.back-link {
+	display: inline-block;
+	color: var(--link-color);
+	text-decoration: underline;
+	text-decoration-style: dotted;
+	text-underline-offset: 0.2em;
+	transition: color 0.2s ease;
+
+	&:hover {
+		color: var(--lettuce-light);
+	}
+}
+</style>

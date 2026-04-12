@@ -31,95 +31,354 @@ const lostPrimarchs = primarchs.filter(p => p.factionsId === null);
 const deadPrimarchs = [9, 10, 8, 16];
 const loyalAstartes = astartes.filter(a => imperiumIds.includes(a.factionsId));
 const traitorAstartes = astartes.filter(a => chaosIds.includes(a.factionsId));
+
+const sectionIcons: Record<string, string> = {
+	'supreme-authority': 'high-lords-of-terra.svg',
+	'superhumans': 'adeptus-astartes.svg',
+	'fallen': 'sisters-of-battle.svg',
+	'lost': 'sisters-of-silence.svg',
+	'traitors': 'emperor.svg',
+	'state': 'adeptus-terra.svg',
+	'military': 'astra-militarum.svg',
+	'technology': 'adeptus-mechanicus.svg',
+	'lower': 'planetary-governors.svg',
+	'fleet': 'imperial-navy.svg',
+};
 ---
 
 <BaseLayout title="WH40K — Imperium">
-		<h1>The Imperium of Man</h1>
+	<h1 class="page-title">The Imperium of Man</h1>
 
-		<h2>1. Supreme Authority</h2>
-		<ul>
-			{emperor.map(e => <li><a href="/imperium/emperor"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{highLords.map(e => (
-				e.link
-					? <li><a href={e.link}><strong>{e.name}</strong></a> — {e.description}</li>
-					: <li><strong>{e.name}</strong> — {e.description}</li>
-			))}
-		</ul>
+	<h2 class="section-title">1. Supreme Authority</h2>
+	<ul class="items">
+		{emperor.map(e => (
+			<li class="item">
+				<a href="/imperium/emperor">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{highLords.map(e => (
+			<li class="item">
+				<a href={e.link}>
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>2. Superhumans & Defenders</h2>
-		<ul>
-			{loyalPrimarchs.filter(p => !deadPrimarchs.includes(p.id)).map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion}</li>)}
-			{adeptusCustodes.map(e => <li><a href="/imperium/adeptus-custodes"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{loyalAstartes.map(e => <li><a href="/imperium/astartes"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{sistersOfSilence.map(e => <li><a href="/imperium/sisters-of-silence"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">2. Superhumans & Defenders</h2>
+	<ul class="items">
+		{loyalPrimarchs.filter(p => !deadPrimarchs.includes(p.id)).map(e => (
+			<li class="item">
+				<a href={`/primarchs/${e.slug}`}>
+					<h3>{e.number}. {e.name}</h3>
+					<p>{e.legion}</p>
+				</a>
+			</li>
+		))}
+		{adeptusCustodes.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adeptus-custodes.svg" alt="Custodes" />
+				<a href="/imperium/adeptus-custodes">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{loyalAstartes.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adeptus-astartes.svg" alt="Astartes" />
+				<a href="/imperium/astartes">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{sistersOfSilence.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/sisters-of-silence.svg" alt="Sisters" />
+				<a href="/imperium/sisters-of-silence">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>2a. Fallen Primarchs (Deceased)</h2>
-		<ul>
-			{primarchs.filter(p => deadPrimarchs.includes(p.id)).map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion} — <em>Deceased</em></li>)}
-		</ul>
+	<h2 class="section-title">2a. Fallen Primarchs (Deceased)</h2>
+	<ul class="items">
+		{primarchs.filter(p => deadPrimarchs.includes(p.id)).map(e => (
+			<li class="item">
+				<a href={`/primarchs/${e.slug}`}>
+					<h3>{e.number}. {e.name}</h3>
+					<p>{e.legion} — Deceased</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>2b. Lost Primarchs (Expunged)</h2>
-		<ul>
-			{lostPrimarchs.map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion}</li>)}
-		</ul>
+	<h2 class="section-title">2b. Lost Primarchs (Expunged)</h2>
+	<ul class="items">
+		{lostPrimarchs.map(e => (
+			<li class="item">
+				<a href={`/primarchs/${e.slug}`}>
+					<h3>{e.number}. {e.name}</h3>
+					<p>{e.legion}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>2c. Traitor Primarchs & Legions (Chaos)</h2>
-		<ul>
-			{traitorPrimarchs.map(e => <li><a href={`/primarchs/${e.slug}`}><strong>{e.number}. {e.name}</strong></a> — {e.legion}</li>)}
-		</ul>
-		<ul>
-			{traitorAstartes.map(e => <li><a href="/imperium/astartes"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">2c. Traitor Primarchs & Legions (Chaos)</h2>
+	<ul class="items">
+		{traitorPrimarchs.map(e => (
+			<li class="item traitor">
+				<a href={`/primarchs/${e.slug}`}>
+					<h3>{e.number}. {e.name}</h3>
+					<p>{e.legion}</p>
+				</a>
+			</li>
+		))}
+		{traitorAstartes.map(e => (
+			<li class="item traitor">
+				<a href="/imperium/astartes">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>3. State Apparatus & Psykers</h2>
-		<ul>
-			{adeptusTerra.map(e => <li><a href="/imperium/adeptus-terra"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{planetaryGovernors.map(e => <li><a href="/imperium/planetary-governors"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{astraTelepathica.map(e => <li><a href="/imperium/astra-telepathica"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{navisNobilite.map(e => <li><a href="/imperium/navis-nobilite"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">3. State Apparatus & Psykers</h2>
+	<ul class="items">
+		{adeptusTerra.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adeptus-terra.svg" alt="Adeptus Terra" />
+				<a href="/imperium/adeptus-terra">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{planetaryGovernors.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/planetary-governors.svg" alt="Governors" />
+				<a href="/imperium/planetary-governors">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{astraTelepathica.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/astra-telepathica.svg" alt="Telepathica" />
+				<a href="/imperium/astra-telepathica">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{navisNobilite.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/navis-nobilite.svg" alt="Navis" />
+				<a href="/imperium/navis-nobilite">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>4. Military & Faith</h2>
-		<ul>
-			{inquisition.map(e => <li><a href="/imperium/inquisition"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{adeptusMinistorum.map(e => <li><a href="/imperium/adeptus-ministorum"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{adeptaSororitas.map(e => <li><a href="/imperium/adepta-sororitas"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{astraMilitarum.map(e => <li><a href="/imperium/astra-militarum"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{officioAssassinorum.map(e => <li><a href="/imperium/officio-assassinorum"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">4. Military & Faith</h2>
+	<ul class="items">
+		{inquisition.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/inquisition.svg" alt="Inquisition" />
+				<a href="/imperium/inquisition">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{adeptusMinistorum.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adeptus-ministorum.svg" alt="Ministorum" />
+				<a href="/imperium/adeptus-ministorum">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{adeptaSororitas.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adepta-sororitas.svg" alt="Sororitas" />
+				<a href="/imperium/adepta-sororitas">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{astraMilitarum.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/astra-militarum.svg" alt="Militarum" />
+				<a href="/imperium/astra-militarum">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{officioAssassinorum.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/officio-assassinorum.svg" alt="Assassinorum" />
+				<a href="/imperium/officio-assassinorum">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>5. Technology & Production</h2>
-		<ul>
-			{adeptusMechanicus.map(e => <li><a href="/imperium/adeptus-mechanicus"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{collegiaTitanica.map(e => <li><a href="/imperium/collegia-titanica"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">5. Technology & Production</h2>
+	<ul class="items">
+		{adeptusMechanicus.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/adeptus-mechanicus.svg" alt="Mechanicus" />
+				<a href="/imperium/adeptus-mechanicus">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{collegiaTitanica.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/collegia-titanica.svg" alt="Titanica" />
+				<a href="/imperium/collegia-titanica">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>6. Lower Classes & Resources</h2>
-		<ul>
-			{theMasses.map(e => <li><a href="/imperium/the-masses"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{servitors.map(e => <li><a href="/imperium/servitors"><strong>{e.name}</strong></a> — {e.description}</li>)}
-			{scribes.map(e => <li><a href="/imperium/scribes"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">6. Lower Classes & Resources</h2>
+	<ul class="items">
+		{theMasses.map(e => (
+			<li class="item">
+				<a href="/imperium/the-masses">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{servitors.map(e => (
+			<li class="item">
+				<a href="/imperium/servitors">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+		{scribes.map(e => (
+			<li class="item">
+				<a href="/imperium/scribes">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 
-		<h2>7. The Fleet</h2>
-		<ul>
-			{imperialNavy.map(e => <li><a href="/imperium/imperial-navy"><strong>{e.name}</strong></a> — {e.description}</li>)}
-		</ul>
+	<h2 class="section-title">7. The Fleet</h2>
+	<ul class="items">
+		{imperialNavy.map(e => (
+			<li class="item">
+				<img class="card-icon" src="/icons/imperial-navy.svg" alt="Navy" />
+				<a href="/imperium/imperial-navy">
+					<h3>{e.name}</h3>
+					<p>{e.description}</p>
+				</a>
+			</li>
+		))}
+	</ul>
 </BaseLayout>
 
 
 <style>
-	a {
-		color: var(--link-color);
-		text-decoration: underline;
-		text-decoration-style: dotted;
-		text-underline-offset: 0.2em;
-		transition: color 0.2s ease, text-decoration-color 0.2s ease;
+.page-title {
+	font-size: var(--space-48);
+	text-align: center;
+	margin-bottom: var(--space-60);
+}
 
+.section-title {
+	text-align: center;
+	margin: var(--space-48) 0 var(--space-24);
+}
+
+.items .item {
+	background: var(--dark-15);
+	border: 1px solid var(--dark-30);
+	border-radius: var(--space-8);
+	padding: var(--space-24);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+	&:hover {
+		border-color: var(--yellow-60);
+		box-shadow: 0 0 var(--space-16) rgba(255, 214, 51, 0.15);
+	}
+
+	&.traitor {
+		border-color: var(--dark-35);
 		&:hover {
-			color: var(--yellow-55);
-			text-decoration-style: solid;
+			border-color: var(--tomato);
+			box-shadow: 0 0 var(--space-16) rgba(255, 77, 77, 0.15);
 		}
 	}
+}
+
+.items .item a {
+	text-decoration: none;
+	color: inherit;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-8);
+	padding: var(--space-16);
+	width: 100%;
+	height: 100%;
+}
+
+.card-icon {
+	width: 3rem;
+	height: 3rem;
+	opacity: 0.85;
+	margin-bottom: var(--space-8);
+	flex-shrink: 0;
+}
+
+.items .item h3 {
+	font-family: 'Cinzel Decorative', serif;
+	color: var(--yellow-60);
+	font-size: var(--space-16);
+	margin: 0;
+}
+
+.items .item p {
+	color: var(--grey-70);
+	font-size: var(--space-13);
+	margin: 0;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.items .item.traitor h3 {
+	color: var(--tomato);
+}
 </style>
