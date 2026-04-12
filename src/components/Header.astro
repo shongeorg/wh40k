@@ -1,3 +1,12 @@
+---
+const path = Astro.url.pathname;
+const isActive = (slug: string) => {
+	if (slug === '/' && path === '/') return true;
+	if (slug !== '/' && path.startsWith(slug)) return true;
+	return false;
+};
+---
+
 <header>
 	<nav class="container">
 		<a href="/" class="logo">WH40K</a>
@@ -7,11 +16,11 @@
 			<span></span>
 		</button>
 		<ul class="nav-links">
-			<li><a href="/">home</a></li>
-			<li><a href="/imperium">Imperium</a></li>
-			<li><a href="/chaos">Chaos</a></li>
-			<li><a href="/xenos">Xenos</a></li>
-			<li><a href="/primarchs">Primarchs</a></li>
+			<li><a href="/" class:list={[isActive('/') && 'active']}>home</a></li>
+			<li><a href="/imperium" class:list={[isActive('/imperium') && 'active']}>Imperium</a></li>
+			<li><a href="/chaos" class:list={[isActive('/chaos') && 'active']}>Chaos</a></li>
+			<li><a href="/xenos" class:list={[isActive('/xenos') && 'active']}>Xenos</a></li>
+			<li><a href="/primarchs" class:list={[isActive('/primarchs') && 'active']}>Primarchs</a></li>
 		</ul>
 	</nav>
 </header>
@@ -73,6 +82,10 @@ header{
 	text-decoration: none;
 	text-transform: uppercase;
 	font-weight: bold;
+	&.active {
+		color: var(--yellow-60);
+		border-bottom: 2px solid var(--yellow-60);
+	}
 }
 
 .burger {
