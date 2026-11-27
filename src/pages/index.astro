@@ -1,34 +1,129 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { articles } from '../data/lore';
+import type { LoreArticle } from '../data/lore/types';
 
 const factions = [
 	{ name: 'Imperium', slug: '/imperium', desc: 'The vast empire of humanity, ruled by the God-Emperor on the Golden Throne.', icon: 'adeptus-astartes.svg', cls: 'faction-imperium' },
 	{ name: 'Chaos', slug: '/chaos', desc: 'The dark forces of the Ruinous Powers — traitor legions, daemons, and the fallen.', icon: 'khorne.svg', cls: 'faction-chaos' },
 	{ name: 'Xenos', slug: '/xenos', desc: 'The alien threats beyond the Imperium — Orks, Necrons, Tyranids, and more.', icon: 'Xenos.svg', cls: 'faction-xenos' },
 ];
+
+const featuredSlugs = ['the-horus-heresy', 'the-siege-of-terra', 'ruinous-powers'];
+const featured = featuredSlugs
+	.map((slug) => articles.find((article) => article.slug === slug))
+	.filter((article): article is LoreArticle => Boolean(article));
+
+const totalWords = articles.reduce(
+	(total, article) =>
+		total +
+		article.sections.reduce(
+			(sum, section) =>
+				sum +
+				section.paragraphs.join(' ').split(/\s+/).length +
+				(section.list?.join(' ').split(/\s+/).length ?? 0),
+			0
+		),
+	0
+);
 ---
 
-<BaseLayout title="WH40K" description="Warhammer 40,000 — the grim darkness of the far future. Explore the Imperium, Chaos, and Xenos factions.">
-
-	
+<BaseLayout title="WH40K" description="Warhammer 40,000 — the grim darkness of the far future. Explore the Imperium, Chaos, Xenos, Primarchs and long-form lore.">
+	<header class="hero">
+		<p class="eyebrow">Unofficial fan archive &middot; M41</p>
 		<h1>Warhammer 40,000</h1>
 		<h2>In the grim darkness of the far future, there is only war.</h2>
+		<p class="lead">
+			Ten thousand years of worship, war and forgotten history. Start with a faction, meet the
+			Primarchs, or lose an evening in the lore library — over {totalWords.toLocaleString('en-GB')} words
+			of original, fan-written chronicles.
+		</p>
+	</header>
+
+	<section aria-labelledby="factions-title">
+		<h2 id="factions-title">Choose a path</h2>
 		<ul class="items">
 			{factions.map(f => (
 				<li class={`item ${f.cls}`}>
 					<a href={f.slug}>
-						<img class="card-icon" src={`/icons/${f.icon}`} alt={f.name} />
+						<img class="card-icon" src={`/icons/${f.icon}`} alt="" aria-hidden="true" width="32" height="32" loading="lazy" />
 						<h3>{f.name}</h3>
 						<p>{f.desc}</p>
 					</a>
 				</li>
 			))}
+			<li class="item faction-lore">
+				<a href="/lore">
+					<img class="card-icon" src="/icons/emperor.svg" alt="" aria-hidden="true" width="32" height="32" loading="lazy" />
+					<h3>Lore library</h3>
+					<p>Long-form histories of the Heresy, the Imperium, Chaos and the wars between them.</p>
+				</a>
+			</li>
 		</ul>
-	
+	</section>
+
+	<section class="featured" aria-labelledby="featured-title">
+		<div class="section-heading">
+			<h2 id="featured-title">Featured chronicles</h2>
+			<a href="/lore">Browse all {articles.length} articles &rarr;</a>
+		</div>
+		<ul class="featured-grid">
+			{featured.map((article) => (
+				<li>
+					<a href={`/lore/${article.slug}`}>
+						<span class="category">{article.category} &middot; {article.readingTime}</span>
+						<h3>{article.title}</h3>
+						<p>{article.dek}</p>
+					</a>
+				</li>
+			))}
+		</ul>
+	</section>
 </BaseLayout>
 
-
 <style>
+.hero {
+	margin-block-end: var(--space-80);
+}
+
+.eyebrow {
+	margin-block-end: var(--space-12);
+	color: var(--grey-60);
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+}
+
+.hero h1 {
+	margin-block-end: var(--space-12);
+	font-size: clamp(2.5rem, 6vw, var(--space-80));
+}
+
+.hero h2 {
+	margin: 0;
+	font-family: Georgia, serif;
+	font-size: clamp(1.15rem, 2.5vw, var(--space-32));
+	font-weight: 400;
+	color: var(--yellow-70);
+	text-transform: none;
+}
+
+.lead {
+	max-inline-size: 70ch;
+	margin-block-start: var(--space-24);
+	font-size: var(--space-18);
+	color: var(--grey-90);
+}
+
+.items {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+	gap: var(--space-24);
+	margin: var(--space-24) 0 0;
+	padding: 0;
+	list-style: none;
+}
+
 .items .item {
 	background: var(--dark-15);
 	border: 1px solid var(--dark-30);
@@ -86,5 +181,71 @@ const factions = [
 
 .faction-xenos h3 {
 	color: var(--lettuce);
+}
+
+.faction-lore h3 {
+	color: var(--grey-90);
+}
+
+.featured {
+	margin-block-start: var(--space-80);
+}
+
+.section-heading {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-12);
+	border-block-end: 1px solid var(--dark-30);
+	padding-block-end: var(--space-12);
+
+	a {
+		color: var(--yellow-60);
+		font-weight: 700;
+	}
+}
+
+.featured-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+	gap: var(--space-24);
+	margin: var(--space-24) 0 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: var(--space-8);
+		padding: var(--space-24);
+	}
+
+	a {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-8);
+
+		&:hover h3 {
+			color: var(--yellow-60);
+		}
+	}
+
+	h3 {
+		margin: 0;
+		font-size: var(--space-20);
+	}
+
+	p {
+		margin: 0;
+		color: var(--grey-70);
+	}
+
+	.category {
+		color: var(--grey-60);
+		font-size: 0.75rem;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+	}
 }
 </style>

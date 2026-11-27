@@ -1,6 +1,7 @@
 # WH40K — Warhammer 40,000 Wiki
 
-A static wiki site built with **Astro 6.x** covering the Imperium, Chaos, and Xenos factions of the Warhammer 40,000 universe.
+An unofficial, fan-written static wiki about the Imperium, Chaos, Xenos and the Primarchs of the
+Warhammer 40,000 universe. Built with **Astro 6** and deployed to Vercel.
 
 **Live:** [https://wh40k-tau.vercel.app](https://wh40k-tau.vercel.app)
 
@@ -8,81 +9,86 @@ A static wiki site built with **Astro 6.x** covering the Imperium, Chaos, and Xe
 
 ## Tech Stack
 
-- **Astro** v6.1.4 — static site generator
-- **TypeScript** (strict mode)
-- **Bun** — package manager
+- **Astro 6** with static output and `astro:assets` image optimisation
+- **TypeScript** (strict mode) for typed lore content
+- **Bun** — package manager and script runner
+- **Playwright** — end-to-end checks against the local preview build
 - **Vercel** — hosting
-- **Playwright** — e2e testing (SEO, accessibility, performance, screenshots)
 
 ---
 
 ## Project Structure
 
 ```
-/
-├── src/
-│   ├── pages/           # Astro pages (file-based routing)
-│   │   ├── imperium/    # Imperium faction pages
-│   │   ├── chaos/       # Chaos faction pages
-│   │   ├── xenos/       # Xenos faction pages
-│   │   └── primarchs/   # Primarch detail pages
-│   ├── layouts/         # BaseLayout.astro (SEO meta, OG, canonical)
-│   ├── components/      # Header.astro, Footer.astro, TTSControls.astro
-│   ├── data/            # JSON faction/unit data
-│   └── styles/          # global.css (CSS variables, grid, typography)
-├── public/              # Static assets (favicon, icons)
-├── tests-full/          # Playwright e2e tests
-│   ├── seo.spec.ts
-│   ├── accessibility.spec.ts
-│   ├── lighthouse.spec.ts
-│   ├── performance.spec.ts
-│   └── screenshots.spec.ts
-├── astro.config.mjs
-├── playwright.config.ts
-└── package.json
+src/
+├── pages/
+│   ├── index.astro             # Faction landing page
+│   ├── imperium/, chaos/, xenos/
+│   ├── primarchs/              # 20 Primarch dossiers with optimised heroes
+│   ├── lore/                   # Long-form lore library (index + [slug])
+│   └── sitemap.xml.ts          # Generated sitemap
+├── layouts/BaseLayout.astro    # Absolute canonical URLs, OG/Twitter meta, skip link
+├── components/
+│   ├── Header.astro            # Responsive nav + accessible modal drawer
+│   ├── Footer.astro
+│   └── TTSControls.astro       # Optional speech synthesis for summaries
+├── data/
+│   ├── lore/                   # Typed long-form articles (10k+ words total)
+│   ├── imperium/, chaos/, xenos/, units/
+│   └── factions/
+└── styles/global.css           # Design tokens, typography, prose styles
+public/                         # Favicon, icons, robots.txt, llms.txt, OG image
+tests/                          # Playwright specs (SEO + site behaviour)
 ```
 
 ---
 
-## Getting Started
+## Commands
 
 | Command | Description |
 |---------|-------------|
 | `bun install` | Install dependencies |
-| `bun run dev` | Start dev server at `localhost:4321` |
-| `bun run build` | Build production site to `./dist/` |
-| `bun run preview` | Preview build locally |
-| `bun run deploy` | Deploy to Vercel (production) |
-| `npx playwright test tests-full/` | Run all e2e tests |
+| `bun run dev` | Start the dev server at `http://localhost:4321` |
+| `bun run build` | Build the static site to `./dist/` |
+| `bun run preview` | Preview the production build locally |
+| `bun test` / `bunx playwright test` | Run Playwright against the preview build |
+| `BASE_URL=https://wh40k-tau.vercel.app bunx playwright test` | Run against the deployed site |
+| `bun run deploy` | Deploy to Vercel (`vc deploy --prod`) |
 
 ---
 
 ## Features
 
-- **60 static pages** — Imperium (20), Chaos (7), Xenos (8), Primarchs (20+5)
-- **SEO** — meta description, Open Graph, Twitter Card, canonical URLs on every page
-- **Responsive** — mobile-first grid with custom CSS variables (`--space-XX`)
-- **Accessibility** — semantic HTML, ARIA attributes, keyboard navigation, focus management
-- **Burger menu** — tablet/mobile navigation with slide-out panel
-- **TTS Controls** — text-to-speech integration on content pages
-- **Favicon** — custom SVG Imperial Skull
+- **69 static pages** — faction indexes, 20 Primarchs, 8 long-form lore articles
+- **~12,800 words of original lore** — the Heresy, the Siege of Terra, Imperium daily life, Chaos,
+  the Primarchs, xenos civilisations and the Long War
+- **SEO** — absolute canonical/og URLs, Open Graph image, generated sitemap, `robots.txt`, `llms.txt`
+- **Performance** — WebP hero images with `srcset`, explicit `fetchpriority`, stable font fallbacks
+- **Accessibility** — skip link, `aria-current`, focus-visible styles, native `<dialog>` drawer with
+  Escape/backdrop dismissal and focus restoration, reduced-motion support
+- **TTS** — optional speech synthesis for article summaries
 
 ---
 
 ## Testing
 
-Playwright tests target the production URL (`https://wh40k-tau.vercel.app`):
+Playwright runs against the locally built site by default (`bunx playwright test`); set `BASE_URL`
+to target another deployment. Coverage:
 
-- **SEO** (14 tests) — title, description, OG tags, canonical, lang, favicon, internal links
-- **Accessibility** (15 tests) — alt text, link names, headings, keyboard navigation, ARIA
-- **Lighthouse** (5 tests) — mobile/desktop performance, Core Web Vitals, comparison report
-- **Performance** (15 tests) — TTFB, compression, caching, protocol, cookies
-- **Screenshots** (14 tests) — desktop/tablet/mobile, visual regression, device emulation
+- `tests/seo.spec.ts` — titles, descriptions, Open Graph tags, canonical links on all core pages
+- `tests/site.spec.ts` — canonical/social URLs, hero image priority, mobile drawer, lore library,
+  sitemap and robots
 
 ---
 
 ## Deployment
 
-Deployed to **Vercel** via `bun run deploy` (`vc deploy --prod`).
+Build output is a fully static site in `./dist/`. Deploy with `bun run deploy` or push to the
+connected Vercel project.
 
-Build output goes to `./dist/` — fully static, no server-side rendering.
+---
+
+## Legal
+
+This is an unofficial fan project. Warhammer 40,000 and all associated marks are trademarks of
+Games Workshop. No official affiliation is implied.

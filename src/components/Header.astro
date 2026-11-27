@@ -1,163 +1,383 @@
 ---
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isActive = (slug: string) => {
-	if (slug === '/' && path === '/') return true;
-	if (slug !== '/' && path.startsWith(slug)) return true;
-	return false;
+	if (slug === '/') return path === '/';
+	return path === slug || path.startsWith(`${slug}/`);
 };
+
+const links = [
+	{ href: '/', label: 'Home' },
+	{ href: '/imperium', label: 'Imperium' },
+	{ href: '/chaos', label: 'Chaos' },
+	{ href: '/xenos', label: 'Xenos' },
+	{ href: '/primarchs', label: 'Primarchs' },
+	{ href: '/lore', label: 'Lore' },
+];
 ---
 
 <header>
-	<nav class="container">
+	<nav class="container" aria-label="Primary">
 		<a href="/" class="logo">WH40K</a>
-		<button class="burger" aria-label="Menu" aria-expanded="false">
+
+		<button
+			class="burger"
+			type="button"
+			aria-label="Menu"
+			aria-expanded="false"
+			aria-controls="site-drawer"
+		>
 			<span></span>
 			<span></span>
 			<span></span>
 		</button>
+
 		<ul class="nav-links">
-			<li><a href="/" class:list={[isActive('/') && 'active']}>home</a></li>
-			<li><a href="/imperium" class:list={[isActive('/imperium') && 'active']}>Imperium</a></li>
-			<li><a href="/chaos" class:list={[isActive('/chaos') && 'active']}>Chaos</a></li>
-			<li><a href="/xenos" class:list={[isActive('/xenos') && 'active']}>Xenos</a></li>
-			<li><a href="/primarchs" class:list={[isActive('/primarchs') && 'active']}>Primarchs</a></li>
+			{links.map((link) => (
+				<li>
+					<a
+						href={link.href}
+						aria-current={isActive(link.href) ? 'page' : undefined}
+					>{link.label}</a>
+				</li>
+			))}
 		</ul>
 	</nav>
 </header>
 
-<script is:inline>
-	document.addEventListener('DOMContentLoaded', () => {
-		document.querySelector('.burger')?.addEventListener('click', function() {
-			const expanded = this.getAttribute('aria-expanded') === 'true';
-			this.setAttribute('aria-expanded', String(!expanded));
-			document.querySelector('.nav-links')?.classList.toggle('open');
-		});
-		document.querySelectorAll('.nav-links a').forEach(link => {
-			link.addEventListener('click', () => {
-				document.querySelector('.nav-links')?.classList.remove('open');
-				document.querySelector('.burger')?.setAttribute('aria-expanded', 'false');
+<dialog class="Drawer" id="site-drawer" aria-label="Site navigation">
+	<div class="Drawer-scroller">
+		<nav class="Drawer-sheet" aria-label="Mobile">
+			<div class="Drawer-heading">
+				<a href="/" class="logo">WH40K</a>
+				<button class="Drawer-close" type="button" aria-label="Close menu" autofocus>
+					<span aria-hidden="true">&times;</span>
+				</button>
+			</div>
+			<ul class="Drawer-links">
+				{links.map((link) => (
+					<li>
+						<a
+							href={link.href}
+							aria-current={isActive(link.href) ? 'page' : undefined}
+						>{link.label}</a>
+					</li>
+				))}
+			</ul>
+		</nav>
+	</div>
+</dialog>
+
+<script>
+	const drawer = document.getElementById('site-drawer') as HTMLDialogElement | null;
+	const openBtn = document.querySelector<HTMLButtonElement>('.burger');
+	const closeBtn = document.querySelector<HTMLButtonElement>('.Drawer-close');
+
+	if (drawer && openBtn && closeBtn) {
+		const scroller = drawer.querySelector<HTMLElement>('.Drawer-scroller')!;
+		const sheet = drawer.querySelector<HTMLElement>('.Drawer-sheet')!;
+		const supportsModal = typeof drawer.showModal === 'function';
+		const supportsTimeline = CSS.supports('animation-timeline: scroll()');
+		const supportsInitialTarget = CSS.supports('scroll-initial-target', 'nearest');
+
+		const setExpanded = (open: boolean) => openBtn.setAttribute('aria-expanded', String(open));
+
+		async function openDrawer() {
+			if (supportsModal) drawer!.showModal();
+			else drawer!.setAttribute('open', '');
+			setExpanded(true);
+
+			if (!supportsInitialTarget) {
+				// Jump to the closed stop so the sheet can slide in from off-screen.
+				scroller.scrollTo({ left: scroller.offsetWidth, behavior: 'instant' });
+				await new Promise((resolve) =>
+					requestAnimationFrame(() => requestAnimationFrame(resolve))
+				);
+			}
+
+			scroller.scrollTo({ left: 0, behavior: 'auto' });
+		}
+
+		function closeDrawer() {
+			// Do not call close() here: the slide-out needs to stay in the top layer.
+			scroller.scrollTo({ left: scroller.offsetWidth, behavior: 'auto' });
+			if (!supportsModal) {
+				drawer!.removeAttribute('open');
+				setExpanded(false);
+			}
+		}
+
+		function finishClose() {
+			if (supportsModal && drawer!.open) drawer!.close();
+			setExpanded(false);
+		}
+
+		if (!supportsTimeline) {
+			scroller.addEventListener('scroll', () => {
+				const ratio = 1 - scroller.scrollLeft / sheet.offsetWidth;
+				drawer!.style.setProperty('--drawer-backdrop', String(Math.max(0, ratio)));
 			});
+		}
+
+		// The sheet's visibility is the single source of truth for drawer state.
+		const visibleThreshold = 1 / window.innerWidth;
+		const observer = new IntersectionObserver(
+			(entries) => {
+				const entry = entries.at(-1);
+				if (!entry || !drawer!.open) return;
+				if (entry.intersectionRatio < visibleThreshold) finishClose();
+			},
+			{ root: drawer, threshold: [visibleThreshold, 1] }
+		);
+		observer.observe(sheet);
+
+		openBtn.addEventListener('click', openDrawer);
+		closeBtn.addEventListener('click', closeDrawer);
+
+		drawer.addEventListener('click', (event) => {
+			if (!sheet.contains(event.target as Node)) closeDrawer();
 		});
-	});
+
+		drawer.addEventListener('cancel', (event) => {
+			if (event.cancelable) {
+				event.preventDefault();
+				closeDrawer();
+			}
+		});
+
+		drawer.addEventListener('close', () => {
+			setExpanded(false);
+			scroller.scrollTo({ left: scroller.offsetWidth, behavior: 'instant' });
+		});
+
+		drawer.querySelectorAll<HTMLAnchorElement>('.Drawer-links a').forEach((link) => {
+			link.addEventListener('click', closeDrawer);
+		});
+
+		window.addEventListener('resize', () => {
+			if (!drawer.open) setExpanded(false);
+		});
+	}
 </script>
 
-
 <style>
-header{
-	margin-bottom: var(--space-60);
-	padding: var(--space-20) 0;
-	background-color: var(--dark-10);
-	box-shadow: 0 2px 4px var(--card-shadow);
-	position: sticky;
-	top: 0;
-	z-index: 1000;
-	nav{
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
+	header {
+		margin-bottom: var(--space-60);
+		padding: var(--space-20) 0;
+		background-color: var(--dark-10);
+		box-shadow: 0 2px 4px var(--card-shadow);
+		position: sticky;
+		inset-block-start: 0;
+		z-index: 1000;
+
+		nav {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
 	}
-}
 
-.logo {
-	font-size: var(--space-24);
-	font-family: 'Cinzel Decorative', cursive;
-	color: var(--link-color);
-	text-decoration: none;
-	font-weight: bold;
-}
-
-.nav-links {
-	display: flex;
-	margin: 0;
-	padding: 0;
-	list-style: none;
-}
-
-.nav-links li {
-	margin-left: var(--space-16);
-}
-
-.nav-links a {
-	color: var(--link-color);
-	text-decoration: none;
-	text-transform: uppercase;
-	font-weight: bold;
-	&.active {
-		color: var(--yellow-60);
-		border-bottom: 2px solid var(--yellow-60);
+	.logo {
+		font-size: var(--space-24);
+		font-family: 'Cinzel Decorative', cursive;
+		color: var(--link-color);
+		text-decoration: none;
+		font-weight: bold;
 	}
-}
 
-.burger {
-	display: none;
-	flex-direction: column;
-	gap: var(--space-5);
-	background: none;
-	border: none;
-	cursor: pointer;
-	padding: var(--space-8);
-	z-index: 1001;
-}
-
-.burger span {
-	display: block;
-	width: var(--space-24);
-	height: 2px;
-	background: var(--yellow-60);
-	transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-.burger[aria-expanded="true"] span:nth-child(1) {
-	transform: translateY(calc(var(--space-5) + 2px)) rotate(45deg);
-}
-.burger[aria-expanded="true"] span:nth-child(2) {
-	opacity: 0;
-}
-.burger[aria-expanded="true"] span:nth-child(3) {
-	transform: translateY(calc(-1 * var(--space-5) - 2px)) rotate(-45deg);
-}
-
-@media (max-width: 64rem) {
-	.burger {
-		display: flex;
-	}
 	.nav-links {
-		position: fixed;
-		top: 0;
-		right: 0;
-		width: var(--space-120);
-		width: 50vw;
-		height: 100vh;
-		background: var(--dark-10);
-		flex-direction: column;
-		padding: var(--space-60) var(--space-24) var(--space-24);
-		gap: var(--space-16);
-		transform: translateX(100%);
-		transition: transform 0.3s ease;
-		@media (max-width: 90rem) {
-			width: 60vw;
+		display: flex;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.nav-links li {
+		margin-inline-start: var(--space-16);
+	}
+
+	.nav-links a {
+		color: var(--link-color);
+		text-decoration: none;
+		text-transform: uppercase;
+		font-weight: bold;
+
+		&:hover,
+		&:focus-visible {
+			color: var(--yellow-60);
 		}
-		@media (max-width: 47.9375rem) {
-			width: 80vw;
+
+		&[aria-current='page'] {
+			color: var(--yellow-60);
+			border-block-end: 2px solid var(--yellow-60);
 		}
 	}
-	.nav-links li {
-		margin-left: 0;
-		a{
+
+	.burger {
+		display: none;
+		flex-direction: column;
+		gap: var(--space-5);
+		background: none;
+		border: none;
+		cursor: pointer;
+		padding: var(--space-8);
+
+		span {
 			display: block;
-			width: 100%;
-			height: 100%;
-			padding: var(--space-12);
-			border-radius: var(--space-8);
-			transition: background-color 0.3s ease;
-			&:hover {
-				background-color: var(--dark-15);
-				color: var(--yellow-60);
+			width: var(--space-24);
+			height: 2px;
+			background: var(--yellow-60);
+			transition: transform 0.3s ease, opacity 0.3s ease;
+		}
+
+		&[aria-expanded='true'] span:nth-child(1) {
+			transform: translateY(calc(var(--space-5) + 2px)) rotate(45deg);
+		}
+		&[aria-expanded='true'] span:nth-child(2) {
+			opacity: 0;
+		}
+		&[aria-expanded='true'] span:nth-child(3) {
+			transform: translateY(calc(-1 * var(--space-5) - 2px)) rotate(-45deg);
+		}
+	}
+
+	.Drawer {
+		--drawer-width: min(20em, 80dvw, 100dvw - 24px);
+		--drawer-backdrop: 0;
+
+		inset: 0;
+		inline-size: auto;
+		block-size: auto;
+		max-inline-size: none;
+		max-block-size: none;
+		margin: 0;
+		padding: 0;
+		background: transparent;
+		border: 0;
+		overflow: visible;
+		color: var(--link-color);
+
+		&::backdrop {
+			background: #000;
+			opacity: calc(var(--drawer-backdrop) / 2);
+		}
+	}
+
+	.Drawer-scroller {
+		position: relative;
+		display: grid;
+		grid-template-columns: var(--drawer-width) 100%;
+		overflow-x: scroll;
+		overscroll-behavior: none;
+		scrollbar-width: none;
+		scroll-snap-type: x mandatory;
+
+		&::after {
+			content: '';
+			scroll-snap-align: end;
+			scroll-initial-target: nearest;
+		}
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.Drawer-scroller {
+			scroll-behavior: smooth;
+		}
+	}
+
+	@supports (animation-timeline: scroll()) {
+		.Drawer {
+			timeline-scope: --drawer-fade;
+			animation: fade-drawer-backdrop linear both;
+			animation-timeline: --drawer-fade;
+		}
+
+		.Drawer-scroller {
+			scroll-timeline: --drawer-fade x;
+		}
+
+		@property --drawer-backdrop {
+			syntax: '<number>';
+			inherits: true;
+			initial-value: 0;
+		}
+
+		@keyframes fade-drawer-backdrop {
+			0% {
+				--drawer-backdrop: 1;
+			}
+			100% {
+				--drawer-backdrop: 0;
 			}
 		}
 	}
-	.nav-links.open {
-		transform: translateX(0);
+
+	.Drawer-sheet {
+		display: grid;
+		grid-template-rows: auto 1fr;
+		gap: var(--space-24);
+		block-size: 100svh;
+		padding: var(--space-24);
+		background: var(--dark-10);
+		border-inline-end: 1px solid var(--dark-30);
+		overflow-y: auto;
+		scrollbar-width: none;
+		scroll-snap-align: start;
 	}
-}
+
+	.Drawer-heading {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	.Drawer-close {
+		background: none;
+		border: 1px solid var(--dark-30);
+		border-radius: var(--space-8);
+		color: var(--yellow-60);
+		cursor: pointer;
+		font-size: var(--space-32);
+		line-height: 1;
+		padding: var(--space-4) var(--space-12);
+	}
+
+	.Drawer-links {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-8);
+		list-style: none;
+		margin: 0;
+		padding: 0;
+
+		a {
+			display: block;
+			padding: var(--space-12);
+			border-radius: var(--space-8);
+			color: var(--link-color);
+			font-weight: 700;
+			text-decoration: none;
+			text-transform: uppercase;
+
+			&:hover,
+			&:focus-visible {
+				background: var(--dark-15);
+				color: var(--yellow-60);
+			}
+
+			&[aria-current='page'] {
+				color: var(--yellow-60);
+				box-shadow: inset 3px 0 0 var(--yellow-60);
+			}
+		}
+	}
+
+	@media (max-width: 64rem) {
+		.burger {
+			display: flex;
+		}
+
+		.nav-links {
+			display: none;
+		}
+	}
 </style>

@@ -1,0 +1,194 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TTSControls from '../../components/TTSControls.astro';
+import { articles } from '../../data/lore';
+import type { LoreArticle } from '../../data/lore/types';
+
+export function getStaticPaths() {
+	return articles.map((article) => ({
+		params: { slug: article.slug },
+		props: { article },
+	}));
+}
+
+interface Props {
+	article: LoreArticle;
+}
+
+const { article } = Astro.props;
+
+const sectionId = (heading: string) =>
+	heading
+		.toLowerCase()
+		.replace(/[^a-z0-9\s-]/g, '')
+		.trim()
+		.replace(/\s+/g, '-');
+
+const related = articles
+	.filter((other) => other.slug !== article.slug)
+	.sort((a, b) => Number(b.category === article.category) - Number(a.category === article.category))
+	.slice(0, 3);
+---
+
+<BaseLayout title={`${article.title} — WH40K Lore`} description={article.dek}>
+	<article class="prose lore-article">
+		<nav class="breadcrumbs" aria-label="Breadcrumb">
+			<a href="/lore">Lore library</a>
+			<span aria-hidden="true">/</span>
+			<span>{article.category}</span>
+		</nav>
+
+		<header class="article-header">
+			<img
+				class="article-icon"
+				src={`/icons/${article.heroIcon}`}
+				alt=""
+				width="48"
+				height="48"
+				aria-hidden="true"
+			/>
+			<p class="eyebrow">{article.era} &middot; {article.readingTime}</p>
+			<h1>{article.title}</h1>
+			<p class="dek" data-tts>{article.dek}</p>
+			<TTSControls />
+		</header>
+
+		<nav class="toc" aria-label="On this page">
+			<h2>On this page</h2>
+			<ol>
+				{article.sections.map((section) => (
+					<li><a href={`#${sectionId(section.heading)}`}>{section.heading}</a></li>
+				))}
+			</ol>
+		</nav>
+
+		{article.sections.map((section) => (
+			<section id={sectionId(section.heading)} aria-labelledby={`${sectionId(section.heading)}-title`}>
+				<h2 id={`${sectionId(section.heading)}-title`}>{section.heading}</h2>
+				{section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+				{section.list && (
+					<ul>
+						{section.list.map((item) => <li>{item}</li>)}
+					</ul>
+				)}
+				{section.quote && (
+					<blockquote>
+						<p>&ldquo;{section.quote.text}&rdquo;</p>
+						{section.quote.attribution && <footer>&mdash; {section.quote.attribution}</footer>}
+					</blockquote>
+				)}
+			</section>
+		))}
+
+		<footer class="article-footer">
+			<p>
+				This is an unofficial, fan-written chronicle. Warhammer 40,000 and all associated marks are
+				trademarks of Games Workshop.
+			</p>
+			<h2>Continue reading</h2>
+			<ul class="related">
+				{related.map((other) => (
+					<li><a href={`/lore/${other.slug}`}>{other.title} &rarr;</a></li>
+				))}
+			</ul>
+		</footer>
+	</article>
+</BaseLayout>
+
+<style>
+	.breadcrumbs {
+		display: flex;
+		gap: var(--space-8);
+		font-size: 0.8rem;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--grey-60);
+
+		a {
+			color: var(--yellow-60);
+		}
+	}
+
+	.article-header {
+		margin-block: var(--space-48) var(--space-60);
+	}
+
+	.article-icon {
+		display: block;
+		margin-block-end: var(--space-24);
+		opacity: 0.85;
+	}
+
+	.eyebrow {
+		margin: 0 0 var(--space-12);
+		color: var(--grey-60);
+		font-size: 0.8rem;
+		text-transform: uppercase;
+		letter-spacing: 0.1em;
+	}
+
+	.dek {
+		font-size: var(--space-20);
+		color: var(--grey-90);
+	}
+
+	.toc {
+		padding: var(--space-24);
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: var(--space-8);
+
+		h2 {
+			margin-block-start: 0;
+			font-size: var(--space-20);
+		}
+
+		ol {
+			columns: 2;
+			padding-inline-start: var(--space-24);
+			margin-block-end: 0;
+		}
+
+		a {
+			color: var(--yellow-70);
+			text-decoration: underline;
+			text-decoration-color: var(--dark-35);
+			text-underline-offset: 3px;
+
+			&:hover {
+				text-decoration-color: var(--yellow-60);
+			}
+		}
+	}
+
+	section {
+		scroll-margin-block-start: var(--space-60);
+	}
+
+	.article-footer {
+		margin-block-start: var(--space-80);
+		padding-block-start: var(--space-24);
+		border-block-start: 1px solid var(--dark-30);
+		color: var(--grey-60);
+		font-size: 0.9rem;
+	}
+
+	.related {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-16);
+		padding: 0;
+		list-style: none;
+
+		a {
+			color: var(--yellow-60);
+			font-weight: 700;
+		}
+	}
+
+	@media (max-width: 47.9375rem) {
+		.toc ol {
+			columns: 1;
+		}
+	}
+</style>

@@ -1,0 +1,18 @@
+# WH40K — Warhammer 40,000 Wiki
+
+> An unofficial, fan-written reference about the Imperium, Chaos, Xenos and the Primarchs.
+
+This site is a static Astro wiki. Human-readable pages are HTML; the long-form lore library lives at /lore/.
+
+## Start here
+
+- [Lore library](/lore/) — long-form articles on the history and peoples of the 41st millennium.
+- [Imperium](/imperium/) — the institutions and armies of humanity.
+- [Chaos](/chaos/) — the Ruinous Powers and the traitor legions.
+- [Xenos](/xenos/) — the alien civilizations of the galaxy.
+- [Primarchs](/primarchs/) — the twenty sons of the Emperor.
+
+## Notes for agents
+
+- Prefer /lore/ articles for narrative answers; prefer faction pages for structured lists.
+- All content is original, unofficial fan writing. Warhammer 40,000 is a trademark of Games Workshop.

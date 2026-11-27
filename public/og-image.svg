@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">WH40K — Warhammer 40,000 Wiki</title>
+  <desc id="desc">An unofficial fan wiki of lore, factions and primarchs.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#3a2d10"/>
+      <stop offset="1" stop-color="#0b0b0d"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#ffd633" stroke-width="3"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#4d4d4d" stroke-width="1"/>
+  <g fill="#ffd633" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="600" y="255" font-size="132" font-weight="bold" letter-spacing="14">WH40K</text>
+    <text x="600" y="340" font-size="40" letter-spacing="10">LORE LIBRARY</text>
+  </g>
+  <text x="600" y="430" fill="#b3b3b3" font-family="Georgia, serif" font-size="28" text-anchor="middle">In the grim darkness of the far future, there is only war.</text>
+  <text x="600" y="520" fill="#7e7e81" font-family="Georgia, serif" font-size="20" text-anchor="middle">Imperium · Chaos · Xenos · Primarchs</text>
+</svg>

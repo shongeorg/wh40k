@@ -49,4 +49,7 @@ log.md
 
 /tests-full
 /tests-results
+/test-results/
+/playwright-report/
+/blob-report/
 /tests-coverage

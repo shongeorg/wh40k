@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { articles } from '../../data/lore';
+
+const totalWords = articles.reduce(
+	(total, article) =>
+		total +
+		article.sections.reduce(
+			(sum, section) =>
+				sum +
+				section.paragraphs.join(' ').split(/\s+/).length +
+				(section.list?.join(' ').split(/\s+/).length ?? 0),
+			0
+		),
+	0
+);
+---
+
+<BaseLayout
+	title="WH40K — Lore Library"
+	description="Long-form Warhammer 40,000 lore: the Horus Heresy, the Siege of Terra, the Imperium, Chaos, the Primarchs and the xenos threats."
+>
+	<article class="prose intro">
+		<h1>Lore from the 41st Millennium</h1>
+		<p class="dek">
+			History is a weapon in the Imperium. These long-form chronicles gather the stories behind the
+	factions, the Primarchs and the wars that shaped the galaxy — written for readers who want more than a
+	codex entry.
+		</p>
+		<p class="library-meta">
+			{articles.length} articles &middot; {totalWords.toLocaleString('en-GB')} words &middot; fan-made,
+			unofficial lore
+		</p>
+	</article>
+
+	<ul class="article-grid">
+		{articles.map((article) => (
+			<li>
+				<a href={`/lore/${article.slug}`} class="article-card">
+					<div class="article-card-top">
+						<span class="category">{article.category}</span>
+						<span class="reading-time">{article.readingTime}</span>
+					</div>
+					<h2>{article.title}</h2>
+					<p>{article.dek}</p>
+					<span class="era">{article.era}</span>
+				</a>
+			</li>
+		))}
+	</ul>
+</BaseLayout>
+
+<style>
+	.intro {
+		margin-block-end: var(--space-60);
+	}
+
+	.dek {
+		font-size: var(--space-18);
+		color: var(--grey-90);
+		max-inline-size: 72ch;
+	}
+
+	.library-meta {
+		color: var(--grey-60);
+		font-size: 0.85rem;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+	}
+
+	.article-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+		gap: var(--space-24);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.article-card {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-12);
+		block-size: 100%;
+		padding: var(--space-24);
+		background: var(--dark-15);
+		border: 1px solid var(--dark-30);
+		border-radius: var(--space-8);
+		transition: border-color 0.2s ease, transform 0.2s ease;
+
+		&:hover,
+		&:focus-visible {
+			border-color: var(--yellow-60);
+			transform: translateY(-2px);
+		}
+	}
+
+	.article-card-top,
+	.era {
+		display: flex;
+		justify-content: space-between;
+		gap: var(--space-12);
+		font-size: 0.75rem;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--grey-60);
+	}
+
+	.category {
+		color: var(--yellow-60);
+	}
+
+	.article-card h2 {
+		margin: 0;
+		font-size: var(--space-24);
+	}
+
+	.article-card p {
+		margin: 0;
+		color: var(--grey-70);
+		line-height: 1.6;
+	}
+</style>

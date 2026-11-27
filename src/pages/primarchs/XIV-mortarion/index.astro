@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import primarchs from '../../../data/imperium/primarchs.json';
+import { Image } from 'astro:assets';
 import heroImg from './hero.png';
 import TTSControls from '../../../components/TTSControls.astro';
 
@@ -9,7 +10,7 @@ const p = primarchs.find(x => x.slug === 'XIV-mortarion')!;
 
 <BaseLayout title={p.name} description={`${p.name} — Primarch of the Death Guard. The Death Lord, harbinger of plague, devoted servant of Nurgle.`}>
 	<h1>{p.name}</h1>
-	<img src={heroImg.src} alt={p.name} class="cover" />
+	<Image src={heroImg} alt={p.name} class="cover" widths={[640, 1280]} sizes="(max-width: 64rem) 100vw, 1280px" format="webp" quality={80} loading="eager" fetchpriority="high" decoding="async" />
 	<p data-tts>{p.description}</p>
 	<TTSControls />
 </BaseLayout>

@@ -126,15 +126,6 @@
     "institutionsId": 4
   },
   {
-    "id": 15,
-    "name": "Wolf Guard Headtakers",
-    "slug": "wolf-guard-headtakers",
-    "factionsId": 17,
-    "type": "infantry",
-    "points": 85,
-    "institutionsId": 4
-  },
-  {
     "id": 16,
     "name": "Wolf Scouts",
     "slug": "wolf-scouts",
